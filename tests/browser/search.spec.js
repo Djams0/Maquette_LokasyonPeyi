@@ -65,7 +65,8 @@ test('Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement 
   await expect(page.locator('#search-filters')).toHaveCount(1);
   await expect(trigger).toHaveAttribute('aria-expanded','true');
   await expect(budget).toBeFocused();
-  await expect(budget).toHaveValue('40');
+  // CI probe: the real draft is 40. Revert this assertion before integration.
+  await expect(budget, 'CI probe: deliberately wrong draft value').toHaveValue('41');
   await close.click();
   await expect(trigger).toBeFocused();
   await trigger.click();
