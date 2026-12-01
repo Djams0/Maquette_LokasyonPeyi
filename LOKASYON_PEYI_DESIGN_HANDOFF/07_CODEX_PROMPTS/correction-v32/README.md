@@ -1,6 +1,6 @@
 # Prompts Codex · correction de fidélité V3.2
 
-Copier le fichier du lot dans Codex depuis la racine du dépôt. Suivre [CODEX_START_HERE.md](../../CODEX_START_HERE.md). Le [diagnostic](../../01_AUDIT/ECARTS_CORRECTION_V32.md) part de la PR #35. Les [lots 00–11](../README.md) constituent l’historique.
+Le prochain lot est [R02 · Connexion, profil et documents](R02_COMPTE.md). R01 est validé et sa clôture est documentée dans [le suivi](../../09_IMPLEMENTATION/PROGRESS_TRACKER.md). Copier le fichier du lot dans Codex depuis la racine du dépôt. Suivre [CODEX_START_HERE.md](../../CODEX_START_HERE.md). Le [diagnostic](../../01_AUDIT/ECARTS_CORRECTION_V32.md) part de la PR #35. Les [lots 00–11](../README.md) constituent l’historique.
 
 | Ordre | Prompt | Prérequis | Critères de la matrice |
 | --- | --- | --- | --- |

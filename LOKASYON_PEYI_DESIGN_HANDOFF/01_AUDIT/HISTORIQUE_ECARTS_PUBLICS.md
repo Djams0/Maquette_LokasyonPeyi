@@ -11,3 +11,5 @@
 La nouvelle campagne prend les captures réelles comme baseline et conserve les anciennes planches à titre de provenance. Toute augmentation d’échecs, perte de critères, changement visuel ou nouveau défaut sur une page protégée demande correction dans le lot qui l’a introduit. Un correctif de PUB-01 relève d’une décision de périmètre distincte.
 
 [PR #22](https://github.com/Djams0/Maquette_LokasyonPeyi/pull/22) · [Run du merge](https://github.com/Djams0/Maquette_LokasyonPeyi/actions/runs/44790599088)
+
+**Clôture après R01.** [PUB-01 corrigé dans #38](https://github.com/Djams0/Maquette_LokasyonPeyi/pull/38). Le [journal](../../docs/audit/PUB_01_FOCUS.md) montre la perte du focus avant le seuil et sa reprise. [La CI #39](https://github.com/Djams0/Maquette_LokasyonPeyi/pull/39) rend ensuite la suite navigateur obligatoire. Les lignes ci-dessus documentent les observations historiques.
