@@ -60,13 +60,38 @@ test('Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement 
   await expect(budget).toHaveValue('40');
   await expect(budget).toBeFocused();
   await page.setViewportSize({width:390,height:844});
+  await expect(dialog).toBeVisible();
   await expect(dialog.locator('#search-filters')).toHaveCount(1);
+  await expect(page.locator('#search-filters')).toHaveCount(1);
+  await expect(trigger).toHaveAttribute('aria-expanded','true');
   await expect(budget).toBeFocused();
   await expect(budget).toHaveValue('40');
   await close.click();
   await expect(trigger).toBeFocused();
   await trigger.click();
   await expect(budget).toHaveValue('80');
+});
+test('Catalogue V3.2: le tiroir suit le focus de la colonne sans le prendre à un autre contrôle',async({page})=>{
+  await page.setViewportSize({width:880,height:844});
+  await open(page);
+  const category=page.locator('#search-filters [name=category]');
+  const trigger=page.getByRole('button',{name:/^Filtres/});
+  const dialog=page.getByRole('dialog',{name:'Filtres',exact:true});
+  await category.selectOption('Citadine');
+  await category.focus();
+  await page.setViewportSize({width:390,height:844});
+  await expect(dialog.locator('#search-filters')).toHaveCount(1);
+  await expect(category).toBeFocused();
+  await expect(category).toHaveValue('Citadine');
+
+  await page.setViewportSize({width:880,height:844});
+  await expect(page.locator('#filter-home #search-filters')).toHaveCount(1);
+  const edit=page.getByRole('button',{name:'Modifier la recherche',exact:true});
+  await edit.focus();
+  await page.setViewportSize({width:390,height:844});
+  await expect(trigger).toHaveAttribute('aria-expanded','false');
+  await expect(dialog).toBeHidden();
+  await expect(edit).toBeFocused();
 });
 test('Catalogue V3.2: retirer un badge garde exactement les autres critères',async({page})=>{
   const criteria=query.replace('max=80','category=Citadine&max=80&seats=4');

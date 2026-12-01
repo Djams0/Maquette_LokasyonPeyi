@@ -127,7 +127,13 @@ export async function search() {
     });
     form.querySelectorAll('[aria-describedby]').forEach(control => control.removeAttribute('aria-describedby'));
   };
-  let resizeFocus;
+  let resizeFocus, hiddenSidebarFocus;
+  form.addEventListener('focusout', event => {
+    // Hiding the sidebar can clear focus before the media query fires its change event.
+    if (!desktop.matches && form.parentElement === home && !event.relatedTarget) {
+      hiddenSidebarFocus = event.target;
+    }
+  });
   function openFilters(focus) {
     if (dialog.open) return;
     dialog.querySelector('#filter-dialog-content').append(form);
@@ -152,11 +158,15 @@ export async function search() {
     (desktop.matches ? form.elements.max : trigger).focus();
   });
   desktop.addEventListener('change',()=>{
+    const active = document.activeElement;
+    const sidebarFocus = active === document.body ? hiddenSidebarFocus : null;
+    hiddenSidebarFocus = null;
     if (desktop.matches && dialog.open) {
-      resizeFocus = form.contains(document.activeElement) ? document.activeElement : form.elements.max;
+      resizeFocus = form.contains(active) ? active : form.elements.max;
       dialog.close();
-    } else if (!desktop.matches && form.contains(document.activeElement)) {
-      openFilters(document.activeElement);
+    } else if (!desktop.matches && form.parentElement === home) {
+      const focus = form.contains(active) ? active : sidebarFocus;
+      if (focus) openFilters(focus);
     }
   });
   dialog.addEventListener('keydown',event=>{
