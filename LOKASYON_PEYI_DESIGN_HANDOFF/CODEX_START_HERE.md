@@ -1,7 +1,7 @@
 # Démarrer Codex · correction V3.2 « Péyi en mouvement »
 
 1. Depuis la racine de `Djams0/Maquette_LokasyonPeyi`, récupérer `origin/main` et vérifier que le handoff de correction y est intégré. Le diagnostic de départ a été exécuté sur [`8a6974e`, fusion de la PR #35](https://github.com/Djams0/Maquette_LokasyonPeyi/commit/8a6974e23aab14acbabcd82f21f2bfcd9c0498ce).
-2. Ouvrir et copier dans Codex le [prompt R01 · Header interne et navigation](07_CODEX_PROMPTS/correction-v32/R01_HEADER_NAVIGATION.md). Le chemin depuis la racine est `LOKASYON_PEYI_DESIGN_HANDOFF/07_CODEX_PROMPTS/correction-v32/R01_HEADER_NAVIGATION.md`.
+2. Ouvrir et copier dans Codex le [prompt R02 · Connexion, profil et documents](07_CODEX_PROMPTS/correction-v32/R02_COMPTE.md). Depuis la racine, le chemin est `LOKASYON_PEYI_DESIGN_HANDOFF/07_CODEX_PROMPTS/correction-v32/R02_COMPTE.md`. Le [prompt R01](07_CODEX_PROMPTS/correction-v32/R01_HEADER_NAVIGATION.md) reste consultable avec les preuves de sa clôture dans le suivi.
 3. Vérifier, pour chaque lot, le SHA de `origin/main` réel, les prérequis intégrés et le GO de la revue précédente. Travailler sur une branche dédiée. Réserver une instance jetable aux données fictives et prendre les vues de départ avant les modifications.
 4. Suivre la [série active](07_CODEX_PROMPTS/correction-v32/README.md) et le [suivi](09_IMPLEMENTATION/PROGRESS_TRACKER.md). Pour chaque lot, remettre les trois résultats de [recette](08_VALIDATION/ACCEPTANCE_CRITERIA.md) et des liens vers les preuves avant de demander la revue. Lancer le lot suivant après validation et intégration.
 
