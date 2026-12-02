@@ -1808,10 +1808,22 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
   background: var(--lp-color-info-bg);
   margin-block-end: var(--lp-space-16);
 }
-#main .account-identity p { margin: 0; }
-#main .account-identity #logout { grid-column: 1 / -1; }
+#main .account-identity p { margin: 0; font-size: var(--lp-text-meta); }
+#main .account-identity #logout { grid-column: 2; justify-self: start; }
 #main .account-profile-links { gap: 0; }
-#main .account-profile-links #payment-info { justify-self: start; margin-block-start: var(--lp-space-16); }
+#main .account-profile-links .account-item-button {
+  inline-size: 100%;
+  justify-content: flex-start;
+  border: 0;
+  border-block-end: 1px solid var(--line);
+  border-radius: 0;
+  padding-inline: 0;
+  background: transparent;
+  color: var(--ink);
+  font-weight: inherit;
+  text-align: start;
+}
+#main .account-profile-links .account-item-button:is(:hover,:active) { background: transparent; }
 #main .account-profile-layout .list-item,
 #main .account-tools .list-item { min-inline-size: 0; gap: var(--lp-space-12); text-decoration: none; }
 #main .account-profile-layout .list-item > div,
@@ -1840,7 +1852,8 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
 
 @media (min-width:600px) {
   #main .account-identity { grid-template-columns: auto minmax(0,1fr) auto; }
-  #main .account-identity #logout { grid-column: auto; }
+  #main .account-identity p { font-size: inherit; }
+  #main .account-identity #logout { grid-column: auto; justify-self: auto; }
   #main .account-document { grid-template-columns: minmax(0,1fr) minmax(0,35%); }
 }
 
@@ -1864,6 +1877,7 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
   #main .account-auth-caption { padding: var(--lp-space-16); border-radius: var(--lp-radius-control); background: var(--lp-color-v32-deep); color: white; }
   #main .account-auth-caption p { font: 500 var(--lp-text-section)/var(--lp-leading-section) var(--lp-font-editorial); margin-block-end: var(--lp-space-8); }
   #main .account-auth-caption small { color: inherit; }
+  #main .account-auth-eyebrow { display: block; margin-block-end: var(--lp-space-8); color: var(--lp-color-ochre); font-size: var(--lp-text-meta); font-weight: var(--lp-weight-strong); letter-spacing: .04em; text-transform: uppercase; }
   #main .account-auth-photo figcaption { font-size: var(--lp-text-meta); }
   #main .account-auth-photo figcaption a { display: inline-flex; align-items: center; min-block-size: 44px; }
 }

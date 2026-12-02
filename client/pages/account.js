@@ -33,14 +33,15 @@ export async function login(register = false) {
           </form>` : `<div class="account-auth-empty">${notice('Aucun compte de démonstration disponible.','warning')}</div>`}
           <p id="auth-status" class="account-document-status" role="status"></p>
           <p id="auth-recovery" hidden>${link('/profile','Vérifier le compte courant','secondary')}</p>
-          <a class="account-guest-link" href="/search">Continuer à explorer sans compte</a>
+          <a class="account-guest-link" href="/search">Explorer sans compte</a>
         </div>
         <figure class="account-auth-photo">
           <div class="account-auth-image">
             <img src="/assets/v32/editorial/bourg-deshaies-720.webp" width="720" height="453" loading="lazy" alt="Rue et voitures au pied des collines à Deshaies">
             <div class="account-auth-caption">
+              <span class="account-auth-eyebrow">Lokasyon Péyi</span>
               <p>Un trajet au départ du Péyi.</p>
-              <small>Vos demandes et vos échanges au même endroit.</small>
+              <small>Retrouvez vos demandes et vos échanges dans le même espace.</small>
             </div>
           </div>
           <figcaption><a href="/assets/v32/credits.html#photo-53">Bourg de Deshaies · Tournasol7 · CC BY 4.0 · recadrage</a></figcaption>
@@ -96,7 +97,7 @@ export async function profile(me) {
           ${item('/rentals','calendar','Mes locations','<small>Demandes et réservations</small>')}
           ${item('/profile/reviews','star','Mes avis')}
           ${item('/notifications','bell','Notifications',unread ? `<small>${unread} non lue${unread > 1 ? 's' : ''}</small>` : '')}
-          <button type="button" class="secondary" id="payment-info">Moyens de paiement</button>
+          <button type="button" class="list-item account-item-button" id="payment-info"><span class="account-item-icon">${icon('wallet')}</span><div><strong>Moyens de paiement</strong></div>${icon('arrow')}</button>
         </section>
         <div class="operational-rail">
           <section class="card">
@@ -126,7 +127,7 @@ export async function profile(me) {
   document.getElementById('payment-info').onclick = () => modal('Moyens de paiement', '<p>Aucune carte enregistrée. Les paiements sont simulés après acceptation propriétaire. Aucun prestataire n’est connecté.</p>');
 }
 
-const documentKinds = [['Permis','Permis de conduire'],['Identité','Pièce d’identité']];
+const documentKinds = [['Permis','Permis de conduire','le permis'],['Identité','Pièce d’identité','la pièce d’identité']];
 const ownDocument = (account,kind) => account.documents.find(doc => !doc.vehicleId && doc.kind === kind);
 
 function documentRequestKey(keys, slot) {
@@ -148,16 +149,16 @@ export async function documents() {
       <a class="account-back" href="/profile">${icon('back')} Retour au profil</a>
       <h1>Vos documents</h1>
       <p class="muted">Permis et pièce d’identité</p>
-      ${notice('<strong>Vérification de démonstration</strong><br>Utilisez les justificatifs synthétiques intégrés.')}
+      ${notice('<strong>Vérification de démonstration</strong><br>Seuls les justificatifs synthétiques sont utilisés.')}
       <p class="account-document-status" role="status" id="account-document-status"></p>
       <div class="account-document-list">
-        ${documentKinds.map(([kind,title],index) => {
+        ${documentKinds.map(([kind,title,article],index) => {
           const doc = ownDocument(account,kind);
           return `<article class="card account-document" aria-labelledby="account-doc-${index}">
             <div><div class="row"><h2 id="account-doc-${index}">${title}</h2>${badge(doc?.status || 'missing')}</div>
             <p class="muted">${doc ? `Justificatif synthétique · version ${escape(doc.version)}` : 'Aucun justificatif synthétique ajouté.'}</p>
             ${doc?.reason ? `<p><strong>${doc.status === 'rejected' ? 'Motif du refus' : 'Motif du contrôle'}</strong><br>${escape(doc.reason)}</p>` : ''}</div>
-            <button type="button" class="secondary" data-document="${kind}" aria-describedby="account-doc-${index}">${doc ? 'Remplacer par une nouvelle version fictive' : 'Envoyer une pièce fictive'}</button>
+            <button type="button" class="secondary" data-document="${kind}" aria-describedby="account-doc-${index}">${doc ? `Remplacer ${article}` : 'Envoyer une pièce fictive'}</button>
           </article>`;
         }).join('')}
       </div>
