@@ -180,7 +180,7 @@ test('compte : pièces requises, contrôle, motif, et version retrouvée après 
     expect((await route.fetch()).ok()).toBe(true);
     await route.abort();
   },{times:1});
-  await permit.getByRole('button',{name:'Remplacer par une nouvelle version fictive'}).click();
+  await permit.getByRole('button',{name:'Remplacer le permis',exact:true}).click();
   await expect(permit).toContainText('version 2');
   await expect(permit).toContainText('En attente de contrôle');
   await expect(permit).not.toContainText('Le justificatif synthétique est illisible.');
@@ -195,7 +195,7 @@ test('compte : envoi interrompu avant écriture et reprise avec la même clé', 
   expect((await page.request.post(client+'/api/v1/session',{data:{persona:'newcomer'}})).ok()).toBe(true);
   await page.goto(client+'/profile/documents');
   const permit = documentCard(page,'Permis de conduire');
-  const submit = permit.getByRole('button',{name:'Remplacer par une nouvelle version fictive'});
+  const submit = permit.getByRole('button',{name:'Remplacer le permis',exact:true});
   const keys = [];
   await page.route('**/api/v1/documents',async route => {
     keys.push(route.request().headers()['idempotency-key']);
