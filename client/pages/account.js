@@ -1,6 +1,6 @@
 import {safeNext} from './navigation.js';
 import {api} from '../http.js';
-import {escape,icon,link,field,select,notice,empty,badge,bindForm,bindActions,flash,modal,errorSlot,date,kv} from '/ui/components.js';
+import {escape,icon,link,field,select,notice,empty,badge,statuses,bindForm,bindActions,flash,modal,errorSlot,date,kv} from '/ui/components.js';
 
 function confirmSession(register, target) {
   flash(register ? 'Compte fictif créé. Bienvenue !' : 'Vous êtes connecté à la démonstration.');
@@ -82,13 +82,16 @@ export async function profile(me) {
   if (account.me.id !== me.id) { location.reload(); return; }
   const {name,memberSince,eligibility,owner} = account.me;
   const unread = account.notifications.filter(n => !n.read).length;
+  const ownerHref = owner ? '/owner' : '/owner/start';
+  const ownerLabel = owner ? 'Ouvrir mon espace propriétaire' : 'Devenir propriétaire';
   const item = (href,symbol,label,extra = '') => `<a class="list-item" href="${href}"><span class="account-item-icon">${icon(symbol)}</span><div><strong>${label}</strong>${extra}</div>${icon('arrow')}</a>`;
+  const logout = '<button type="button" class="secondary account-logout">Se déconnecter</button>';
   document.getElementById('main').innerHTML = `
-    <div class="client-operational account-surface">
+    <div class="client-operational account-surface account-profile-page">
       <header class="card account-identity">
         <span class="avatar" aria-hidden="true">${escape(name?.[0] || '?')}</span>
         <div><h1>Mon profil</h1><p>${escape(name || 'Compte de démonstration')}${memberSince ? ' · membre depuis '+escape(memberSince) : ''}</p></div>
-        <button type="button" class="secondary" id="logout">Se déconnecter</button>
+        ${logout}
       </header>
       <div class="operational-layout account-profile-layout">
         <section class="card profile-sections account-profile-links" aria-labelledby="account-links-title">
@@ -99,23 +102,26 @@ export async function profile(me) {
           ${item('/notifications','bell','Notifications',unread ? `<small>${unread} non lue${unread > 1 ? 's' : ''}</small>` : '')}
           <button type="button" class="list-item account-item-button" id="payment-info"><span class="account-item-icon">${icon('wallet')}</span><div><strong>Moyens de paiement</strong></div>${icon('arrow')}</button>
         </section>
-        <div class="operational-rail">
-          <section class="card">
-            <h2>Espace propriétaire</h2>
+        <div class="operational-rail account-profile-rail">
+          <h2 class="account-profile-mobile">Aide et espace propriétaire</h2>
+          <section class="card account-profile-rail-section">
+            <h2 class="account-profile-desktop">Espace propriétaire</h2>
             <p class="muted">${owner ? 'Retrouvez vos véhicules et les demandes reçues.' : 'Découvrez comment proposer un véhicule dans la démonstration.'}</p>
-            ${link(owner ? '/owner' : '/owner/start',owner ? 'Ouvrir mon espace propriétaire' : 'Devenir propriétaire','secondary full')}
+            ${link(ownerHref,ownerLabel,'secondary full account-profile-desktop')}
+            <div class="account-profile-mobile">${item(ownerHref,'car',ownerLabel)}</div>
             ${owner ? item('/owner/vehicles','car','Mon parc')+item('/owner/requests','file','Demandes propriétaire') : ''}
           </section>
-          <section class="card">
-            <h2>Aide</h2>
+          <section class="card account-profile-rail-section">
+            <h2 class="account-profile-desktop">Aide</h2>
             ${item('/faq','info','Questions fréquentes')}${item('/assistance','message','Contacter l’assistance')}${item('/cases','file','Mes dossiers')}
           </section>
         </div>
       </div>
+      <div class="account-profile-mobile account-profile-signout">${logout}</div>
       <details class="card profile-tools account-tools"><summary>Outils de démonstration</summary>${item('/demo','user','Changer de compte fictif')}${item('/demo/audit','grid','Atelier d’audit')}${item('/design-system','grid','Composants visuels')}<p class="muted">Programme fidélité et réductions reportés. Les règles restent à valider.</p></details>
     </div>`;
 
-  bindActions('#logout',async () => {
+  bindActions('#main .account-logout',async () => {
     const current = await api('/me');
     if (current?.id !== me.id) { location.reload(); return; }
     try { await api('/session',null,'DELETE'); }
@@ -128,6 +134,10 @@ export async function profile(me) {
 }
 
 const documentKinds = [['Permis','Permis de conduire','le permis'],['Identité','Pièce d’identité','la pièce d’identité']];
+const documentMobileStates = {
+  pending: {label:'En attente',tone:'warning'},
+  rejected: {label:'À remplacer',tone:'danger'},
+};
 const ownDocument = (account,kind) => account.documents.find(doc => !doc.vehicleId && doc.kind === kind);
 
 function documentRequestKey(keys, slot) {
@@ -154,9 +164,12 @@ export async function documents() {
       <div class="account-document-list">
         ${documentKinds.map(([kind,title,article],index) => {
           const doc = ownDocument(account,kind);
+          const mobileState = documentMobileStates[doc?.status];
           return `<article class="card account-document" aria-labelledby="account-doc-${index}">
-            <div><div class="row"><h2 id="account-doc-${index}">${title}</h2>${badge(doc?.status || 'missing')}</div>
-            <p class="muted">${doc ? `Justificatif synthétique · version ${escape(doc.version)}` : 'Aucun justificatif synthétique ajouté.'}</p>
+            <div><div class="row account-document-heading"><h2 id="account-doc-${index}">${title}</h2>
+              ${mobileState ? `<span class="account-document-desktop">${badge(doc.status)}</span><span class="badge ${mobileState.tone} account-document-mobile">${mobileState.label}</span>` : badge(doc?.status || 'missing')}
+            </div>
+            <p class="muted">${doc ? `${mobileState ? `<span class="account-document-desktop">Justificatif synthétique</span><span class="account-document-mobile">${statuses[doc.status]}</span>` : 'Justificatif synthétique'} · version ${escape(doc.version)}` : 'Aucun justificatif synthétique ajouté.'}</p>
             ${doc?.reason ? `<p><strong>${doc.status === 'rejected' ? 'Motif du refus' : 'Motif du contrôle'}</strong><br>${escape(doc.reason)}</p>` : ''}</div>
             <button type="button" class="secondary" data-document="${kind}" aria-describedby="account-doc-${index}">${doc ? `Remplacer ${article}` : 'Envoyer une pièce fictive'}</button>
           </article>`;

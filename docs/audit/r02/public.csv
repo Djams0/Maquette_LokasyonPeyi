@@ -1,0 +1,145 @@
+avant,apres,capture,route,persona,largeur,hauteur,pixels,amplitude_max,boite,dom_identique,geometrie_identique
+main,avant-public,accueil-1024,/,visiteur,1024,900,0,0,,oui,oui
+main,avant-public,accueil-1280,/,visiteur,1280,760,0,0,,oui,oui
+main,avant-public,accueil-1440,/,visiteur,1440,960,0,0,,oui,oui
+main,avant-public,accueil-320,/,visiteur,320,844,0,0,,oui,oui
+main,avant-public,accueil-375,/,visiteur,375,844,0,0,,oui,oui
+main,avant-public,accueil-390,/,visiteur,390,844,0,0,,oui,oui
+main,avant-public,accueil-430,/,visiteur,430,932,0,0,,oui,oui
+main,avant-public,accueil-768,/,visiteur,768,950,0,0,,oui,oui
+main,avant-public,accueil-owner-1440,/,owner,1440,960,0,0,,oui,oui
+main,avant-public,accueil-owner-390,/,owner,390,844,0,0,,oui,oui
+main,avant-public,accueil-renter-1440,/,renter,1440,960,0,0,,oui,oui
+main,avant-public,accueil-renter-390,/,renter,390,844,0,0,,oui,oui
+main,avant-public,catalogue-1024,/search,visiteur,1024,900,87,2,312 438 974 823,oui,oui
+main,avant-public,catalogue-1280,/search,visiteur,1280,760,49,2,598 455 1218 471,oui,oui
+main,avant-public,catalogue-1440,/search,visiteur,1440,960,17,1,671 457 714 461,oui,oui
+main,avant-public,catalogue-320,/search,visiteur,320,844,0,0,,oui,oui
+main,avant-public,catalogue-375,/search,visiteur,375,844,0,0,,oui,oui
+main,avant-public,catalogue-390,/search,visiteur,390,844,0,0,,oui,oui
+main,avant-public,catalogue-430,/search,visiteur,430,932,0,0,,oui,oui
+main,avant-public,catalogue-768,/search,visiteur,768,950,0,0,,oui,oui
+main,avant-public,catalogue-owner-1440,/search,owner,1440,960,53,2,383 457 1319 827,oui,oui
+main,avant-public,catalogue-owner-390,/search,owner,390,844,0,0,,oui,oui
+main,avant-public,catalogue-renter-1440,/search,renter,1440,960,49,2,383 813 1002 830,oui,oui
+main,avant-public,catalogue-renter-390,/search,renter,390,844,54,4,20 474 370 492,oui,oui
+main,avant-public,fiche-1024,/vehicle/v3,visiteur,1024,900,0,0,,oui,oui
+main,avant-public,fiche-1280,/vehicle/v3,visiteur,1280,760,0,0,,oui,oui
+main,avant-public,fiche-1440,/vehicle/v3,visiteur,1440,960,0,0,,oui,oui
+main,avant-public,fiche-320,/vehicle/v3,visiteur,320,844,0,0,,oui,oui
+main,avant-public,fiche-375,/vehicle/v3,visiteur,375,844,0,0,,oui,oui
+main,avant-public,fiche-390,/vehicle/v3,visiteur,390,844,0,0,,oui,oui
+main,avant-public,fiche-430,/vehicle/v3,visiteur,430,932,0,0,,oui,oui
+main,avant-public,fiche-768,/vehicle/v3,visiteur,768,950,0,0,,oui,oui
+main,avant-public,fiche-owner-1440,/vehicle/v3,owner,1440,960,0,0,,oui,oui
+main,avant-public,fiche-owner-390,/vehicle/v3,owner,390,844,0,0,,oui,oui
+main,avant-public,fiche-renter-1440,/vehicle/v3,renter,1440,960,0,0,,oui,oui
+main,avant-public,fiche-renter-390,/vehicle/v3,renter,390,844,0,0,,oui,oui
+avant-public,apres-public,accueil-1024,/,visiteur,1024,900,0,0,,oui,oui
+avant-public,apres-public,accueil-1280,/,visiteur,1280,760,0,0,,oui,oui
+avant-public,apres-public,accueil-1440,/,visiteur,1440,960,0,0,,oui,oui
+avant-public,apres-public,accueil-320,/,visiteur,320,844,0,0,,oui,oui
+avant-public,apres-public,accueil-375,/,visiteur,375,844,0,0,,oui,oui
+avant-public,apres-public,accueil-390,/,visiteur,390,844,0,0,,oui,oui
+avant-public,apres-public,accueil-430,/,visiteur,430,932,0,0,,oui,oui
+avant-public,apres-public,accueil-768,/,visiteur,768,950,0,0,,oui,oui
+avant-public,apres-public,accueil-owner-1440,/,owner,1440,960,0,0,,oui,oui
+avant-public,apres-public,accueil-owner-390,/,owner,390,844,0,0,,oui,oui
+avant-public,apres-public,accueil-renter-1440,/,renter,1440,960,0,0,,oui,oui
+avant-public,apres-public,accueil-renter-390,/,renter,390,844,0,0,,oui,oui
+avant-public,apres-public,catalogue-1024,/search,visiteur,1024,900,87,2,312 438 974 823,oui,oui
+avant-public,apres-public,catalogue-1280,/search,visiteur,1280,760,0,0,,oui,oui
+avant-public,apres-public,catalogue-1440,/search,visiteur,1440,960,87,2,383 457 1319 830,oui,oui
+avant-public,apres-public,catalogue-320,/search,visiteur,320,844,0,0,,oui,oui
+avant-public,apres-public,catalogue-375,/search,visiteur,375,844,0,0,,oui,oui
+avant-public,apres-public,catalogue-390,/search,visiteur,390,844,0,0,,oui,oui
+avant-public,apres-public,catalogue-430,/search,visiteur,430,932,0,0,,oui,oui
+avant-public,apres-public,catalogue-768,/search,visiteur,768,950,0,0,,oui,oui
+avant-public,apres-public,catalogue-owner-1440,/search,owner,1440,960,34,2,666 813 1002 830,oui,oui
+avant-public,apres-public,catalogue-owner-390,/search,owner,390,844,0,0,,oui,oui
+avant-public,apres-public,catalogue-renter-1440,/search,renter,1440,960,106,2,383 457 1319 830,oui,oui
+avant-public,apres-public,catalogue-renter-390,/search,renter,390,844,0,0,,oui,oui
+avant-public,apres-public,fiche-1024,/vehicle/v3,visiteur,1024,900,0,0,,oui,oui
+avant-public,apres-public,fiche-1280,/vehicle/v3,visiteur,1280,760,0,0,,oui,oui
+avant-public,apres-public,fiche-1440,/vehicle/v3,visiteur,1440,960,0,0,,oui,oui
+avant-public,apres-public,fiche-320,/vehicle/v3,visiteur,320,844,0,0,,oui,oui
+avant-public,apres-public,fiche-375,/vehicle/v3,visiteur,375,844,0,0,,oui,oui
+avant-public,apres-public,fiche-390,/vehicle/v3,visiteur,390,844,0,0,,oui,oui
+avant-public,apres-public,fiche-430,/vehicle/v3,visiteur,430,932,0,0,,oui,oui
+avant-public,apres-public,fiche-768,/vehicle/v3,visiteur,768,950,0,0,,oui,oui
+avant-public,apres-public,fiche-owner-1440,/vehicle/v3,owner,1440,960,0,0,,oui,oui
+avant-public,apres-public,fiche-owner-390,/vehicle/v3,owner,390,844,0,0,,oui,oui
+avant-public,apres-public,fiche-renter-1440,/vehicle/v3,renter,1440,960,0,0,,oui,oui
+avant-public,apres-public,fiche-renter-390,/vehicle/v3,renter,390,844,0,0,,oui,oui
+main,apres-public,accueil-1024,/,visiteur,1024,900,0,0,,oui,oui
+main,apres-public,accueil-1280,/,visiteur,1280,760,0,0,,oui,oui
+main,apres-public,accueil-1440,/,visiteur,1440,960,0,0,,oui,oui
+main,apres-public,accueil-320,/,visiteur,320,844,0,0,,oui,oui
+main,apres-public,accueil-375,/,visiteur,375,844,0,0,,oui,oui
+main,apres-public,accueil-390,/,visiteur,390,844,0,0,,oui,oui
+main,apres-public,accueil-430,/,visiteur,430,932,0,0,,oui,oui
+main,apres-public,accueil-768,/,visiteur,768,950,0,0,,oui,oui
+main,apres-public,accueil-owner-1440,/,owner,1440,960,0,0,,oui,oui
+main,apres-public,accueil-owner-390,/,owner,390,844,0,0,,oui,oui
+main,apres-public,accueil-renter-1440,/,renter,1440,960,0,0,,oui,oui
+main,apres-public,accueil-renter-390,/,renter,390,844,0,0,,oui,oui
+main,apres-public,catalogue-1024,/search,visiteur,1024,900,0,0,,oui,oui
+main,apres-public,catalogue-1280,/search,visiteur,1280,760,49,2,598 455 1218 471,oui,oui
+main,apres-public,catalogue-1440,/search,visiteur,1440,960,104,2,383 457 1319 830,oui,oui
+main,apres-public,catalogue-320,/search,visiteur,320,844,0,0,,oui,oui
+main,apres-public,catalogue-375,/search,visiteur,375,844,0,0,,oui,oui
+main,apres-public,catalogue-390,/search,visiteur,390,844,0,0,,oui,oui
+main,apres-public,catalogue-430,/search,visiteur,430,932,0,0,,oui,oui
+main,apres-public,catalogue-768,/search,visiteur,768,950,0,0,,oui,oui
+main,apres-public,catalogue-owner-1440,/search,owner,1440,960,87,2,383 457 1319 830,oui,oui
+main,apres-public,catalogue-owner-390,/search,owner,390,844,0,0,,oui,oui
+main,apres-public,catalogue-renter-1440,/search,renter,1440,960,57,2,700 457 1319 475,oui,oui
+main,apres-public,catalogue-renter-390,/search,renter,390,844,54,4,20 474 370 492,oui,oui
+main,apres-public,fiche-1024,/vehicle/v3,visiteur,1024,900,0,0,,oui,oui
+main,apres-public,fiche-1280,/vehicle/v3,visiteur,1280,760,0,0,,oui,oui
+main,apres-public,fiche-1440,/vehicle/v3,visiteur,1440,960,0,0,,oui,oui
+main,apres-public,fiche-320,/vehicle/v3,visiteur,320,844,0,0,,oui,oui
+main,apres-public,fiche-375,/vehicle/v3,visiteur,375,844,0,0,,oui,oui
+main,apres-public,fiche-390,/vehicle/v3,visiteur,390,844,0,0,,oui,oui
+main,apres-public,fiche-430,/vehicle/v3,visiteur,430,932,0,0,,oui,oui
+main,apres-public,fiche-768,/vehicle/v3,visiteur,768,950,0,0,,oui,oui
+main,apres-public,fiche-owner-1440,/vehicle/v3,owner,1440,960,0,0,,oui,oui
+main,apres-public,fiche-owner-390,/vehicle/v3,owner,390,844,0,0,,oui,oui
+main,apres-public,fiche-renter-1440,/vehicle/v3,renter,1440,960,0,0,,oui,oui
+main,apres-public,fiche-renter-390,/vehicle/v3,renter,390,844,0,0,,oui,oui
+apres-public,temoin-public,accueil-1024,/,visiteur,1024,900,0,0,,oui,oui
+apres-public,temoin-public,accueil-1280,/,visiteur,1280,760,0,0,,oui,oui
+apres-public,temoin-public,accueil-1440,/,visiteur,1440,960,0,0,,oui,oui
+apres-public,temoin-public,accueil-320,/,visiteur,320,844,0,0,,oui,oui
+apres-public,temoin-public,accueil-375,/,visiteur,375,844,0,0,,oui,oui
+apres-public,temoin-public,accueil-390,/,visiteur,390,844,0,0,,oui,oui
+apres-public,temoin-public,accueil-430,/,visiteur,430,932,0,0,,oui,oui
+apres-public,temoin-public,accueil-768,/,visiteur,768,950,0,0,,oui,oui
+apres-public,temoin-public,accueil-owner-1440,/,owner,1440,960,0,0,,oui,oui
+apres-public,temoin-public,accueil-owner-390,/,owner,390,844,0,0,,oui,oui
+apres-public,temoin-public,accueil-renter-1440,/,renter,1440,960,0,0,,oui,oui
+apres-public,temoin-public,accueil-renter-390,/,renter,390,844,0,0,,oui,oui
+apres-public,temoin-public,catalogue-1024,/search,visiteur,1024,900,87,2,312 438 974 823,oui,oui
+apres-public,temoin-public,catalogue-1280,/search,visiteur,1280,760,0,0,,oui,oui
+apres-public,temoin-public,catalogue-1440,/search,visiteur,1440,960,104,2,383 457 1319 830,oui,oui
+apres-public,temoin-public,catalogue-320,/search,visiteur,320,844,0,0,,oui,oui
+apres-public,temoin-public,catalogue-375,/search,visiteur,375,844,0,0,,oui,oui
+apres-public,temoin-public,catalogue-390,/search,visiteur,390,844,0,0,,oui,oui
+apres-public,temoin-public,catalogue-430,/search,visiteur,430,932,65,4,22 465 408 876,oui,oui
+apres-public,temoin-public,catalogue-768,/search,visiteur,768,950,0,0,,oui,oui
+apres-public,temoin-public,catalogue-owner-1440,/search,owner,1440,960,241,4,120 299 1319 475,oui,oui
+apres-public,temoin-public,catalogue-owner-390,/search,owner,390,844,0,0,,oui,oui
+apres-public,temoin-public,catalogue-renter-1440,/search,renter,1440,960,317,4,120 299 1319 830,oui,oui
+apres-public,temoin-public,catalogue-renter-390,/search,renter,390,844,0,0,,oui,oui
+apres-public,temoin-public,fiche-1024,/vehicle/v3,visiteur,1024,900,80,3,49 304 627 611,oui,oui
+apres-public,temoin-public,fiche-1280,/vehicle/v3,visiteur,1280,760,0,0,,oui,oui
+apres-public,temoin-public,fiche-1440,/vehicle/v3,visiteur,1440,960,0,0,,oui,oui
+apres-public,temoin-public,fiche-320,/vehicle/v3,visiteur,320,844,0,0,,oui,oui
+apres-public,temoin-public,fiche-375,/vehicle/v3,visiteur,375,844,78,3,18 249 357 563,oui,oui
+apres-public,temoin-public,fiche-390,/vehicle/v3,visiteur,390,844,0,0,,oui,oui
+apres-public,temoin-public,fiche-430,/vehicle/v3,visiteur,430,932,0,0,,oui,oui
+apres-public,temoin-public,fiche-768,/vehicle/v3,visiteur,768,950,0,0,,oui,oui
+apres-public,temoin-public,fiche-owner-1440,/vehicle/v3,owner,1440,960,0,0,,oui,oui
+apres-public,temoin-public,fiche-owner-390,/vehicle/v3,owner,390,844,0,0,,oui,oui
+apres-public,temoin-public,fiche-renter-1440,/vehicle/v3,renter,1440,960,0,0,,oui,oui
+apres-public,temoin-public,fiche-renter-390,/vehicle/v3,renter,390,844,0,0,,oui,oui
