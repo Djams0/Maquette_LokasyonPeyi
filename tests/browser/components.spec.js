@@ -119,7 +119,7 @@ test('dialogue : nom, erreur récupérable, Échap et retour du focus', async ({
   await page.keyboard.press('Escape'); await expect(reply).toBeFocused();
   await page.goto(client + '/profile/documents'); await ready(page);
   await page.route('**/api/v1/documents', route => route.abort());
-  const replace = page.getByRole('button',{name:'Remplacer par une nouvelle version fictive'}).first();
+  const replace = page.getByRole('button',{name:'Remplacer le permis',exact:true});
   await replace.click(); await expect(page.getByRole('dialog',{name:'Action non réalisée'})).toBeVisible();
   await page.keyboard.press('Escape'); await expect(replace).toBeFocused();
 

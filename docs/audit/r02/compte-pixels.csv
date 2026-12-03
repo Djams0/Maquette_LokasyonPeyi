@@ -1,0 +1,15 @@
+capture,pixels,amplitude_max,boite,pixels_capsule
+acc-01-1440,0,0,,0
+acc-01-390,0,0,,0
+acc-02-1440,0,0,,0
+acc-02-390,0,0,,0
+acc-03-owner-1440,0,0,,0
+acc-03-owner-390,77682,237,10 116 380 779,0
+acc-03-renter-1440,0,0,,0
+acc-03-renter-390,77732,237,10 116 380 779,0
+acc-04-pending-1440,0,0,,0
+acc-04-pending-390,75070,238,10 346 380 844,0
+acc-04-rejected-1440,0,0,,0
+acc-04-rejected-390,58767,233,10 346 380 844,0
+acc-04-verified-1440,0,0,,0
+acc-04-verified-390,64595,239,10 346 380 844,0

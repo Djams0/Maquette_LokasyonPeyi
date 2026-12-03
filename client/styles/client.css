@@ -1808,10 +1808,24 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
   background: var(--lp-color-info-bg);
   margin-block-end: var(--lp-space-16);
 }
-#main .account-identity p { margin: 0; }
-#main .account-identity #logout { grid-column: 1 / -1; }
+#main .account-identity p { margin: 0; font-size: var(--lp-text-meta); }
+#main .account-profile-page .account-profile-mobile,
+#main .account-document .account-document-mobile { display: none; }
+#main .account-document .account-document-desktop { display: contents; }
 #main .account-profile-links { gap: 0; }
-#main .account-profile-links #payment-info { justify-self: start; margin-block-start: var(--lp-space-16); }
+#main .account-profile-links .account-item-button {
+  inline-size: 100%;
+  justify-content: flex-start;
+  border: 0;
+  border-block-end: 1px solid var(--line);
+  border-radius: 0;
+  padding-inline: 0;
+  background: transparent;
+  color: var(--ink);
+  font-weight: inherit;
+  text-align: start;
+}
+#main .account-profile-links .account-item-button:is(:hover,:active) { background: transparent; }
 #main .account-profile-layout .list-item,
 #main .account-tools .list-item { min-inline-size: 0; gap: var(--lp-space-12); text-decoration: none; }
 #main .account-profile-layout .list-item > div,
@@ -1838,9 +1852,44 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
 #main .account-document p { margin: var(--lp-space-12) 0 0; }
 #main .account-document button { justify-self: stretch; }
 
+@media (max-width:599px) {
+  #main .account-profile-page :is(.account-profile-desktop,.account-identity .account-logout,.account-profile-rail-section > p),
+  #main .account-document .account-document-desktop { display: none; }
+  #main .account-profile-page .account-profile-mobile { display: block; }
+  #main .account-identity div { min-inline-size: 0; }
+  #main .account-profile-page .account-identity h1 { margin-block-end: var(--lp-space-4); }
+  #main .account-profile-layout .list-item {
+    padding-block: var(--lp-space-8);
+    overflow-wrap: anywhere;
+  }
+  #main .account-profile-page .account-profile-rail {
+    gap: 0;
+    padding: var(--lp-space-16);
+    border: 1px solid var(--line);
+    border-radius: var(--lp-radius-card);
+    background: var(--lp-color-surface);
+  }
+  #main .account-profile-rail > h2 { margin: 0; }
+  #main .account-profile-rail .account-profile-rail-section {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  #main .account-profile-signout { margin-block-start: var(--lp-space-16); }
+  #main .account-profile-signout .account-logout { inline-size: 100%; }
+
+  #main .account-document-page .account-document-list { gap: var(--lp-space-12); }
+  #main .account-document-page .account-document { gap: var(--lp-space-12); padding: var(--lp-space-12); }
+  #main .account-document-heading { flex-direction: column; align-items: flex-start; gap: var(--lp-space-4); }
+  #main .account-document p .account-document-mobile { display: inline; }
+  #main .account-document .badge.account-document-mobile { display: inline-flex; }
+  #main .account-document p { margin-block-start: var(--lp-space-8); }
+}
+
 @media (min-width:600px) {
   #main .account-identity { grid-template-columns: auto minmax(0,1fr) auto; }
-  #main .account-identity #logout { grid-column: auto; }
+  #main .account-identity p { font-size: inherit; }
   #main .account-document { grid-template-columns: minmax(0,1fr) minmax(0,35%); }
 }
 
@@ -1864,6 +1913,7 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
   #main .account-auth-caption { padding: var(--lp-space-16); border-radius: var(--lp-radius-control); background: var(--lp-color-v32-deep); color: white; }
   #main .account-auth-caption p { font: 500 var(--lp-text-section)/var(--lp-leading-section) var(--lp-font-editorial); margin-block-end: var(--lp-space-8); }
   #main .account-auth-caption small { color: inherit; }
+  #main .account-auth-eyebrow { display: block; margin-block-end: var(--lp-space-8); color: var(--lp-color-ochre); font-size: var(--lp-text-meta); font-weight: var(--lp-weight-strong); letter-spacing: .04em; text-transform: uppercase; }
   #main .account-auth-photo figcaption { font-size: var(--lp-text-meta); }
   #main .account-auth-photo figcaption a { display: inline-flex; align-items: center; min-block-size: 44px; }
 }

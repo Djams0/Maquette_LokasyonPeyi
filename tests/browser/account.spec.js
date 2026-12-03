@@ -102,6 +102,10 @@ test('compte : inscription valide requise, refus API et confirmation après rép
   await submit.click();
   await expect(name).toBeFocused();
   await expect(name).toHaveAttribute('aria-invalid','true');
+  await name.fill('S');
+  await submit.click();
+  await expect(name).toBeFocused();
+  await expect(name).toHaveValue('S');
   await name.fill('Sasha Test');
   await submit.click();
   await expect(consent).toBeFocused();
@@ -109,6 +113,7 @@ test('compte : inscription valide requise, refus API et confirmation après rép
   await page.route('**/api/v1/register',route => route.fulfill({status:422,json:{error:'Prénom fictif requis.'}}),{times:1});
   await submit.click();
   await expect(form(page).getByRole('alert')).toHaveText('Prénom fictif requis.');
+  await expect(form(page).getByRole('alert')).toBeFocused();
   await expect(name).toHaveValue('Sasha Test');
   await expect(consent).toBeChecked();
   await info.attach('Inscription refusée · 390px',{body:await page.screenshot(),contentType:'image/png'});
@@ -163,7 +168,8 @@ test('compte : pièces requises, contrôle, motif, et version retrouvée après 
   await expect(card).toContainText('À compléter');
   await permit.getByRole('button',{name:'Envoyer une pièce fictive',exact:true}).click();
   await expect(permit).toContainText('version 1');
-  await expect(permit).toContainText('En attente de contrôle');
+  await expect(permit.getByText('En attente',{exact:true})).toBeVisible();
+  await expect(permit.locator('p.muted')).toHaveText('En attente de contrôle · version 1',{useInnerText:true});
   const current = target.store.db.documents.find(doc => doc.userId === actor.id && doc.kind === 'Permis');
   expect((await page.request.post(admin+'/api/v1/session',{data:{persona:'admin'}})).ok()).toBe(true);
   const decide = (decision,version,reason) => page.request.post(admin+`/api/v1/admin/documents/${current.id}`,{data:{
@@ -171,7 +177,8 @@ test('compte : pièces requises, contrôle, motif, et version retrouvée après 
   }});
   expect((await decide('rejected',1,'Le justificatif synthétique est illisible.')).ok()).toBe(true);
   await page.reload();
-  await expect(permit).toContainText('Refusé');
+  await expect(permit.getByText('À remplacer',{exact:true})).toBeVisible();
+  await expect(permit.locator('p.muted')).toHaveText('Refusé · version 1',{useInnerText:true});
   await expect(permit).toContainText('Le justificatif synthétique est illisible.');
   await info.attach('Permis refusé et identité requise · 390px',{body:await page.screenshot(),contentType:'image/png'});
   let writes = 0;
@@ -180,7 +187,7 @@ test('compte : pièces requises, contrôle, motif, et version retrouvée après 
     expect((await route.fetch()).ok()).toBe(true);
     await route.abort();
   },{times:1});
-  await permit.getByRole('button',{name:'Remplacer par une nouvelle version fictive'}).click();
+  await permit.getByRole('button',{name:'Remplacer le permis',exact:true}).click();
   await expect(permit).toContainText('version 2');
   await expect(permit).toContainText('En attente de contrôle');
   await expect(permit).not.toContainText('Le justificatif synthétique est illisible.');
@@ -189,13 +196,64 @@ test('compte : pièces requises, contrôle, motif, et version retrouvée après 
   await page.reload();
   await expect(permit).toContainText('Vérifié · simulation');
   await expect(permit).toContainText('version 2');
+
+  await page.getByRole('link',{name:'Retour au profil',exact:true}).click();
+  await expect(page.getByRole('heading',{name:'Mon profil',exact:true})).toBeVisible();
+  expect((await page.request.post(client+'/api/v1/session',{data:{persona:'newcomer'}})).ok()).toBe(true);
+  await page.goBack();
+  await expect(permit.locator('p.muted')).toHaveText('En attente de contrôle · version 1',{useInnerText:true});
+  await expect(permit.getByText('Lisibilité vérifiée sur la version synthétique.')).toHaveCount(0);
+  expect(target.store.db.documents.find(doc => doc.id === current.id).version).toBe(2);
+});
+
+test('compte : profil mobile compact, accès par rôle et déconnexion au clavier', async ({page}) => {
+  await page.setViewportSize({width:390,height:844});
+  const signIn = async persona => expect((await page.request.post(client+'/api/v1/session',{data:{persona}})).ok()).toBe(true);
+  const main = page.locator('#main');
+  const identity = main.locator('.account-identity');
+  const logout = main.getByRole('button',{name:'Se déconnecter',exact:true});
+  await signIn('renter');
+  await page.goto(client+'/profile');
+  await expect(identity).toContainText('Camille Démo');
+  await expect(identity.getByRole('button')).toHaveCount(0);
+  await expect(main.getByRole('heading',{name:'Aide et espace propriétaire',exact:true})).toBeInViewport();
+  await expect(main.getByRole('link',{name:'Devenir propriétaire',exact:true})).toHaveAttribute('href','/owner/start');
+  const payment = main.getByRole('button',{name:'Moyens de paiement',exact:true});
+  await payment.press('Enter');
+  await expect(page.getByRole('dialog',{name:'Moyens de paiement',exact:true})).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(payment).toBeFocused();
+
+  await page.goto(client+'/faq');
+  await signIn('owner');
+  await page.goBack();
+  await expect(identity).toContainText('Noa Démo');
+  await expect(identity).not.toContainText('Camille Démo');
+  await expect(main.getByRole('link',{name:'Devenir propriétaire',exact:true})).toHaveCount(0);
+  await expect(main.getByRole('link',{name:'Ouvrir mon espace propriétaire',exact:true})).toHaveAttribute('href','/owner');
+  await page.setViewportSize({width:1440,height:960});
+  await expect(identity.getByRole('button',{name:'Se déconnecter',exact:true})).toBeVisible();
+  await page.setViewportSize({width:320,height:844});
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await main.getByRole('link',{name:'Mes dossiers',exact:true}).focus();
+  await page.keyboard.press('Tab');
+  await expect(logout).toBeFocused();
+  await expect.poll(() => logout.evaluate(button => {
+    const {x,y,width,height} = button.getBoundingClientRect();
+    return height >= 44 && button.contains(document.elementFromPoint(x+width/2,y+height/2));
+  })).toBe(true);
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(client+'/');
+  await page.goBack();
+  await expect(page).toHaveURL(client+'/login?next=%2Fprofile');
+  await expect(identity).toHaveCount(0);
 });
 
 test('compte : envoi interrompu avant écriture et reprise avec la même clé', async ({page}) => {
   expect((await page.request.post(client+'/api/v1/session',{data:{persona:'newcomer'}})).ok()).toBe(true);
   await page.goto(client+'/profile/documents');
   const permit = documentCard(page,'Permis de conduire');
-  const submit = permit.getByRole('button',{name:'Remplacer par une nouvelle version fictive'});
+  const submit = permit.getByRole('button',{name:'Remplacer le permis',exact:true});
   const keys = [];
   await page.route('**/api/v1/documents',async route => {
     keys.push(route.request().headers()['idempotency-key']);

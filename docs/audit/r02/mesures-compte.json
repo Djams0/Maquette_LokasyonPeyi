@@ -1,0 +1,3954 @@
+{
+  "avant": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "Connexion",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour à Explorer",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                120,
+                390,
+                590.796875
+              ],
+              "text": "Se connecter\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nCompte de démonstration\nCamille Démo\nNoa Démo\nAlex Démo\nLou Démo\nLocataire fictif 1\nLocataire fictif 2\nLocataire fictif 3\nLocataire fictif 4\nLocataire fictif 5\nLocataire fictif 6\nLocataire fictif 7\nLocataire fictif 8\nLocataire fictif 9\nLocataire fictif 10\nPropriétaire fictif 1\nPropriétaire fictif 2\nPropriétaire fictif 3\nPropriétaire fictif 4\nPropriétaire fictif 5\nPropriétaire fictif 6\nPropriétaire fictif 7\nPropriétaire fictif 8\nPropriétaire fictif 9\nPropriétaire fictif 10\nEntrer dans la démo\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                33,
+                153,
+                324,
+                33.875
+              ],
+              "text": "Se connecter",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [
+            {
+              "box": [
+                16,
+                136,
+                358,
+                469.921875
+              ],
+              "text": "Se connecter\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nCompte de démonstration\nCamille Démo\nNoa Démo\nAlex Démo\nLou Démo\nLocataire fictif 1\nLocataire fictif 2\nLocataire fictif 3\nLocataire fictif 4\nLocataire fictif 5\nLocataire fictif 6\nLocataire fictif 7\nLocataire fictif 8\nLocataire fictif 9\nLocataire fictif 10\nPropriétaire fictif 1\nPropriétaire fictif 2\nPropriétaire fictif 3\nPropriétaire fictif 4\nPropriétaire fictif 5\nPropriétaire fictif 6\nPropriétaire fictif 7\nPropriétaire fictif 8\nPropriétaire fictif 9\nPropriétaire fictif 10\nEntrer dans la démo\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          ".account-auth-photo": [],
+          "#auth-form button": [
+            {
+              "box": [
+                33,
+                480.921875,
+                324,
+                48
+              ],
+              "text": "Entrer dans la démo",
+              "href": null
+            }
+          ],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-02",
+        "route": "/register?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "Connexion",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour à Explorer",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                120,
+                390,
+                647.921875
+              ],
+              "text": "Créer un compte démo\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nPrénom fictif\nJe crée uniquement un compte de démonstration.\nCréer mon compte fictif\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                33,
+                153,
+                324,
+                33.875
+              ],
+              "text": "Créer un compte démo",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [
+            {
+              "box": [
+                16,
+                136,
+                358,
+                535.921875
+              ],
+              "text": "Créer un compte démo\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nPrénom fictif\nJe crée uniquement un compte de démonstration.\nCréer mon compte fictif\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          ".account-auth-photo": [],
+          "#auth-form button": [
+            {
+              "box": [
+                33,
+                546.921875,
+                324,
+                48
+              ],
+              "text": "Créer mon compte fictif",
+              "href": null
+            }
+          ],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-03-renter",
+        "route": "/profile",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                1317.71875
+              ],
+              "text": "C\nMon profil\n\nCamille Démo · membre depuis 2025\n\nSe déconnecter\nVotre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement\nEspace propriétaire\n\nDécouvrez comment proposer un véhicule dans la démonstration.\n\nDevenir propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers\nOutils de démonstration",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                93,
+                111,
+                264,
+                33.875
+              ],
+              "text": "Mon profil",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [
+            {
+              "box": [
+                16,
+                94,
+                358,
+                156.875
+              ],
+              "text": "C\nMon profil\n\nCamille Démo · membre depuis 2025\n\nSe déconnecter",
+              "href": null
+            }
+          ],
+          "#logout, .account-logout": [
+            {
+              "box": [
+                93,
+                185.875,
+                150.25,
+                48
+              ],
+              "text": "Se déconnecter",
+              "href": null
+            }
+          ],
+          ".account-profile-links": [
+            {
+              "box": [
+                16,
+                266.875,
+                358,
+                422.96875
+              ],
+              "text": "Votre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-links .list-item": [
+            {
+              "box": [
+                33,
+                311.8125,
+                324,
+                77.015625
+              ],
+              "text": "Documents & vérification\nProfil vérifié",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                33,
+                388.828125,
+                324,
+                77.015625
+              ],
+              "text": "Mes locations\nDemandes et réservations",
+              "href": "/rentals"
+            },
+            {
+              "box": [
+                33,
+                465.84375,
+                324,
+                69
+              ],
+              "text": "Mes avis",
+              "href": "/profile/reviews"
+            },
+            {
+              "box": [
+                33,
+                534.84375,
+                324,
+                69
+              ],
+              "text": "Notifications",
+              "href": "/notifications"
+            },
+            {
+              "box": [
+                33,
+                603.84375,
+                324,
+                69
+              ],
+              "text": "Moyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-layout .operational-rail": [
+            {
+              "box": [
+                16,
+                705.84375,
+                358,
+                490.875
+              ],
+              "text": "Espace propriétaire\n\nDécouvrez comment proposer un véhicule dans la démonstration.\n\nDevenir propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers",
+              "href": null
+            }
+          ],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-03-owner",
+        "route": "/profile",
+        "role": "owner",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nMon parc\nDemandes\nProfil",
+              "href": null
+            }
+          ],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                1455.71875
+              ],
+              "text": "N\nMon profil\n\nNoa Démo · membre depuis 2024\n\nSe déconnecter\nVotre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement\nEspace propriétaire\n\nRetrouvez vos véhicules et les demandes reçues.\n\nOuvrir mon espace propriétaire\nMon parc\nDemandes propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers\nOutils de démonstration",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                93,
+                111,
+                264,
+                33.875
+              ],
+              "text": "Mon profil",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [
+            {
+              "box": [
+                16,
+                94,
+                358,
+                156.875
+              ],
+              "text": "N\nMon profil\n\nNoa Démo · membre depuis 2024\n\nSe déconnecter",
+              "href": null
+            }
+          ],
+          "#logout, .account-logout": [
+            {
+              "box": [
+                93,
+                185.875,
+                150.25,
+                48
+              ],
+              "text": "Se déconnecter",
+              "href": null
+            }
+          ],
+          ".account-profile-links": [
+            {
+              "box": [
+                16,
+                266.875,
+                358,
+                422.96875
+              ],
+              "text": "Votre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-links .list-item": [
+            {
+              "box": [
+                33,
+                311.8125,
+                324,
+                77.015625
+              ],
+              "text": "Documents & vérification\nProfil vérifié",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                33,
+                388.828125,
+                324,
+                77.015625
+              ],
+              "text": "Mes locations\nDemandes et réservations",
+              "href": "/rentals"
+            },
+            {
+              "box": [
+                33,
+                465.84375,
+                324,
+                69
+              ],
+              "text": "Mes avis",
+              "href": "/profile/reviews"
+            },
+            {
+              "box": [
+                33,
+                534.84375,
+                324,
+                69
+              ],
+              "text": "Notifications",
+              "href": "/notifications"
+            },
+            {
+              "box": [
+                33,
+                603.84375,
+                324,
+                69
+              ],
+              "text": "Moyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-layout .operational-rail": [
+            {
+              "box": [
+                16,
+                705.84375,
+                358,
+                628.875
+              ],
+              "text": "Espace propriétaire\n\nRetrouvez vos véhicules et les demandes reçues.\n\nOuvrir mon espace propriétaire\nMon parc\nDemandes propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers",
+              "href": null
+            }
+          ],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                901.828125
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer le permis\nPièce d’identité\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                138,
+                358,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                16,
+                329.921875,
+                358,
+                201.953125
+              ],
+              "text": "Permis de conduire\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                547.875,
+                358,
+                201.953125
+              ],
+              "text": "Pièce d’identité\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                33,
+                346.921875,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                33,
+                564.875,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                33,
+                386.859375,
+                168.0625,
+                28.015625
+              ],
+              "text": "En attente de contrôle",
+              "href": null
+            },
+            {
+              "box": [
+                33,
+                604.8125,
+                168.0625,
+                28.015625
+              ],
+              "text": "En attente de contrôle",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                33,
+                466.875,
+                324,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                33,
+                684.828125,
+                324,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                941.953125
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis\nPièce d’identité\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                138,
+                358,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                16,
+                329.921875,
+                358,
+                222.015625
+              ],
+              "text": "Permis de conduire\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                567.9375,
+                358,
+                222.015625
+              ],
+              "text": "Pièce d’identité\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                33,
+                346.953125,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                33,
+                584.96875,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                243.8125,
+                346.921875,
+                68.609375,
+                28.015625
+              ],
+              "text": "Refusé",
+              "href": null
+            },
+            {
+              "box": [
+                207.3125,
+                584.9375,
+                68.609375,
+                28.015625
+              ],
+              "text": "Refusé",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                33,
+                486.9375,
+                324,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                33,
+                724.953125,
+                324,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                981.890625
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis\nPièce d’identité\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                138,
+                358,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                16,
+                329.921875,
+                358,
+                261.953125
+              ],
+              "text": "Permis de conduire\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                607.875,
+                358,
+                222.015625
+              ],
+              "text": "Pièce d’identité\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                33,
+                346.921875,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                33,
+                624.90625,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                33,
+                386.859375,
+                145.25,
+                28.015625
+              ],
+              "text": "Vérifié · simulation",
+              "href": null
+            },
+            {
+              "box": [
+                207.3125,
+                624.875,
+                145.25,
+                28.015625
+              ],
+              "text": "Vérifié · simulation",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                33,
+                526.875,
+                324,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                33,
+                764.890625,
+                324,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nAide\nConnexion",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour à Explorer",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                132,
+                1280,
+                672
+              ],
+              "text": "Se connecter\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nCompte de démonstration\nCamille Démo\nNoa Démo\nAlex Démo\nLou Démo\nLocataire fictif 1\nLocataire fictif 2\nLocataire fictif 3\nLocataire fictif 4\nLocataire fictif 5\nLocataire fictif 6\nLocataire fictif 7\nLocataire fictif 8\nLocataire fictif 9\nLocataire fictif 10\nPropriétaire fictif 1\nPropriétaire fictif 2\nPropriétaire fictif 3\nPropriétaire fictif 4\nPropriétaire fictif 5\nPropriétaire fictif 6\nPropriétaire fictif 7\nPropriétaire fictif 8\nPropriétaire fictif 9\nPropriétaire fictif 10\nEntrer dans la démo\n\nExplorer sans compte\nLOKASYON PÉYI\n\nUn trajet au départ du Péyi.\n\nRetrouvez vos demandes et vos échanges dans le même espace.\nBourg de Deshaies · Tournasol7 · CC BY 4.0 · recadrage",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                245,
+                173,
+                501.03125,
+                33.875
+              ],
+              "text": "Se connecter",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [
+            {
+              "box": [
+                220,
+                148,
+                551.03125,
+                485.921875
+              ],
+              "text": "Se connecter\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nCompte de démonstration\nCamille Démo\nNoa Démo\nAlex Démo\nLou Démo\nLocataire fictif 1\nLocataire fictif 2\nLocataire fictif 3\nLocataire fictif 4\nLocataire fictif 5\nLocataire fictif 6\nLocataire fictif 7\nLocataire fictif 8\nLocataire fictif 9\nLocataire fictif 10\nPropriétaire fictif 1\nPropriétaire fictif 2\nPropriétaire fictif 3\nPropriétaire fictif 4\nPropriétaire fictif 5\nPropriétaire fictif 6\nPropriétaire fictif 7\nPropriétaire fictif 8\nPropriétaire fictif 9\nPropriétaire fictif 10\nEntrer dans la démo\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          ".account-auth-photo": [
+            {
+              "box": [
+                787.03125,
+                148,
+                432.96875,
+                485.921875
+              ],
+              "text": "LOKASYON PÉYI\n\nUn trajet au départ du Péyi.\n\nRetrouvez vos demandes et vos échanges dans le même espace.\nBourg de Deshaies · Tournasol7 · CC BY 4.0 · recadrage",
+              "href": null
+            }
+          ],
+          "#auth-form button": [
+            {
+              "box": [
+                245,
+                500.921875,
+                501.03125,
+                48
+              ],
+              "text": "Entrer dans la démo",
+              "href": null
+            }
+          ],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-02",
+        "route": "/register?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nAide\nConnexion",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour à Explorer",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                132,
+                1280,
+                672
+              ],
+              "text": "Créer un compte démo\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nPrénom fictif\nJe crée uniquement un compte de démonstration.\nCréer mon compte fictif\n\nExplorer sans compte\nLOKASYON PÉYI\n\nUn trajet au départ du Péyi.\n\nRetrouvez vos demandes et vos échanges dans le même espace.\nBourg de Deshaies · Tournasol7 · CC BY 4.0 · recadrage",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                245,
+                173,
+                501.03125,
+                33.875
+              ],
+              "text": "Créer un compte démo",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [
+            {
+              "box": [
+                220,
+                148,
+                551.03125,
+                534.921875
+              ],
+              "text": "Créer un compte démo\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nPrénom fictif\nJe crée uniquement un compte de démonstration.\nCréer mon compte fictif\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          ".account-auth-photo": [
+            {
+              "box": [
+                787.03125,
+                148,
+                432.96875,
+                534.921875
+              ],
+              "text": "LOKASYON PÉYI\n\nUn trajet au départ du Péyi.\n\nRetrouvez vos demandes et vos échanges dans le même espace.\nBourg de Deshaies · Tournasol7 · CC BY 4.0 · recadrage",
+              "href": null
+            }
+          ],
+          "#auth-form button": [
+            {
+              "box": [
+                245,
+                549.921875,
+                501.03125,
+                48
+              ],
+              "text": "Créer mon compte fictif",
+              "href": null
+            }
+          ],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-03-renter",
+        "route": "/profile",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                879.75
+              ],
+              "text": "C\nMon profil\n\nCamille Démo · membre depuis 2025\n\nSe déconnecter\nVotre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement\nEspace propriétaire\n\nDécouvrez comment proposer un véhicule dans la démonstration.\n\nDevenir propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers\nOutils de démonstration",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                205,
+                141,
+                927.75,
+                33.875
+              ],
+              "text": "Mon profil",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [
+            {
+              "box": [
+                120,
+                116,
+                1200,
+                115.875
+              ],
+              "text": "C\nMon profil\n\nCamille Démo · membre depuis 2025\n\nSe déconnecter",
+              "href": null
+            }
+          ],
+          "#logout, .account-logout": [
+            {
+              "box": [
+                1144.75,
+                149.9375,
+                150.25,
+                48
+              ],
+              "text": "Se déconnecter",
+              "href": null
+            }
+          ],
+          ".account-profile-links": [
+            {
+              "box": [
+                120,
+                247.875,
+                816,
+                438.96875
+              ],
+              "text": "Votre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-links .list-item": [
+            {
+              "box": [
+                145,
+                300.8125,
+                766,
+                77.015625
+              ],
+              "text": "Documents & vérification\nProfil vérifié",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                145,
+                377.828125,
+                766,
+                77.015625
+              ],
+              "text": "Mes locations\nDemandes et réservations",
+              "href": "/rentals"
+            },
+            {
+              "box": [
+                145,
+                454.84375,
+                766,
+                69
+              ],
+              "text": "Mes avis",
+              "href": "/profile/reviews"
+            },
+            {
+              "box": [
+                145,
+                523.84375,
+                766,
+                69
+              ],
+              "text": "Notifications",
+              "href": "/notifications"
+            },
+            {
+              "box": [
+                145,
+                592.84375,
+                766,
+                69
+              ],
+              "text": "Moyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-layout .operational-rail": [
+            {
+              "box": [
+                960,
+                247.875,
+                360,
+                522.875
+              ],
+              "text": "Espace propriétaire\n\nDécouvrez comment proposer un véhicule dans la démonstration.\n\nDevenir propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers",
+              "href": null
+            }
+          ],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-03-owner",
+        "route": "/profile",
+        "role": "owner",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nMon parc\nDemandes\nProfil\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                1017.75
+              ],
+              "text": "N\nMon profil\n\nNoa Démo · membre depuis 2024\n\nSe déconnecter\nVotre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement\nEspace propriétaire\n\nRetrouvez vos véhicules et les demandes reçues.\n\nOuvrir mon espace propriétaire\nMon parc\nDemandes propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers\nOutils de démonstration",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                205,
+                141,
+                927.75,
+                33.875
+              ],
+              "text": "Mon profil",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [
+            {
+              "box": [
+                120,
+                116,
+                1200,
+                115.875
+              ],
+              "text": "N\nMon profil\n\nNoa Démo · membre depuis 2024\n\nSe déconnecter",
+              "href": null
+            }
+          ],
+          "#logout, .account-logout": [
+            {
+              "box": [
+                1144.75,
+                149.9375,
+                150.25,
+                48
+              ],
+              "text": "Se déconnecter",
+              "href": null
+            }
+          ],
+          ".account-profile-links": [
+            {
+              "box": [
+                120,
+                247.875,
+                816,
+                438.96875
+              ],
+              "text": "Votre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-links .list-item": [
+            {
+              "box": [
+                145,
+                300.8125,
+                766,
+                77.015625
+              ],
+              "text": "Documents & vérification\nProfil vérifié",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                145,
+                377.828125,
+                766,
+                77.015625
+              ],
+              "text": "Mes locations\nDemandes et réservations",
+              "href": "/rentals"
+            },
+            {
+              "box": [
+                145,
+                454.84375,
+                766,
+                69
+              ],
+              "text": "Mes avis",
+              "href": "/profile/reviews"
+            },
+            {
+              "box": [
+                145,
+                523.84375,
+                766,
+                69
+              ],
+              "text": "Notifications",
+              "href": "/notifications"
+            },
+            {
+              "box": [
+                145,
+                592.84375,
+                766,
+                69
+              ],
+              "text": "Moyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-layout .operational-rail": [
+            {
+              "box": [
+                960,
+                247.875,
+                360,
+                660.875
+              ],
+              "text": "Espace propriétaire\n\nRetrouvez vos véhicules et les demandes reçues.\n\nOuvrir mon espace propriétaire\nMon parc\nDemandes propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers",
+              "href": null
+            }
+          ],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                672
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer le permis\nPièce d’identité\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                280,
+                160,
+                880,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                280,
+                331.90625,
+                880,
+                114.015625
+              ],
+              "text": "Permis de conduire\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                280,
+                461.921875,
+                880,
+                114.015625
+              ],
+              "text": "Pièce d’identité\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                305,
+                356.9375,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                305,
+                486.953125,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                515.8125,
+                356.90625,
+                168.0625,
+                28.015625
+              ],
+              "text": "En attente de contrôle",
+              "href": null
+            },
+            {
+              "box": [
+                479.3125,
+                486.921875,
+                168.0625,
+                28.015625
+              ],
+              "text": "En attente de contrôle",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                844.5,
+                364.90625,
+                290.5,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                844.5,
+                494.921875,
+                290.5,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nMon parc\nDemandes\nProfil\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                751.9375
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis\nPièce d’identité\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                280,
+                160,
+                880,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                280,
+                331.90625,
+                880,
+                174.015625
+              ],
+              "text": "Permis de conduire\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                280,
+                521.921875,
+                880,
+                174.015625
+              ],
+              "text": "Pièce d’identité\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                305,
+                356.9375,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                305,
+                546.953125,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                515.8125,
+                356.90625,
+                68.609375,
+                28.015625
+              ],
+              "text": "Refusé",
+              "href": null
+            },
+            {
+              "box": [
+                479.3125,
+                546.921875,
+                68.609375,
+                28.015625
+              ],
+              "text": "Refusé",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                844.5,
+                394.90625,
+                290.5,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                844.5,
+                584.921875,
+                290.5,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                751.9375
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis\nPièce d’identité\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                280,
+                160,
+                880,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                280,
+                331.90625,
+                880,
+                174.015625
+              ],
+              "text": "Permis de conduire\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                280,
+                521.921875,
+                880,
+                174.015625
+              ],
+              "text": "Pièce d’identité\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                305,
+                356.9375,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                305,
+                546.953125,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                515.8125,
+                356.90625,
+                145.25,
+                28.015625
+              ],
+              "text": "Vérifié · simulation",
+              "href": null
+            },
+            {
+              "box": [
+                479.3125,
+                546.921875,
+                145.25,
+                28.015625
+              ],
+              "text": "Vérifié · simulation",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                844.5,
+                394.90625,
+                290.5,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                844.5,
+                584.921875,
+                290.5,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      }
+    ]
+  },
+  "apres": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "Connexion",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour à Explorer",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                120,
+                390,
+                590.796875
+              ],
+              "text": "Se connecter\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nCompte de démonstration\nCamille Démo\nNoa Démo\nAlex Démo\nLou Démo\nLocataire fictif 1\nLocataire fictif 2\nLocataire fictif 3\nLocataire fictif 4\nLocataire fictif 5\nLocataire fictif 6\nLocataire fictif 7\nLocataire fictif 8\nLocataire fictif 9\nLocataire fictif 10\nPropriétaire fictif 1\nPropriétaire fictif 2\nPropriétaire fictif 3\nPropriétaire fictif 4\nPropriétaire fictif 5\nPropriétaire fictif 6\nPropriétaire fictif 7\nPropriétaire fictif 8\nPropriétaire fictif 9\nPropriétaire fictif 10\nEntrer dans la démo\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                33,
+                153,
+                324,
+                33.875
+              ],
+              "text": "Se connecter",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [
+            {
+              "box": [
+                16,
+                136,
+                358,
+                469.921875
+              ],
+              "text": "Se connecter\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nCompte de démonstration\nCamille Démo\nNoa Démo\nAlex Démo\nLou Démo\nLocataire fictif 1\nLocataire fictif 2\nLocataire fictif 3\nLocataire fictif 4\nLocataire fictif 5\nLocataire fictif 6\nLocataire fictif 7\nLocataire fictif 8\nLocataire fictif 9\nLocataire fictif 10\nPropriétaire fictif 1\nPropriétaire fictif 2\nPropriétaire fictif 3\nPropriétaire fictif 4\nPropriétaire fictif 5\nPropriétaire fictif 6\nPropriétaire fictif 7\nPropriétaire fictif 8\nPropriétaire fictif 9\nPropriétaire fictif 10\nEntrer dans la démo\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          ".account-auth-photo": [],
+          "#auth-form button": [
+            {
+              "box": [
+                33,
+                480.921875,
+                324,
+                48
+              ],
+              "text": "Entrer dans la démo",
+              "href": null
+            }
+          ],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-02",
+        "route": "/register?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "Connexion",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour à Explorer",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                120,
+                390,
+                647.921875
+              ],
+              "text": "Créer un compte démo\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nPrénom fictif\nJe crée uniquement un compte de démonstration.\nCréer mon compte fictif\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                33,
+                153,
+                324,
+                33.875
+              ],
+              "text": "Créer un compte démo",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [
+            {
+              "box": [
+                16,
+                136,
+                358,
+                535.921875
+              ],
+              "text": "Créer un compte démo\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nPrénom fictif\nJe crée uniquement un compte de démonstration.\nCréer mon compte fictif\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          ".account-auth-photo": [],
+          "#auth-form button": [
+            {
+              "box": [
+                33,
+                546.921875,
+                324,
+                48
+              ],
+              "text": "Créer mon compte fictif",
+              "href": null
+            }
+          ],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-03-renter",
+        "route": "/profile",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                1020.78125
+              ],
+              "text": "C\nMon profil\n\nCamille Démo · membre depuis 2025\n\nVotre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement\nAide et espace propriétaire\nDevenir propriétaire\nQuestions fréquentes\nContacter l’assistance\nMes dossiers\nSe déconnecter\nOutils de démonstration",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                93,
+                111,
+                264,
+                33.875
+              ],
+              "text": "Mon profil",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [
+            {
+              "box": [
+                16,
+                94,
+                358,
+                92.875
+              ],
+              "text": "C\nMon profil\n\nCamille Démo · membre depuis 2025",
+              "href": null
+            }
+          ],
+          "#logout, .account-logout": [
+            {
+              "box": [
+                16,
+                851.78125,
+                358,
+                48
+              ],
+              "text": "Se déconnecter",
+              "href": null
+            }
+          ],
+          ".account-profile-links": [
+            {
+              "box": [
+                16,
+                202.875,
+                358,
+                342.96875
+              ],
+              "text": "Votre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-links .list-item": [
+            {
+              "box": [
+                33,
+                247.8125,
+                324,
+                61.015625
+              ],
+              "text": "Documents & vérification\nProfil vérifié",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                33,
+                308.828125,
+                324,
+                61.015625
+              ],
+              "text": "Mes locations\nDemandes et réservations",
+              "href": "/rentals"
+            },
+            {
+              "box": [
+                33,
+                369.84375,
+                324,
+                53
+              ],
+              "text": "Mes avis",
+              "href": "/profile/reviews"
+            },
+            {
+              "box": [
+                33,
+                422.84375,
+                324,
+                53
+              ],
+              "text": "Notifications",
+              "href": "/notifications"
+            },
+            {
+              "box": [
+                33,
+                475.84375,
+                324,
+                53
+              ],
+              "text": "Moyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-layout .operational-rail": [
+            {
+              "box": [
+                16,
+                561.84375,
+                358,
+                273.9375
+              ],
+              "text": "Aide et espace propriétaire\nDevenir propriétaire\nQuestions fréquentes\nContacter l’assistance\nMes dossiers",
+              "href": null
+            }
+          ],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-03-owner",
+        "route": "/profile",
+        "role": "owner",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nMon parc\nDemandes\nProfil",
+              "href": null
+            }
+          ],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                1126.78125
+              ],
+              "text": "N\nMon profil\n\nNoa Démo · membre depuis 2024\n\nVotre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement\nAide et espace propriétaire\nOuvrir mon espace propriétaire\nMon parc\nDemandes propriétaire\nQuestions fréquentes\nContacter l’assistance\nMes dossiers\nSe déconnecter\nOutils de démonstration",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                93,
+                111,
+                264,
+                33.875
+              ],
+              "text": "Mon profil",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [
+            {
+              "box": [
+                16,
+                94,
+                358,
+                92.875
+              ],
+              "text": "N\nMon profil\n\nNoa Démo · membre depuis 2024",
+              "href": null
+            }
+          ],
+          "#logout, .account-logout": [
+            {
+              "box": [
+                16,
+                957.78125,
+                358,
+                48
+              ],
+              "text": "Se déconnecter",
+              "href": null
+            }
+          ],
+          ".account-profile-links": [
+            {
+              "box": [
+                16,
+                202.875,
+                358,
+                342.96875
+              ],
+              "text": "Votre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-links .list-item": [
+            {
+              "box": [
+                33,
+                247.8125,
+                324,
+                61.015625
+              ],
+              "text": "Documents & vérification\nProfil vérifié",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                33,
+                308.828125,
+                324,
+                61.015625
+              ],
+              "text": "Mes locations\nDemandes et réservations",
+              "href": "/rentals"
+            },
+            {
+              "box": [
+                33,
+                369.84375,
+                324,
+                53
+              ],
+              "text": "Mes avis",
+              "href": "/profile/reviews"
+            },
+            {
+              "box": [
+                33,
+                422.84375,
+                324,
+                53
+              ],
+              "text": "Notifications",
+              "href": "/notifications"
+            },
+            {
+              "box": [
+                33,
+                475.84375,
+                324,
+                53
+              ],
+              "text": "Moyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-layout .operational-rail": [
+            {
+              "box": [
+                16,
+                561.84375,
+                358,
+                379.9375
+              ],
+              "text": "Aide et espace propriétaire\nOuvrir mon espace propriétaire\nMon parc\nDemandes propriétaire\nQuestions fréquentes\nContacter l’assistance\nMes dossiers",
+              "href": null
+            }
+          ],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                849.828125
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nEn attente\n\nEn attente de contrôle · version 1\n\nRemplacer le permis\nPièce d’identité\nEn attente\n\nEn attente de contrôle · version 1\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                138,
+                358,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                16,
+                329.921875,
+                358,
+                177.953125
+              ],
+              "text": "Permis de conduire\nEn attente\n\nEn attente de contrôle · version 1\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                519.875,
+                358,
+                177.953125
+              ],
+              "text": "Pièce d’identité\nEn attente\n\nEn attente de contrôle · version 1\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                29,
+                342.921875,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                29,
+                532.875,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                29,
+                374.859375,
+                90.96875,
+                28.015625
+              ],
+              "text": "En attente",
+              "href": null
+            },
+            {
+              "box": [
+                29,
+                564.8125,
+                90.96875,
+                28.015625
+              ],
+              "text": "En attente",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                29,
+                446.875,
+                332,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                29,
+                636.828125,
+                332,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                961.828125
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nÀ remplacer\n\nRefusé · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis\nPièce d’identité\nÀ remplacer\n\nRefusé · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                138,
+                358,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                16,
+                329.921875,
+                358,
+                233.953125
+              ],
+              "text": "Permis de conduire\nÀ remplacer\n\nRefusé · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                575.875,
+                358,
+                233.953125
+              ],
+              "text": "Pièce d’identité\nÀ remplacer\n\nRefusé · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                29,
+                342.921875,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                29,
+                588.875,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                29,
+                374.859375,
+                103.53125,
+                28.015625
+              ],
+              "text": "À remplacer",
+              "href": null
+            },
+            {
+              "box": [
+                29,
+                620.8125,
+                103.53125,
+                28.015625
+              ],
+              "text": "À remplacer",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                29,
+                502.875,
+                332,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                29,
+                748.828125,
+                332,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                961.828125
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis\nPièce d’identité\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                138,
+                358,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                16,
+                329.921875,
+                358,
+                233.953125
+              ],
+              "text": "Permis de conduire\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                575.875,
+                358,
+                233.953125
+              ],
+              "text": "Pièce d’identité\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                29,
+                342.921875,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                29,
+                588.875,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                29,
+                374.859375,
+                145.25,
+                28.015625
+              ],
+              "text": "Vérifié · simulation",
+              "href": null
+            },
+            {
+              "box": [
+                29,
+                620.8125,
+                145.25,
+                28.015625
+              ],
+              "text": "Vérifié · simulation",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                29,
+                502.875,
+                332,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                29,
+                748.828125,
+                332,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nAide\nConnexion",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour à Explorer",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                132,
+                1280,
+                672
+              ],
+              "text": "Se connecter\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nCompte de démonstration\nCamille Démo\nNoa Démo\nAlex Démo\nLou Démo\nLocataire fictif 1\nLocataire fictif 2\nLocataire fictif 3\nLocataire fictif 4\nLocataire fictif 5\nLocataire fictif 6\nLocataire fictif 7\nLocataire fictif 8\nLocataire fictif 9\nLocataire fictif 10\nPropriétaire fictif 1\nPropriétaire fictif 2\nPropriétaire fictif 3\nPropriétaire fictif 4\nPropriétaire fictif 5\nPropriétaire fictif 6\nPropriétaire fictif 7\nPropriétaire fictif 8\nPropriétaire fictif 9\nPropriétaire fictif 10\nEntrer dans la démo\n\nExplorer sans compte\nLOKASYON PÉYI\n\nUn trajet au départ du Péyi.\n\nRetrouvez vos demandes et vos échanges dans le même espace.\nBourg de Deshaies · Tournasol7 · CC BY 4.0 · recadrage",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                245,
+                173,
+                501.03125,
+                33.875
+              ],
+              "text": "Se connecter",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [
+            {
+              "box": [
+                220,
+                148,
+                551.03125,
+                485.921875
+              ],
+              "text": "Se connecter\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nCompte de démonstration\nCamille Démo\nNoa Démo\nAlex Démo\nLou Démo\nLocataire fictif 1\nLocataire fictif 2\nLocataire fictif 3\nLocataire fictif 4\nLocataire fictif 5\nLocataire fictif 6\nLocataire fictif 7\nLocataire fictif 8\nLocataire fictif 9\nLocataire fictif 10\nPropriétaire fictif 1\nPropriétaire fictif 2\nPropriétaire fictif 3\nPropriétaire fictif 4\nPropriétaire fictif 5\nPropriétaire fictif 6\nPropriétaire fictif 7\nPropriétaire fictif 8\nPropriétaire fictif 9\nPropriétaire fictif 10\nEntrer dans la démo\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          ".account-auth-photo": [
+            {
+              "box": [
+                787.03125,
+                148,
+                432.96875,
+                485.921875
+              ],
+              "text": "LOKASYON PÉYI\n\nUn trajet au départ du Péyi.\n\nRetrouvez vos demandes et vos échanges dans le même espace.\nBourg de Deshaies · Tournasol7 · CC BY 4.0 · recadrage",
+              "href": null
+            }
+          ],
+          "#auth-form button": [
+            {
+              "box": [
+                245,
+                500.921875,
+                501.03125,
+                48
+              ],
+              "text": "Entrer dans la démo",
+              "href": null
+            }
+          ],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-02",
+        "route": "/register?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nAide\nConnexion",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour à Explorer",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                132,
+                1280,
+                672
+              ],
+              "text": "Créer un compte démo\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nPrénom fictif\nJe crée uniquement un compte de démonstration.\nCréer mon compte fictif\n\nExplorer sans compte\nLOKASYON PÉYI\n\nUn trajet au départ du Péyi.\n\nRetrouvez vos demandes et vos échanges dans le même espace.\nBourg de Deshaies · Tournasol7 · CC BY 4.0 · recadrage",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                245,
+                173,
+                501.03125,
+                33.875
+              ],
+              "text": "Créer un compte démo",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [
+            {
+              "box": [
+                220,
+                148,
+                551.03125,
+                534.921875
+              ],
+              "text": "Créer un compte démo\n\nRetrouvez vos locations et vos échanges.\n\nConnexion\nInscription\nMode démonstration\nUtilisez uniquement une identité fictive.\nPrénom fictif\nJe crée uniquement un compte de démonstration.\nCréer mon compte fictif\n\nExplorer sans compte",
+              "href": null
+            }
+          ],
+          ".account-auth-photo": [
+            {
+              "box": [
+                787.03125,
+                148,
+                432.96875,
+                534.921875
+              ],
+              "text": "LOKASYON PÉYI\n\nUn trajet au départ du Péyi.\n\nRetrouvez vos demandes et vos échanges dans le même espace.\nBourg de Deshaies · Tournasol7 · CC BY 4.0 · recadrage",
+              "href": null
+            }
+          ],
+          "#auth-form button": [
+            {
+              "box": [
+                245,
+                549.921875,
+                501.03125,
+                48
+              ],
+              "text": "Créer mon compte fictif",
+              "href": null
+            }
+          ],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-03-renter",
+        "route": "/profile",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                879.75
+              ],
+              "text": "C\nMon profil\n\nCamille Démo · membre depuis 2025\n\nSe déconnecter\nVotre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement\nEspace propriétaire\n\nDécouvrez comment proposer un véhicule dans la démonstration.\n\nDevenir propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers\nOutils de démonstration",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                205,
+                141,
+                927.75,
+                33.875
+              ],
+              "text": "Mon profil",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [
+            {
+              "box": [
+                120,
+                116,
+                1200,
+                115.875
+              ],
+              "text": "C\nMon profil\n\nCamille Démo · membre depuis 2025\n\nSe déconnecter",
+              "href": null
+            }
+          ],
+          "#logout, .account-logout": [
+            {
+              "box": [
+                1144.75,
+                149.9375,
+                150.25,
+                48
+              ],
+              "text": "Se déconnecter",
+              "href": null
+            }
+          ],
+          ".account-profile-links": [
+            {
+              "box": [
+                120,
+                247.875,
+                816,
+                438.96875
+              ],
+              "text": "Votre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-links .list-item": [
+            {
+              "box": [
+                145,
+                300.8125,
+                766,
+                77.015625
+              ],
+              "text": "Documents & vérification\nProfil vérifié",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                145,
+                377.828125,
+                766,
+                77.015625
+              ],
+              "text": "Mes locations\nDemandes et réservations",
+              "href": "/rentals"
+            },
+            {
+              "box": [
+                145,
+                454.84375,
+                766,
+                69
+              ],
+              "text": "Mes avis",
+              "href": "/profile/reviews"
+            },
+            {
+              "box": [
+                145,
+                523.84375,
+                766,
+                69
+              ],
+              "text": "Notifications",
+              "href": "/notifications"
+            },
+            {
+              "box": [
+                145,
+                592.84375,
+                766,
+                69
+              ],
+              "text": "Moyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-layout .operational-rail": [
+            {
+              "box": [
+                960,
+                247.875,
+                360,
+                522.875
+              ],
+              "text": "Espace propriétaire\n\nDécouvrez comment proposer un véhicule dans la démonstration.\n\nDevenir propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers",
+              "href": null
+            }
+          ],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-03-owner",
+        "route": "/profile",
+        "role": "owner",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nMon parc\nDemandes\nProfil\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                1017.75
+              ],
+              "text": "N\nMon profil\n\nNoa Démo · membre depuis 2024\n\nSe déconnecter\nVotre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement\nEspace propriétaire\n\nRetrouvez vos véhicules et les demandes reçues.\n\nOuvrir mon espace propriétaire\nMon parc\nDemandes propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers\nOutils de démonstration",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                205,
+                141,
+                927.75,
+                33.875
+              ],
+              "text": "Mon profil",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [
+            {
+              "box": [
+                120,
+                116,
+                1200,
+                115.875
+              ],
+              "text": "N\nMon profil\n\nNoa Démo · membre depuis 2024\n\nSe déconnecter",
+              "href": null
+            }
+          ],
+          "#logout, .account-logout": [
+            {
+              "box": [
+                1144.75,
+                149.9375,
+                150.25,
+                48
+              ],
+              "text": "Se déconnecter",
+              "href": null
+            }
+          ],
+          ".account-profile-links": [
+            {
+              "box": [
+                120,
+                247.875,
+                816,
+                438.96875
+              ],
+              "text": "Votre compte\nDocuments & vérification\nProfil vérifié\nMes locations\nDemandes et réservations\nMes avis\nNotifications\nMoyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-links .list-item": [
+            {
+              "box": [
+                145,
+                300.8125,
+                766,
+                77.015625
+              ],
+              "text": "Documents & vérification\nProfil vérifié",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                145,
+                377.828125,
+                766,
+                77.015625
+              ],
+              "text": "Mes locations\nDemandes et réservations",
+              "href": "/rentals"
+            },
+            {
+              "box": [
+                145,
+                454.84375,
+                766,
+                69
+              ],
+              "text": "Mes avis",
+              "href": "/profile/reviews"
+            },
+            {
+              "box": [
+                145,
+                523.84375,
+                766,
+                69
+              ],
+              "text": "Notifications",
+              "href": "/notifications"
+            },
+            {
+              "box": [
+                145,
+                592.84375,
+                766,
+                69
+              ],
+              "text": "Moyens de paiement",
+              "href": null
+            }
+          ],
+          ".account-profile-layout .operational-rail": [
+            {
+              "box": [
+                960,
+                247.875,
+                360,
+                660.875
+              ],
+              "text": "Espace propriétaire\n\nRetrouvez vos véhicules et les demandes reçues.\n\nOuvrir mon espace propriétaire\nMon parc\nDemandes propriétaire\nAide\nQuestions fréquentes\nContacter l’assistance\nMes dossiers",
+              "href": null
+            }
+          ],
+          ".account-document": [],
+          ".account-document h2": [],
+          ".account-document .badge": [],
+          ".account-document button": [],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                672
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer le permis\nPièce d’identité\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                280,
+                160,
+                880,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                280,
+                331.90625,
+                880,
+                114.015625
+              ],
+              "text": "Permis de conduire\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                280,
+                461.921875,
+                880,
+                114.015625
+              ],
+              "text": "Pièce d’identité\nEn attente de contrôle\n\nJustificatif synthétique · version 1\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                305,
+                356.9375,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                305,
+                486.953125,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                515.8125,
+                356.90625,
+                168.0625,
+                28.015625
+              ],
+              "text": "En attente de contrôle",
+              "href": null
+            },
+            {
+              "box": [
+                479.3125,
+                486.921875,
+                168.0625,
+                28.015625
+              ],
+              "text": "En attente de contrôle",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                844.5,
+                364.90625,
+                290.5,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                844.5,
+                494.921875,
+                290.5,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nMon parc\nDemandes\nProfil\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                751.9375
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis\nPièce d’identité\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                280,
+                160,
+                880,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                280,
+                331.90625,
+                880,
+                174.015625
+              ],
+              "text": "Permis de conduire\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                280,
+                521.921875,
+                880,
+                174.015625
+              ],
+              "text": "Pièce d’identité\nRefusé\n\nJustificatif synthétique · version 1\n\nMotif du refus\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                305,
+                356.9375,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                305,
+                546.953125,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                515.8125,
+                356.90625,
+                68.609375,
+                28.015625
+              ],
+              "text": "Refusé",
+              "href": null
+            },
+            {
+              "box": [
+                479.3125,
+                546.921875,
+                68.609375,
+                28.015625
+              ],
+              "text": "Refusé",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                844.5,
+                394.90625,
+                290.5,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                844.5,
+                584.921875,
+                290.5,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [],
+          ".bottom-nav": [],
+          "main": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                751.9375
+              ],
+              "text": "Retour au profil\nVos documents\n\nPermis et pièce d’identité\n\nVérification de démonstration\nSeuls les justificatifs synthétiques sont utilisés.\n\nPermis de conduire\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis\nPièce d’identité\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité\nExplorer en attendant\nPasser à l’agent de contrôle",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                280,
+                160,
+                880,
+                33.875
+              ],
+              "text": "Vos documents",
+              "href": null
+            }
+          ],
+          ".account-auth-form": [],
+          ".account-auth-photo": [],
+          "#auth-form button": [],
+          ".account-identity": [],
+          "#logout, .account-logout": [],
+          ".account-profile-links": [],
+          ".account-profile-links .list-item": [],
+          ".account-profile-layout .operational-rail": [],
+          ".account-document": [
+            {
+              "box": [
+                280,
+                331.90625,
+                880,
+                174.015625
+              ],
+              "text": "Permis de conduire\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                280,
+                521.921875,
+                880,
+                174.015625
+              ],
+              "text": "Pièce d’identité\nVérifié · simulation\n\nJustificatif synthétique · version 1\n\nMotif du contrôle\nRevue synthétique initiale de la fixture audit.\n\nRemplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document h2": [
+            {
+              "box": [
+                305,
+                356.9375,
+                198.8125,
+                27.9375
+              ],
+              "text": "Permis de conduire",
+              "href": null
+            },
+            {
+              "box": [
+                305,
+                546.953125,
+                162.3125,
+                27.9375
+              ],
+              "text": "Pièce d’identité",
+              "href": null
+            }
+          ],
+          ".account-document .badge": [
+            {
+              "box": [
+                515.8125,
+                356.90625,
+                145.25,
+                28.015625
+              ],
+              "text": "Vérifié · simulation",
+              "href": null
+            },
+            {
+              "box": [
+                479.3125,
+                546.921875,
+                145.25,
+                28.015625
+              ],
+              "text": "Vérifié · simulation",
+              "href": null
+            }
+          ],
+          ".account-document button": [
+            {
+              "box": [
+                844.5,
+                394.90625,
+                290.5,
+                48
+              ],
+              "text": "Remplacer le permis",
+              "href": null
+            },
+            {
+              "box": [
+                844.5,
+                584.921875,
+                290.5,
+                48
+              ],
+              "text": "Remplacer la pièce d’identité",
+              "href": null
+            }
+          ],
+          "#search-items": [],
+          "#search-items .catalogue-card": [],
+          ".vehicle-detail-layout": [],
+          "#explorer-catalogue": []
+        }
+      }
+    ]
+  }
+}

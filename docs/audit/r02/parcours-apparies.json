@@ -1,0 +1,302 @@
+{
+  "avant-verifs": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "scenes": [
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 320,
+        "height": 844,
+        "scrollWidth": 320,
+        "verified": {
+          "period": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+          "postRentals": 0
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 320,
+        "height": 844,
+        "scrollWidth": 320,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 320,
+        "height": 844,
+        "scrollWidth": 320,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 320,
+        "height": 844,
+        "scrollWidth": 320,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "verified": {
+          "period": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+          "postRentals": 0
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 1440,
+        "height": 960,
+        "scrollWidth": 1440,
+        "verified": {
+          "period": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+          "postRentals": 0
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollWidth": 1440,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 1440,
+        "height": 960,
+        "scrollWidth": 1440,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollWidth": 1440,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      }
+    ]
+  },
+  "apres-verifs": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "scenes": [
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 320,
+        "height": 844,
+        "scrollWidth": 320,
+        "verified": {
+          "period": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+          "postRentals": 0
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 320,
+        "height": 844,
+        "scrollWidth": 320,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 320,
+        "height": 844,
+        "scrollWidth": 320,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 320,
+        "height": 844,
+        "scrollWidth": 320,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "verified": {
+          "period": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+          "postRentals": 0
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-01",
+        "route": "/login?next=%2Frequest%2Fv1",
+        "role": null,
+        "width": 1440,
+        "height": 960,
+        "scrollWidth": 1440,
+        "verified": {
+          "period": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+          "postRentals": 0
+        }
+      },
+      {
+        "name": "acc-04-pending",
+        "route": "/profile/documents",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollWidth": 1440,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-rejected",
+        "route": "/profile/documents",
+        "role": "audit-o09",
+        "width": 1440,
+        "height": 960,
+        "scrollWidth": 1440,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      },
+      {
+        "name": "acc-04-verified",
+        "route": "/profile/documents",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollWidth": 1440,
+        "verified": {
+          "actionsAccessibles": 2,
+          "retour": "/profile"
+        }
+      }
+    ]
+  }
+}
