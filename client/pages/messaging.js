@@ -17,28 +17,32 @@ export async function messages(me) {
   try { state = restoreMessageState(sessionStorage.getItem(key), me.id, wanted || ''); } catch { storageAvailable = false; }
   let blocked = false, busy = false, valid = false, current = null, chats = [], timer, readPromise, delay = 3000, restored = false;
   const threadURL = id => '/messages?' + new URLSearchParams({...query ? {q: query} : {}, conversation: id});
-  main.innerHTML = `<div class="messaging-heading"><div><h1>${wanted ? 'Conversation' : 'Messagerie'}</h1>${wanted ? '' : '<p>Retrouvez vos échanges sur les véhicules.</p>'}</div><button class="secondary" id="reload-messages" type="button">${icon('refresh')}Actualiser</button></div>
+  main.innerHTML = `<div class="messaging-heading"><div><h1>Messagerie</h1>${wanted ? '' : '<p>Retrouvez vos échanges par véhicule.</p>'}</div><button class="secondary" id="reload-messages" type="button" aria-label="Actualiser">${icon('refresh')}<span>Actualiser</span></button></div>
     <p id="message-sync" class="message-meta" role="status">Chargement des échanges…</p>
     <div class="messaging-layout ${wanted ? 'has-thread' : ''}">
       <aside class="message-inbox card" aria-label="Boîte de réception">
-        <form id="message-search" role="search"><label for="message-query">Rechercher dans vos échanges</label><div class="message-search-row"><input id="message-query" name="q" type="search" maxlength="100" value="${escape(query)}"><button class="secondary" type="submit" aria-label="Rechercher les conversations">${icon('search')}</button></div></form>
-        <div id="conversation-list"></div><div id="inbox-empty" class="message-list-empty" hidden>${query
+        <form id="message-search" role="search"><label for="message-query">Rechercher dans vos échanges</label><div class="message-search-row"><input id="message-query" name="q" type="search" maxlength="100" value="${escape(query)}" placeholder="Véhicule ou message"><button class="secondary" type="submit" aria-label="Rechercher les conversations">${icon('search')}</button></div></form>
+        <div id="conversation-list"></div><div id="inbox-empty" class="message-list-empty" hidden><span class="message-empty-icon">${icon(query ? 'search' : 'message')}</span>${query
           ? '<h2>Aucun résultat</h2><p>Essayez une autre recherche dans vos conversations.</p><a class="button secondary" href="/messages">Effacer la recherche</a>'
-          : '<h2>Aucun échange pour le moment</h2><p>Contactez un propriétaire depuis la fiche de son véhicule.</p><a class="button secondary" href="/search">Explorer les véhicules</a>'}</div>
+          : '<h2>Aucun échange pour le moment</h2><p>Contactez un propriétaire depuis la fiche de son véhicule.</p><a class="button" href="/search">Explorer les véhicules</a>'}</div>
       </aside>
       <div class="message-thread-placeholder card" id="thread-placeholder" hidden><p>Choisissez une conversation pour ouvrir le fil.</p></div>
       <section class="message-thread card" aria-label="Fil de conversation" hidden>
-        <div id="thread-context"></div>
+        <div class="message-thread-header"><div id="thread-context"></div></div>
         <div id="message-stream" class="message-stream" role="region" aria-label="Messages du fil" tabindex="0"></div>
         <button id="new-messages" class="secondary" type="button" hidden>Voir les nouveaux messages</button>
         <div id="send-state" class="message-send-state" aria-live="polite" aria-atomic="true"></div>
-        <form id="message-form" class="message-composer"><label for="message-text">Votre message</label><textarea id="message-text" name="text" required maxlength="1500" rows="3" aria-describedby="message-help" disabled></textarea>
-          <div class="message-composer-actions"><small id="message-help">1 500 caractères maximum. Échanges fictifs : ne partagez ni coordonnées réelles ni moyen de paiement.</small><button type="submit" disabled>Envoyer ${icon('arrow')}</button></div>
+        <form id="message-form" class="message-composer"><label for="message-text">Votre message</label>
+          <div class="message-composer-actions"><textarea id="message-text" name="text" placeholder="Écrire un message" required maxlength="1500" rows="2" aria-describedby="message-help" disabled></textarea><button type="submit" disabled>Envoyer ${icon('arrow')}</button></div>
+          <small id="message-help">1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.</small>
         </form>
+        <a id="thread-vehicle-link" class="message-vehicle-mobile" hidden>Voir le véhicule</a>
       </section>
     </div><p class="message-help-link"><a href="/assistance">Contacter l’assistance</a></p>`;
   const $ = id => document.getElementById(id), editor = $('message-text'), form = $('message-form'), send = form.querySelector('button'), stream = $('message-stream');
   const thread = form.closest('.message-thread');
+  const reload = $('reload-messages');
+  const vehicleLink = $('thread-vehicle-link');
   editor.value = state.draft;
   function persist() {
     if (!wanted || blocked) return;
@@ -57,7 +61,7 @@ export async function messages(me) {
   function controls() {
     editor.disabled = blocked || !valid || !wanted;
     send.disabled = blocked || !valid || busy || !storageAvailable || !!state.verificationOnly || !!unresolved(state.attempt);
-    $('reload-messages').disabled = busy;
+    reload.disabled = busy;
     $('retry-message')?.setAttribute('aria-disabled', String(busy || blocked || !valid || !storageAvailable));
     $('check-message')?.toggleAttribute('disabled', busy || blocked);
   }
@@ -90,7 +94,10 @@ export async function messages(me) {
     persist(); blocked = true; valid = false; clearTimeout(timer);
     // Never show an earlier account's list, draft or messages under a new session.
     chats = []; current = null; editor.value = ''; stream.replaceChildren(); $('conversation-list').replaceChildren(); $('thread-context').replaceChildren(); $('send-state').replaceChildren();
+    vehicleLink.hidden = true;
+    vehicleLink.removeAttribute('href');
     thread.hidden = true;
+    main.classList.remove('message-thread-open');
     $('thread-placeholder').hidden = true;
     $('inbox-empty').hidden = true;
     sync(reason);
@@ -120,7 +127,7 @@ export async function messages(me) {
     const filtered = chats.filter(c => (c.title + ' ' + serverMessages(c.messages).map(m => m.text).join(' ')).toLocaleLowerCase('fr').includes(search));
     for (const c of filtered) {
       let row = existing.get(c.id); const last = serverMessages(c.messages).at(-1);
-      const content = `${thumbnail(c)}<span class="message-row-copy"><strong>${escape(c.title)}</strong> <span class="message-preview">${escape(last ? last.text : 'Aucun message pour le moment')}</span><span class="message-meta">${last ? textDate(last.at) : ''}</span></span>${icon('arrow')}`;
+      const content = `${thumbnail(c)}<span class="message-row-copy"><strong>${escape(c.title)}</strong><span class="message-meta">${last ? textDate(last.at) : ''}</span><span class="message-preview">${escape(last ? last.text : 'Aucun message pour le moment')}</span></span>${icon('arrow')}`;
       if (!row) { row = document.createElement('a'); row.className = 'message-row'; row.dataset.conversation = c.id; row.href = threadURL(c.id); list.append(row); }
       if (row.dataset.content !== content) { row.innerHTML = content; row.dataset.content = content; bindVehicleMedia(row); }
       if (c.id === wanted) row.setAttribute('aria-current', 'page'); else row.removeAttribute('aria-current');
@@ -132,8 +139,11 @@ export async function messages(me) {
   function paintThread() {
     if (!current) return;
     const context = $('thread-context');
-    const content = `<div class="message-context">${thumbnail(current)}<div><h2>${escape(current.title)}</h2><p class="message-meta">Vous et votre interlocuteur</p></div>${current.vehicleId ? `<a class="button secondary" href="${escape(localVehicle(current.vehicleId))}">Voir le véhicule</a>` : ''}</div>`;
+    const href = current.vehicleId ? localVehicle(current.vehicleId) : '';
+    const content = `<div class="message-context">${thumbnail(current)}<div><h2>${escape(current.title)}</h2><p class="message-meta">Conversation de véhicule</p></div>${href ? `<a class="button secondary message-vehicle-desktop" href="${escape(href)}">Voir le véhicule</a>` : ''}</div>`;
     if (context.dataset.content !== content) { context.innerHTML = content; context.dataset.content = content; bindVehicleMedia(context); }
+    vehicleLink.hidden = !href;
+    if (href && vehicleLink.getAttribute('href') !== href) vehicleLink.href = href;
     const atEnd = stream.scrollHeight - stream.scrollTop - stream.clientHeight < 40, top = stream.scrollTop;
     const existing = new Map([...stream.querySelectorAll('[data-message-id]')].map(el => [el.dataset.messageId, el]));
     let added = 0;
@@ -160,6 +170,12 @@ export async function messages(me) {
   function apply(list) {
     const firstLoad = !valid;
     chats = list; current = chats.find(c => c.id === wanted); valid = true; thread.hidden = !current;
+    if (current && firstLoad) {
+      const restoreRefresh = reload === document.activeElement;
+      thread.querySelector('.message-thread-header').append(reload);
+      main.classList.add('message-thread-open');
+      if (restoreRefresh) reload.focus({preventScroll: true});
+    }
     controls(); paintList(); paintThread();
     if (firstLoad) sendingState();
   }
@@ -234,7 +250,7 @@ export async function messages(me) {
   stream.addEventListener('scroll', () => { if (stream.scrollHeight - stream.scrollTop - stream.clientHeight < 40) $('new-messages').hidden = true; persist(); });
   $('new-messages').onclick = () => { stream.scrollTop = stream.scrollHeight; $('new-messages').hidden = true; };
   form.onsubmit = event => { event.preventDefault(); transmit(); };
-  $('reload-messages').onclick = () => refresh(true);
+  reload.onclick = () => refresh(true);
   window.addEventListener('pagehide', () => { persist(); clearTimeout(timer); });
   window.addEventListener('pageshow', event => { if (event.persisted) refresh(); });
   for (const event of ['focus', 'online']) window.addEventListener(event, () => refresh());

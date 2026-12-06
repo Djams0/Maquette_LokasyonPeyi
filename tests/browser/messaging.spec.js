@@ -33,7 +33,44 @@ for (const width of [320, 375, 390, 430, 768, 1024, 1280, 1440]) test(`Messageri
   await expect(page.locator('.message-bubble')).toHaveCount(1); await expect(page.locator('#send-state')).toContainText('Message envoyé');
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
   expect((await send(page).boundingBox()).height).toBeGreaterThanOrEqual(48);
-  expect(await page.locator('.message-context .message-thumbnail img').evaluate(e => e.getBoundingClientRect().width)).toBe(64);
+  expect(await page.locator('.message-context .message-thumbnail img').evaluate(e => e.getBoundingClientRect().width)).toBe(width < 1024 ? 48 : 64);
+});
+
+test('MSG-02 : trois échanges et composition au clavier dans le premier écran à 390 × 844', async ({page}) => {
+  await page.setViewportSize({width:390,height:844});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  const messages = ['Bonjour, peut-on confirmer le lieu de remise ?', 'Bonjour, le lieu figure sur la fiche.', 'Merci, à bientôt !'];
+  target.store.db.conversations[0].messages = messages.map((text,index) => ({
+    id:'qa-msg-court-'+index,author:index===1?'owner':'renter',text,
+    at:'2026-11-21T14:5'+index+':00Z',
+  }));
+  await open(page,'renter',thread+'&q=remise');
+  await expect(page.locator('.message-bubble')).toHaveCount(3);
+  await expect(page.getByRole('link',{name:'Retour aux messages'})).toHaveAttribute('href','/messages?q=remise');
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    await Promise.all([...document.querySelectorAll('.message-context img')].map(img => img.decode()));
+    scrollTo(0,0);
+  });
+  const composer = page.locator('#message-form');
+  async function controlsFit() {
+    expect(await composer.evaluate(form => {
+      const controls = [...form.querySelectorAll('textarea,button')];
+      return scrollY===0 && controls.every(el => {
+        const {x,y,width,height,bottom} = el.getBoundingClientRect();
+        return y>=0 && bottom<=innerHeight && height>=44 && [[.1,.15],[.5,.5],[.9,.85]].every(([px,py]) =>
+          el.contains(document.elementFromPoint(x+px*width,y+py*height)));
+      });
+    })).toBe(true);
+  }
+  await controlsFit();
+  await page.getByRole('region',{name:'Messages du fil'}).focus();
+  await page.keyboard.press('Tab');
+  await expect(editor(page)).toBeFocused();
+  await page.keyboard.type('Je confirme la remise fictive.');
+  await controlsFit();
+  await page.keyboard.press('Tab');
+  await expect(send(page)).toBeFocused();
 });
 test('Messagerie: deux sessions, tiers exclu, double clic et identité serveur', async ({browser}) => {
   const a = await browser.newContext(), b = await browser.newContext(), outsider = await browser.newContext();
@@ -93,6 +130,7 @@ test('Messagerie: appartenance perdue interdit le replay, même si le cache poss
 test('Messagerie: compte changé masque le privé, brouillon limité au compte et au fil', async ({page}) => {
   await open(page); await editor(page).fill('Brouillon privé A'); await persona(page, 'owner');
   await page.getByRole('button', {name: 'Actualiser', exact: true}).click(); await expect(page.locator('#message-sync')).toContainText('Compte changé'); await expect(editor(page)).toHaveValue('');
+  await expect(page.locator('#thread-vehicle-link[href]')).toHaveCount(0);
   await page.reload(); await expect(editor(page)).toHaveValue(''); await expect(editor(page)).toBeEnabled();
   await persona(page); await page.reload(); await expect(editor(page)).toHaveValue('Brouillon privé A');
   await page.goto(client + '/messages?conversation=qa-chat-b'); await expect(editor(page)).toHaveValue('');
@@ -190,7 +228,8 @@ async function messageForOwner(page) {
 test('Notifications: vide, cible du message, lecture globale et retour clavier', async ({page}) => {
   await page.setViewportSize({width: 320, height: 844});
   await open(page, 'owner', '/notifications');
-  await expect(page.getByRole('heading', {name: 'Aucune notification'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Vous êtes à jour'})).toBeVisible();
+  await expect(page.getByText('Aucune notification pour le moment.', {exact: false})).toBeVisible();
   await expect(readAll(page)).toHaveCount(0);
   await messageForOwner(page);
   await open(page, 'owner', '/notifications');
