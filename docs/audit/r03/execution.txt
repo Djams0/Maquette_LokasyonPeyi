@@ -1,0 +1,84 @@
+R03 · Résultats expurgés
+Node 24.22.2 · Playwright 1.56.1 · Chromium 141.0.7390.37 · Python 3.13.5 · Windows
+
+npm run check → 81 modules, 108 scénarios documentés, dont 31 reliés à une assertion.
+npm test → 50 réussites, 0 échec, 0 omis.
+python -m unittest discover -s tests -p 'test_*.py' → 2 réussites, 0 échec.
+python est l’exécutable Python 3 disponible sous Windows.
+npm run smoke → services 8080, 8081, 3001, routes, assets et API commune disponibles sur la graine historique jetable.
+Le contrôle d’octets utilise les fins de ligne des blobs HEAD pour les cinq fichiers générés ou référencés extraits en CRLF. Le diff Git de ces fichiers est vide.
+
+npx playwright test tests/browser/booking.spec.js tests/browser/maquette.spec.js tests/browser/visual-qa.spec.js
+55 réussites, 0 échec, 0 omis (38 réservation, 13 maquette, 4 recette visuelle).
+
+npx playwright test tests/browser/search.spec.js --grep "tiroir unique" --repeat-each=8
+main et R03 → 8 réussites chacun, 0 échec, 0 omis.
+
+14 scènes internes appariées, 24 vues publiques visiteur et 12 connectées à chaque passage. Témoin à code identique.
+Deux essais de clavier capturés à 390 px, complétés par le test de reflow et de focus à 320 px.
+
+Le premier essai de capture du refus a été repris après correction de l’encodage du sélecteur du script local. Les deux états ont été capturés aux deux largeurs.
+
+Détail des assertions navigateur sur R03
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 320px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 375px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 390px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 430px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 768px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 1024px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 1280px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 1440px
+OK · booking.spec.js · Réservation: modifier, annuler, revenir à la fiche et envoyer conservent le véhicule, la période et les critères
+OK · booking.spec.js · Réservation: brouillon absent, corrompu, autre véhicule ou dates invalides ne produisent aucune demande implicite
+OK · booking.spec.js · Réservation: réponse perdue, double validation et reload réutilisent la même clé sans seconde demande
+OK · booking.spec.js · Réservation: conflit serveur conserve le brouillon et permet une période corrigée
+OK · booking.spec.js · Réservation: refus et retrait gardent une progression sans paiement
+OK · booking.spec.js · Réservation: paiement réservé au locataire, refus simulé puis récupération sans caution confondue
+OK · booking.spec.js · Réservation: prérequis, retour déclaré, récupération et clôture restent séparés par rôle
+OK · booking.spec.js · Réservation: session expirée reprend le même brouillon après connexion, sans envoi automatique
+OK · booking.spec.js · Réservation: tiers refusé et conflit d’état ne donnent aucun droit ni confirmation optimiste
+OK · booking.spec.js · Réservation: conversation du bon véhicule et des bonnes parties, aide indépendante si lecture indisponible
+OK · booking.spec.js · Locations: onglets et retours gardent la période, la prochaine action et le bon participant
+OK · booking.spec.js · LOC-01 : le paiement disponible ouvre la liste et reste visible au-dessus de la barre mobile
+OK · booking.spec.js · Locations: chargement, échec et reprise se distinguent de la liste vide
+OK · booking.spec.js · Demande: compte incomplet, véhicule propre et période passée empêchent l’envoi
+OK · booking.spec.js · Demande: une coupure avant écriture conserve la clé et la période même après un retour fiche
+OK · booking.spec.js · Demande: un formulaire ouvert sous un autre compte ne peut pas envoyer
+OK · booking.spec.js · Demande: le calcul conserve les centimes et un tarif absent bloque la confirmation
+OK · booking.spec.js · Paiement: réponse perdue après écriture, statut relu sans double simulation
+OK · booking.spec.js · Paiement: après une coupure avant écriture, la relecture conserve la saisie et la clé
+OK · booking.spec.js · Suivi: une acceptation à réponse perdue impose une relecture et garde le rendez-vous masqué
+OK · booking.spec.js · Suivi: à 320 px, sept jalons, étapes précédentes accessibles et statut inconnu sans action
+OK · booking.spec.js · Paiement: session expirée rend la connexion puis le devis sans envoi automatique
+OK · booking.spec.js · Paiement: un 409 concurrent affiche le résultat relu et retire la commande
+OK · booking.spec.js · Suivi: un prérequis refusé par l’API garde la confirmation et le focus dans le dialogue
+OK · booking.spec.js · Constat: à 320 px, capture refusée et remplacement flou conservent la saisie et les versions
+OK · booking.spec.js · Constat: réponse de capture perdue après écriture, relecture et focus sans seconde version
+OK · booking.spec.js · Constat: capture interrompue avant écriture, relecture puis reprise avec la même clé et la même vue
+OK · booking.spec.js · Constat: retour borné, sauvegarde, finalisation relue et original verrouillé
+OK · booking.spec.js · Constat: phase inconnue et accès tiers donnent une sortie générique
+OK · booking.spec.js · Constat: une autre vue enregistrée pendant la coupure conserve la clé de la capture en attente
+OK · maquette.spec.js · visiteur, recherche, carte, galerie, FAQ et absence de cul-de-sac
+OK · maquette.spec.js · parcours locataire et propriétaire complet par les interfaces
+OK · maquette.spec.js · propriétaire : neuf groupes en quatre sections, brouillon, soumission, dashboard et calendrier
+OK · maquette.spec.js · employé, admin et super admin : documents, dossier et permissions
+OK · maquette.spec.js · messagerie et action financière à seconde validation
+OK · maquette.spec.js · états vide, erreur réseau, reprise et chargement
+OK · maquette.spec.js · responsive 320px : client et admin
+OK · maquette.spec.js · responsive 375px : client et admin
+OK · maquette.spec.js · responsive 390px : client et admin
+OK · maquette.spec.js · responsive 430px : client et admin
+OK · maquette.spec.js · responsive 768px : client et admin
+OK · maquette.spec.js · responsive 1024px : client et admin
+OK · maquette.spec.js · responsive 1440px : client et admin
+OK · visual-qa.spec.js · Recette visuelle: onglet Avis entièrement visible au clavier à 320px
+OK · visual-qa.spec.js · Recette visuelle: Nunito pour les titres opérationnels, Lora pour la découverte
+OK · visual-qa.spec.js · Recette V3.2 à 1280 px: recherche et fiche utilisables au clavier
+OK · visual-qa.spec.js · Recette finale : action avant les photos, retour daté et accès par participant
+
+Vérificateurs du handoff
+python tools/verify_v32.py
+OK correction V3.2 · 9 prompts · 33 routes · 40 critères · 80 lignes de recette.
+OK · 364 fichiers, 966 liens, 16 photos, 32 fichiers photo, 10 prompts.
+python tools/verify_extension.py
+OK extension · 33 routes · 12 prompts · 24 PNG protégés · 37 ressources runtime · 2 PDF.

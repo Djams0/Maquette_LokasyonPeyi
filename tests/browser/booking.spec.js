@@ -137,6 +137,52 @@ test('Locations: onglets et retours gardent la période, la prochaine action et 
  await expect(forRental(withdrawn.id)).toBeVisible();
 });
 
+test('LOC-01 : le paiement disponible ouvre la liste et reste visible au-dessus de la barre mobile',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await persona(page,'audit-r02');
+ const route = client+'/rentals?tab=upcoming';
+ const refs = page.locator('.booking-list-card .rental-card-action > span');
+ const payment = page.getByRole('link',{name:'Continuer vers le paiement simulé',exact:true});
+ await page.goto(route);
+ await expect(refs).toHaveText(['Réf. audit-LP-007','Réf. audit-LP-009','Réf. audit-LP-006']);
+ await expect(payment).toHaveAttribute('href','/payment/audit-LP-007');
+ await page.evaluate(async()=>{
+   await document.fonts.ready;
+   await Promise.all([...document.querySelectorAll('.booking-list-card img')].map(img=>img.decode()));
+ });
+ const geometry = await payment.evaluate(el=>{
+   const {x,y,width,height,bottom} = el.getBoundingClientRect();
+   const barTop = document.querySelector('.bottom-nav').getBoundingClientRect().top;
+   const unobscured = [[.1,.1],[.5,.5],[.9,.9]].every(([px,py])=>
+     el.contains(document.elementFromPoint(x+px*width,y+py*height)));
+   return {scrollY,y,height,bottom,barTop,unobscured};
+ });
+ expect(geometry.scrollY).toBe(0);
+ expect(geometry.y).toBeGreaterThanOrEqual(0);
+ expect(geometry.height).toBeGreaterThanOrEqual(44);
+ expect(geometry.bottom).toBeLessThanOrEqual(geometry.barTop);
+ expect(geometry.unobscured).toBe(true);
+
+ let amountMissing = false;
+ await page.route('**/api/v1/bootstrap',async request=>{
+   const response = await request.fetch();
+   const data = await response.json();
+   const accepted = data.rentals.find(r=>r.id==='audit-LP-007');
+   const requested = data.rentals.find(r=>r.id==='audit-LP-009');
+   accepted.start = '2027-07-01T12:00:00.000Z';
+   accepted.end = '2027-07-02T12:00:00.000Z';
+   if (amountMissing) accepted.quote.total = null;
+   data.rentals.push({...requested,id:'audit-r03-tie'});
+   await request.fulfill({response,json:{...data,rentals:data.rentals.reverse()}});
+ });
+ await page.reload();
+ await expect(refs).toHaveText(['Réf. audit-LP-007','Réf. audit-LP-009','Réf. audit-r03-tie','Réf. audit-LP-006']);
+ amountMissing = true;
+ await page.reload();
+ await expect(refs).toHaveText(['Réf. audit-LP-009','Réf. audit-r03-tie','Réf. audit-LP-006','Réf. audit-LP-007']);
+ await expect(payment).toHaveCount(0);
+});
+
 test('Locations: chargement, échec et reprise se distinguent de la liste vide',async({page})=>{
  await persona(page,'newcomer');
  let release;
@@ -368,7 +414,9 @@ test('Suivi: à 320 px, sept jalons, étapes précédentes accessibles et statut
  await page.setViewportSize({width:320,height:720});
  await page.goto(client+'/rental/'+r.id);
  const current = page.locator('[aria-current=step]');
- await expect(current).toContainText('Paiement et confirmation');
+ await expect(current).toContainText('Remise du véhicule');
+ await expect(current).not.toHaveClass(/\bdone\b/);
+ await expect(page.getByRole('list',{name:'Jalons du suivi'}).getByText('Paiement et confirmation')).toContainText('Réalisé');
  await expect(page.locator('.timeline li')).toHaveCount(7);
  const previous = page.getByText('Étapes précédentes (2)',{exact:true});
  await expect(page.getByRole('list',{name:'Jalons précédents'})).toBeHidden();

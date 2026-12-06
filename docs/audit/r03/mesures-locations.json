@@ -1,0 +1,2814 @@
+{
+  "avant": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "locations",
+        "route": "/rentals?tab=upcoming",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                358,
+                33.875
+              ],
+              "text": "Mes locations",
+              "href": null
+            }
+          ],
+          ".booking-list-card": [
+            {
+              "box": [
+                16,
+                279.875,
+                358,
+                457.984375
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n11 mars 2027, 08:00\nRetour\n12 mars 2027, 08:00\nRéservation confirmée\n\nÀ vous d’agir · Locataire\n\nLe paiement est distinct de la caution. Simulez son contrôle avant la remise des clés.\n\n31 €\n\nMontant simulé · caution séparée\n\nVoir le détail\nRéf. audit-LP-006",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                749.859375,
+                358,
+                457.984375
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\nAcceptée · paiement attendu\n\nÀ vous d’agir · Locataire\n\nLe locataire doit simuler le paiement. L’acceptation seule ne confirme pas la réservation.\n\n31 €\n\nMontant simulé · caution séparée\n\nContinuer vers le paiement simulé\nRéf. audit-LP-007",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                1219.84375,
+                358,
+                432.984375
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n2 mars 2027, 08:00\nRetour\n3 mars 2027, 08:00\nEn attente du propriétaire\n\nLe propriétaire peut accepter ou refuser. Aucun paiement ni blocage de caution à ce stade.\n\n31 €\n\nMontant simulé · caution séparée\n\nSuivre la demande\nRéf. audit-LP-009",
+              "href": null
+            }
+          ],
+          ".booking-list-card .button": [
+            {
+              "box": [
+                33,
+                644.84375,
+                324,
+                48
+              ],
+              "text": "Voir le détail",
+              "href": "/rental/audit-LP-006?tab=upcoming"
+            },
+            {
+              "box": [
+                33,
+                1114.828125,
+                324,
+                48
+              ],
+              "text": "Continuer vers le paiement simulé",
+              "href": "/payment/audit-LP-007"
+            },
+            {
+              "box": [
+                33,
+                1559.8125,
+                324,
+                48
+              ],
+              "text": "Suivre la demande",
+              "href": "/rental/audit-LP-009?tab=upcoming"
+            }
+          ],
+          ".rental-tabs": [
+            {
+              "box": [
+                16,
+                215.875,
+                358,
+                48
+              ],
+              "text": "À venir\nEn cours\nHistorique",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "locations",
+        "route": "/rentals?tab=upcoming",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": true,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                116,
+                1200,
+                33.875
+              ],
+              "text": "Mes locations",
+              "href": null
+            }
+          ],
+          ".booking-list-card": [
+            {
+              "box": [
+                120,
+                277.875,
+                1200,
+                211.9375
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n11 mars 2027, 08:00\nRetour\n12 mars 2027, 08:00\nRéservation confirmée\n\nÀ vous d’agir · Locataire\n\nLe paiement est distinct de la caution. Simulez son contrôle avant la remise des clés.\n\n31 €\n\nMontant simulé · caution séparée\n\nVoir le détail\nRéf. audit-LP-006",
+              "href": null
+            },
+            {
+              "box": [
+                120,
+                501.8125,
+                1200,
+                211.9375
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\nAcceptée · paiement attendu\n\nÀ vous d’agir · Locataire\n\nLe locataire doit simuler le paiement. L’acceptation seule ne confirme pas la réservation.\n\n31 €\n\nMontant simulé · caution séparée\n\nContinuer vers le paiement simulé\nRéf. audit-LP-007",
+              "href": null
+            },
+            {
+              "box": [
+                120,
+                725.75,
+                1200,
+                211.9375
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n2 mars 2027, 08:00\nRetour\n3 mars 2027, 08:00\nEn attente du propriétaire\n\nLe propriétaire peut accepter ou refuser. Aucun paiement ni blocage de caution à ce stade.\n\n31 €\n\nMontant simulé · caution séparée\n\nSuivre la demande\nRéf. audit-LP-009",
+              "href": null
+            }
+          ],
+          ".booking-list-card .button": [
+            {
+              "box": [
+                1001.75,
+                373.34375,
+                131.34375,
+                48
+              ],
+              "text": "Voir le détail",
+              "href": "/rental/audit-LP-006?tab=upcoming"
+            },
+            {
+              "box": [
+                1001.75,
+                597.28125,
+                292.671875,
+                48
+              ],
+              "text": "Continuer vers le paiement simulé",
+              "href": "/payment/audit-LP-007"
+            },
+            {
+              "box": [
+                1001.75,
+                821.21875,
+                174.6875,
+                48
+              ],
+              "text": "Suivre la demande",
+              "href": "/rental/audit-LP-009?tab=upcoming"
+            }
+          ],
+          ".rental-tabs": [
+            {
+              "box": [
+                120,
+                213.875,
+                1200,
+                48
+              ],
+              "text": "À venir\nEn cours\nHistorique",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "vide",
+        "route": "/rentals?tab=upcoming",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                358,
+                33.875
+              ],
+              "text": "Mes locations",
+              "href": null
+            }
+          ],
+          ".rental-tabs": [
+            {
+              "box": [
+                16,
+                215.875,
+                358,
+                48
+              ],
+              "text": "À venir\nEn cours\nHistorique",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "vide",
+        "route": "/rentals?tab=upcoming",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                116,
+                1200,
+                33.875
+              ],
+              "text": "Mes locations",
+              "href": null
+            }
+          ],
+          ".rental-tabs": [
+            {
+              "box": [
+                120,
+                213.875,
+                1200,
+                48
+              ],
+              "text": "À venir\nEn cours\nHistorique",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "demande",
+        "route": "/request/v1",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                158,
+                358,
+                33.875
+              ],
+              "text": "Votre demande de location",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                144.1875,
+                48
+              ],
+              "text": "Retour à la fiche",
+              "href": "/vehicle/v1?from=2027-06-10&until=2027-06-14"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                16,
+                279.875,
+                358,
+                165.953125
+              ],
+              "text": "Peugeot 208\n\nLe Gosier\n\nPhoto de démonstration\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".booking-period": [
+            {
+              "box": [
+                16,
+                465.828125,
+                358,
+                279.953125
+              ],
+              "text": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+              "href": null
+            }
+          ],
+          ".request-estimate": [
+            {
+              "box": [
+                16,
+                855.8125,
+                358,
+                470
+              ],
+              "text": "Estimation fictive\nTarif journalier\n32 € / jour\nDurée\n4 jours\nTotal estimé\n128 €\n\nDurée calculée par tranches de 24 heures arrondies à l’unité supérieure.\n\nFrais non définis, conditions d’assurance à valider. Caution séparée, montant non défini.\n\nAprès l’envoi\n\nLe propriétaire doit accepter la demande. Aucun paiement ni blocage de caution à cette étape.",
+              "href": null
+            }
+          ],
+          "#request-form button": [
+            {
+              "box": [
+                33,
+                1456.75,
+                324,
+                48
+              ],
+              "text": "Envoyer ma demande",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "demande",
+        "route": "/request/v1",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Votre demande de location",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                144.1875,
+                48
+              ],
+              "text": "Retour à la fiche",
+              "href": "/vehicle/v1?from=2027-06-10&until=2027-06-14"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                120,
+                277.875,
+                860,
+                181.953125
+              ],
+              "text": "Peugeot 208\n\nLe Gosier\n\nPhoto de démonstration\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".booking-period": [
+            {
+              "box": [
+                120,
+                479.828125,
+                860,
+                242.953125
+              ],
+              "text": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+              "href": null
+            }
+          ],
+          ".request-estimate": [
+            {
+              "box": [
+                1000,
+                277.875,
+                320,
+                506.015625
+              ],
+              "text": "Estimation fictive\nTarif journalier\n32 € / jour\nDurée\n4 jours\nTotal estimé\n128 €\n\nDurée calculée par tranches de 24 heures arrondies à l’unité supérieure.\n\nFrais non définis, conditions d’assurance à valider. Caution séparée, montant non défini.\n\nAprès l’envoi\n\nLe propriétaire doit accepter la demande. Aucun paiement ni blocage de caution à cette étape.",
+              "href": null
+            }
+          ],
+          "#request-form button": [
+            {
+              "box": [
+                145,
+                949.75,
+                196.25,
+                48
+              ],
+              "text": "Envoyer ma demande",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "confirme",
+        "route": "/rental/audit-LP-006",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                158,
+                358,
+                26.609375
+              ],
+              "text": "Votre réservation est confirmée",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                126.484375,
+                48
+              ],
+              "text": "Mes locations",
+              "href": "/rentals"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                16,
+                1241.59375,
+                358,
+                137.953125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".next-action": [
+            {
+              "box": [
+                16,
+                316.625,
+                358,
+                415.953125
+              ],
+              "text": "À vous d’agir · Locataire\n\nVotre prochaine action\n\nLe paiement est distinct de la caution. Simulez son contrôle avant la remise des clés.\n\nPaiement fictif\nConfirmé\nCaution\nNon initié\nConstat de départ\nÀ finaliser\nSimuler le contrôle de caution",
+              "href": null
+            }
+          ],
+          ".next-action .follow-actions": [
+            {
+              "box": [
+                36,
+                648.578125,
+                318,
+                48
+              ],
+              "text": "Simuler le contrôle de caution",
+              "href": null
+            }
+          ],
+          ".follow-progress": [
+            {
+              "box": [
+                16,
+                748.578125,
+                358,
+                477.015625
+              ],
+              "text": "Votre progression\nÉtapes précédentes (2)\nPaiement et confirmation\nÉtape actuelle\nRemise du véhicule\nÀ venir\nRetour déclaré\nÀ venir\nRécupération vérifiée\nÀ venir\nClôture\nÀ venir",
+              "href": null
+            }
+          ],
+          ".follow-past": [
+            {
+              "box": [
+                33,
+                805.515625,
+                324,
+                49
+              ],
+              "text": "Étapes précédentes (2)",
+              "href": null
+            }
+          ],
+          ".timeline [aria-current=step]": [
+            {
+              "box": [
+                41,
+                858.515625,
+                316,
+                70.015625
+              ],
+              "text": "Paiement et confirmation\nÉtape actuelle",
+              "href": null
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                16,
+                1241.59375,
+                358,
+                1660.859375
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule\nPériode et remise\nDépart\n11 mars 2027, 08:00\nRetour\n12 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nLieu de remise fictif\n\nPoint de rendez-vous fictif · place Démo, Sainte-Anne\n\nÉtat des lieux de départ\nSimuler un échec de caution\nDevis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nTrois suivis distincts\nLocation\nRéservation confirmée\nPaiement fictif\nPaiement simulé réussi\nCaution\nNon initié\n\nLa caution suit son propre contrôle. La clôture ne règle pas la caution.\n\nConversation et aide\nMessagerie\nAssistance\nOuvrir une réclamation\nDemander une annulation\nActualiser le statut\nChanger de persona",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "confirme",
+        "route": "/rental/audit-LP-006",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Votre réservation est confirmée",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                126.484375,
+                48
+              ],
+              "text": "Mes locations",
+              "href": "/rentals"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                980,
+                321.890625,
+                340,
+                153.953125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".next-action": [
+            {
+              "box": [
+                120,
+                321.890625,
+                836,
+                375.953125
+              ],
+              "text": "À vous d’agir · Locataire\n\nVotre prochaine action\n\nLe paiement est distinct de la caution. Simulez son contrôle avant la remise des clés.\n\nPaiement fictif\nConfirmé\nCaution\nNon initié\nConstat de départ\nÀ finaliser\nSimuler le contrôle de caution",
+              "href": null
+            }
+          ],
+          ".next-action .follow-actions": [
+            {
+              "box": [
+                144,
+                609.84375,
+                788,
+                48
+              ],
+              "text": "Simuler le contrôle de caution",
+              "href": null
+            }
+          ],
+          ".follow-progress": [
+            {
+              "box": [
+                120,
+                713.84375,
+                836,
+                637.046875
+              ],
+              "text": "Votre progression\nÉtapes précédentes (2)\nDemande envoyée\nRéalisé\nAcceptation propriétaire\nRéalisé\nPaiement et confirmation\nÉtape actuelle\nRemise du véhicule\nÀ venir\nRetour déclaré\nÀ venir\nRécupération vérifiée\nÀ venir\nClôture\nÀ venir",
+              "href": null
+            }
+          ],
+          ".follow-past": [
+            {
+              "box": [
+                145,
+                778.78125,
+                786,
+                193.03125
+              ],
+              "text": "Étapes précédentes (2)\nDemande envoyée\nRéalisé\nAcceptation propriétaire\nRéalisé",
+              "href": null
+            }
+          ],
+          ".timeline [aria-current=step]": [
+            {
+              "box": [
+                153,
+                975.8125,
+                778,
+                70.015625
+              ],
+              "text": "Paiement et confirmation\nÉtape actuelle",
+              "href": null
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                980,
+                321.890625,
+                340,
+                1711.859375
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule\nPériode et remise\nDépart\n11 mars 2027, 08:00\nRetour\n12 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nLieu de remise fictif\n\nPoint de rendez-vous fictif · place Démo, Sainte-Anne\n\nÉtat des lieux de départ\nSimuler un échec de caution\nDevis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nTrois suivis distincts\nLocation\nRéservation confirmée\nPaiement fictif\nPaiement simulé réussi\nCaution\nNon initié\n\nLa caution suit son propre contrôle. La clôture ne règle pas la caution.\n\nConversation et aide\nMessagerie\nAssistance\nOuvrir une réclamation\nDemander une annulation\nActualiser le statut\nChanger de persona",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "retour",
+        "route": "/rental/audit-LP-004",
+        "role": "audit-o02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                158,
+                358,
+                26.609375
+              ],
+              "text": "Retour déclaré",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                136.65625,
+                48
+              ],
+              "text": "Mes demandes",
+              "href": "/owner/requests"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                16,
+                893.53125,
+                358,
+                137.953125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".next-action": [
+            {
+              "box": [
+                16,
+                272.609375,
+                358,
+                251.9375
+              ],
+              "text": "À vous d’agir · Propriétaire\n\nVotre prochaine action\n\nLe retour a été déclaré. Le propriétaire doit vérifier la récupération effective des clés, distincte de la clôture et de la caution.\n\nConfirmer la récupération des clés",
+              "href": null
+            }
+          ],
+          ".next-action .follow-actions": [
+            {
+              "box": [
+                36,
+                440.546875,
+                318,
+                48
+              ],
+              "text": "Confirmer la récupération des clés",
+              "href": null
+            }
+          ],
+          ".follow-progress": [
+            {
+              "box": [
+                16,
+                540.546875,
+                358,
+                336.984375
+              ],
+              "text": "Votre progression\nÉtapes précédentes (4)\nRetour déclaré\nÉtape actuelle\nRécupération vérifiée\nÀ venir\nClôture\nÀ venir",
+              "href": null
+            }
+          ],
+          ".follow-past": [
+            {
+              "box": [
+                33,
+                597.484375,
+                324,
+                49
+              ],
+              "text": "Étapes précédentes (4)",
+              "href": null
+            }
+          ],
+          ".timeline [aria-current=step]": [
+            {
+              "box": [
+                41,
+                650.484375,
+                316,
+                70.015625
+              ],
+              "text": "Retour déclaré\nÉtape actuelle",
+              "href": null
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                16,
+                893.53125,
+                358,
+                1670.8125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule\nPériode et remise\nDépart\n17 mars 2027, 08:00\nRetour\n18 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nLieu de remise fictif\n\nPoint de rendez-vous fictif · place Démo, Sainte-Anne\n\nDevis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nTrois suivis distincts\nLocation\nRetour déclaré\nPaiement fictif\nPaiement simulé réussi\nCaution\nAutorisation simulée\n\nLa caution suit son propre contrôle. La clôture ne règle pas la caution.\n\nProfil public de la demande\n\nLocataire fictif 2 · membre depuis 2025 · 12 locations fictives terminées.\n\nVérifié · simulation\nConversation et aide\nMessagerie\nAssistance\nOuvrir une réclamation\nActualiser le statut\nChanger de persona",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "retour",
+        "route": "/rental/audit-LP-004",
+        "role": "audit-o02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nMon parc\nDemandes\nProfil\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Retour déclaré",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                136.65625,
+                48
+              ],
+              "text": "Mes demandes",
+              "href": "/owner/requests"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                980,
+                277.875,
+                340,
+                153.953125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".next-action": [
+            {
+              "box": [
+                120,
+                277.875,
+                836,
+                235.9375
+              ],
+              "text": "À vous d’agir · Propriétaire\n\nVotre prochaine action\n\nLe retour a été déclaré. Le propriétaire doit vérifier la récupération effective des clés, distincte de la clôture et de la caution.\n\nConfirmer la récupération des clés",
+              "href": null
+            }
+          ],
+          ".next-action .follow-actions": [
+            {
+              "box": [
+                144,
+                425.8125,
+                788,
+                48
+              ],
+              "text": "Confirmer la récupération des clés",
+              "href": null
+            }
+          ],
+          ".follow-progress": [
+            {
+              "box": [
+                120,
+                529.8125,
+                836,
+                637.046875
+              ],
+              "text": "Votre progression\nÉtapes précédentes (4)\nDemande envoyée\nRéalisé\nAcceptation propriétaire\nRéalisé\nPaiement et confirmation\nRéalisé\nRemise du véhicule\nRéalisé\nRetour déclaré\nÉtape actuelle\nRécupération vérifiée\nÀ venir\nClôture\nÀ venir",
+              "href": null
+            }
+          ],
+          ".follow-past": [
+            {
+              "box": [
+                145,
+                594.75,
+                786,
+                333.0625
+              ],
+              "text": "Étapes précédentes (4)\nDemande envoyée\nRéalisé\nAcceptation propriétaire\nRéalisé\nPaiement et confirmation\nRéalisé\nRemise du véhicule\nRéalisé",
+              "href": null
+            }
+          ],
+          ".timeline [aria-current=step]": [
+            {
+              "box": [
+                153,
+                931.8125,
+                778,
+                70.015625
+              ],
+              "text": "Retour déclaré\nÉtape actuelle",
+              "href": null
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                980,
+                277.875,
+                340,
+                1737.8125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule\nPériode et remise\nDépart\n17 mars 2027, 08:00\nRetour\n18 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nLieu de remise fictif\n\nPoint de rendez-vous fictif · place Démo, Sainte-Anne\n\nDevis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nTrois suivis distincts\nLocation\nRetour déclaré\nPaiement fictif\nPaiement simulé réussi\nCaution\nAutorisation simulée\n\nLa caution suit son propre contrôle. La clôture ne règle pas la caution.\n\nProfil public de la demande\n\nLocataire fictif 2 · membre depuis 2025 · 12 locations fictives terminées.\n\nVérifié · simulation\nConversation et aide\nMessagerie\nAssistance\nOuvrir une réclamation\nActualiser le statut\nChanger de persona",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "accepte",
+        "route": "/payment/audit-LP-007",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                158,
+                358,
+                26.609375
+              ],
+              "text": "Paiement de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                134.203125,
+                48
+              ],
+              "text": "Retour au suivi",
+              "href": "/rental/audit-LP-007"
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                16,
+                735.59375,
+                358,
+                581.921875
+              ],
+              "text": "Devis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nVotre période\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nCaution · Non initié",
+              "href": null
+            }
+          ],
+          ".payment-panel": [
+            {
+              "box": [
+                16,
+                292.625,
+                358,
+                426.96875
+              ],
+              "text": "État du paiement\nNon initié\n\nAucun montant réel n’est débité. Le contrôle de caution reste séparé du paiement.\n\nRésultat à simuler\nPaiement réussi\nPaiement refusé\nJ’ai compris que cette opération est entièrement fictive.\n\n31 € · paiement fictif\n\nSimuler le paiement",
+              "href": null
+            }
+          ],
+          "#payment-form button": [
+            {
+              "box": [
+                33,
+                654.59375,
+                324,
+                48
+              ],
+              "text": "Simuler le paiement",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "accepte",
+        "route": "/payment/audit-LP-007",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Paiement de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                134.203125,
+                48
+              ],
+              "text": "Retour au suivi",
+              "href": "/rental/audit-LP-007"
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                980,
+                321.890625,
+                340,
+                584.921875
+              ],
+              "text": "Devis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nVotre période\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nCaution · Non initié",
+              "href": null
+            }
+          ],
+          ".payment-panel": [
+            {
+              "box": [
+                120,
+                321.890625,
+                836,
+                401.96875
+              ],
+              "text": "État du paiement\nNon initié\n\nAucun montant réel n’est débité. Le contrôle de caution reste séparé du paiement.\n\nRésultat à simuler\nPaiement réussi\nPaiement refusé\nJ’ai compris que cette opération est entièrement fictive.\n\n31 € · paiement fictif\n\nSimuler le paiement",
+              "href": null
+            }
+          ],
+          "#payment-form button": [
+            {
+              "box": [
+                145,
+                650.859375,
+                186.53125,
+                48
+              ],
+              "text": "Simuler le paiement",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "refuse",
+        "route": "/payment/audit-LP-007",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                158,
+                358,
+                26.609375
+              ],
+              "text": "Paiement de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                134.203125,
+                48
+              ],
+              "text": "Retour au suivi",
+              "href": "/rental/audit-LP-007"
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                16,
+                801.625,
+                358,
+                581.921875
+              ],
+              "text": "Devis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nVotre période\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nCaution · Non initié",
+              "href": null
+            }
+          ],
+          ".payment-panel": [
+            {
+              "box": [
+                16,
+                292.625,
+                358,
+                493
+              ],
+              "text": "État du paiement\nPaiement refusé simulé. La demande reste acceptée. Aucun montant réel débité.\n\nLe contrôle de caution reste séparé du paiement.\n\nRésultat à simuler\nPaiement réussi\nPaiement refusé\nJ’ai compris que cette opération est entièrement fictive.\n\n31 € · paiement fictif\n\nSimuler le paiement",
+              "href": null
+            }
+          ],
+          "#payment-form button": [
+            {
+              "box": [
+                33,
+                720.625,
+                324,
+                48
+              ],
+              "text": "Simuler le paiement",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "refuse",
+        "route": "/payment/audit-LP-007",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Paiement de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                134.203125,
+                48
+              ],
+              "text": "Retour au suivi",
+              "href": "/rental/audit-LP-007"
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                980,
+                321.890625,
+                340,
+                584.921875
+              ],
+              "text": "Devis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nVotre période\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nCaution · Non initié",
+              "href": null
+            }
+          ],
+          ".payment-panel": [
+            {
+              "box": [
+                120,
+                321.890625,
+                836,
+                427.96875
+              ],
+              "text": "État du paiement\nPaiement refusé simulé. La demande reste acceptée. Aucun montant réel débité.\n\nLe contrôle de caution reste séparé du paiement.\n\nRésultat à simuler\nPaiement réussi\nPaiement refusé\nJ’ai compris que cette opération est entièrement fictive.\n\n31 € · paiement fictif\n\nSimuler le paiement",
+              "href": null
+            }
+          ],
+          "#payment-form button": [
+            {
+              "box": [
+                145,
+                676.859375,
+                186.53125,
+                48
+              ],
+              "text": "Simuler le paiement",
+              "href": null
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "apres": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "locations",
+        "route": "/rentals?tab=upcoming",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": true,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                358,
+                33.875
+              ],
+              "text": "Mes locations",
+              "href": null
+            }
+          ],
+          ".booking-list-card": [
+            {
+              "box": [
+                16,
+                239.875,
+                358,
+                355.984375
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\nAcceptée · paiement attendu\n\nÀ vous de simuler le paiement.\n\n31 €\n\nMontant estimé · caution séparée\n\nContinuer vers le paiement simulé\nRéf. audit-LP-007",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                607.859375,
+                358,
+                330.984375
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n2 mars 2027, 08:00\nRetour\n3 mars 2027, 08:00\nEn attente du propriétaire\n31 €\n\nMontant estimé · caution séparée\n\nSuivre la demande\nRéf. audit-LP-009",
+              "href": null
+            },
+            {
+              "box": [
+                16,
+                950.84375,
+                358,
+                355.984375
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n11 mars 2027, 08:00\nRetour\n12 mars 2027, 08:00\nRéservation confirmée\n\nContrôle de caution à effectuer.\n\n31 €\n\nMontant simulé · caution séparée\n\nPréparer mon départ\nRéf. audit-LP-006",
+              "href": null
+            }
+          ],
+          ".booking-list-card .button": [
+            {
+              "box": [
+                33,
+                506.84375,
+                324,
+                48
+              ],
+              "text": "Continuer vers le paiement simulé",
+              "href": "/payment/audit-LP-007"
+            },
+            {
+              "box": [
+                33,
+                849.828125,
+                324,
+                48
+              ],
+              "text": "Suivre la demande",
+              "href": "/rental/audit-LP-009?tab=upcoming"
+            },
+            {
+              "box": [
+                33,
+                1217.8125,
+                324,
+                48
+              ],
+              "text": "Préparer mon départ",
+              "href": "/rental/audit-LP-006?tab=upcoming"
+            }
+          ],
+          ".rental-tabs": [
+            {
+              "box": [
+                16,
+                175.875,
+                358,
+                48
+              ],
+              "text": "À venir\nEn cours\nHistorique",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "locations",
+        "route": "/rentals?tab=upcoming",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": true,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                116,
+                1200,
+                33.875
+              ],
+              "text": "Mes locations",
+              "href": null
+            }
+          ],
+          ".booking-list-card": [
+            {
+              "box": [
+                120,
+                277.875,
+                1200,
+                209.953125
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\nAcceptée · paiement attendu\n\nÀ vous de simuler le paiement.\n\n31 €\n\nMontant estimé · caution séparée\n\nContinuer vers le paiement simulé\nRéf. audit-LP-007",
+              "href": null
+            },
+            {
+              "box": [
+                120,
+                499.828125,
+                1200,
+                209.953125
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n2 mars 2027, 08:00\nRetour\n3 mars 2027, 08:00\nEn attente du propriétaire\n31 €\n\nMontant estimé · caution séparée\n\nSuivre la demande\nRéf. audit-LP-009",
+              "href": null
+            },
+            {
+              "box": [
+                120,
+                721.78125,
+                1200,
+                209.953125
+              ],
+              "text": "Véhicule fictif 2.1\n\nSainte-Anne\n\nDépart\n11 mars 2027, 08:00\nRetour\n12 mars 2027, 08:00\nRéservation confirmée\n\nContrôle de caution à effectuer.\n\n31 €\n\nMontant simulé · caution séparée\n\nPréparer mon départ\nRéf. audit-LP-006",
+              "href": null
+            }
+          ],
+          ".booking-list-card .button": [
+            {
+              "box": [
+                991.15625,
+                348.84375,
+                292.671875,
+                48
+              ],
+              "text": "Continuer vers le paiement simulé",
+              "href": "/payment/audit-LP-007"
+            },
+            {
+              "box": [
+                991.15625,
+                570.796875,
+                174.6875,
+                48
+              ],
+              "text": "Suivre la demande",
+              "href": "/rental/audit-LP-009?tab=upcoming"
+            },
+            {
+              "box": [
+                991.15625,
+                792.75,
+                193.03125,
+                48
+              ],
+              "text": "Préparer mon départ",
+              "href": "/rental/audit-LP-006?tab=upcoming"
+            }
+          ],
+          ".rental-tabs": [
+            {
+              "box": [
+                120,
+                213.875,
+                1200,
+                48
+              ],
+              "text": "À venir\nEn cours\nHistorique",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "vide",
+        "route": "/rentals?tab=upcoming",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                358,
+                33.875
+              ],
+              "text": "Mes locations",
+              "href": null
+            }
+          ],
+          ".rental-tabs": [
+            {
+              "box": [
+                16,
+                175.875,
+                358,
+                48
+              ],
+              "text": "À venir\nEn cours\nHistorique",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "vide",
+        "route": "/rentals?tab=upcoming",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                116,
+                1200,
+                33.875
+              ],
+              "text": "Mes locations",
+              "href": null
+            }
+          ],
+          ".rental-tabs": [
+            {
+              "box": [
+                120,
+                213.875,
+                1200,
+                48
+              ],
+              "text": "À venir\nEn cours\nHistorique",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "demande",
+        "route": "/request/v1",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                150,
+                358,
+                33.875
+              ],
+              "text": "Votre demande de location",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                144.1875,
+                48
+              ],
+              "text": "Retour à la fiche",
+              "href": "/vehicle/v1?from=2027-06-10&until=2027-06-14"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                16,
+                231.875,
+                358,
+                117.953125
+              ],
+              "text": "Peugeot 208\n\nLe Gosier\n\nPhoto de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-period": [
+            {
+              "box": [
+                16,
+                361.828125,
+                358,
+                202.953125
+              ],
+              "text": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+              "href": null
+            }
+          ],
+          ".request-estimate": [
+            {
+              "box": [
+                16,
+                576.78125,
+                358,
+                253.984375
+              ],
+              "text": "Estimation fictive\nCommune de remise\nLe Gosier\nTarif et durée\n32 € / jour × 4 jours\nTotal estimé\n128 €\n\nCaution séparée, montant non défini.\n\nLe propriétaire doit accepter la demande. Aucun paiement ni blocage de caution à cette étape.",
+              "href": null
+            }
+          ],
+          "#request-form button": [
+            {
+              "box": [
+                33,
+                957.703125,
+                324,
+                48
+              ],
+              "text": "Envoyer ma demande",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "demande",
+        "route": "/request/v1",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Votre demande de location",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                144.1875,
+                48
+              ],
+              "text": "Retour à la fiche",
+              "href": "/vehicle/v1?from=2027-06-10&until=2027-06-14"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                120,
+                277.875,
+                860,
+                133.953125
+              ],
+              "text": "Peugeot 208\n\nLe Gosier\n\nPhoto de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-period": [
+            {
+              "box": [
+                120,
+                431.828125,
+                860,
+                242.953125
+              ],
+              "text": "Votre période\nDépart\n10 juin 2027, 09:00\nRetour\n14 juin 2027, 09:00\n\nHeure de Guadeloupe\n\nModifier la période",
+              "href": null
+            }
+          ],
+          ".request-estimate": [
+            {
+              "box": [
+                1000,
+                277.875,
+                320,
+                297
+              ],
+              "text": "Estimation fictive\nTarif et durée\n32 € / jour × 4 jours\nTotal estimé\n128 €\n\nCaution séparée, montant non défini.\n\nLe propriétaire doit accepter la demande. Aucun paiement ni blocage de caution à cette étape.",
+              "href": null
+            }
+          ],
+          "#request-form button": [
+            {
+              "box": [
+                145,
+                901.75,
+                196.25,
+                48
+              ],
+              "text": "Envoyer ma demande",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "confirme",
+        "route": "/rental/audit-LP-006",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                150,
+                358,
+                26.609375
+              ],
+              "text": "Votre réservation est confirmée",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                126.484375,
+                48
+              ],
+              "text": "Mes locations",
+              "href": "/rentals"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                16,
+                995.578125,
+                358,
+                137.953125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".next-action": [
+            {
+              "box": [
+                16,
+                284.625,
+                358,
+                251.9375
+              ],
+              "text": "À vous d’agir · Locataire\n\nContrôler la caution\n\nLe paiement est distinct de la caution. Simulez son contrôle avant la remise des clés.\n\nSimuler le contrôle de caution",
+              "href": null
+            }
+          ],
+          ".next-action .follow-actions": [
+            {
+              "box": [
+                36,
+                452.5625,
+                318,
+                48
+              ],
+              "text": "Simuler le contrôle de caution",
+              "href": null
+            }
+          ],
+          ".follow-progress": [
+            {
+              "box": [
+                16,
+                552.5625,
+                358,
+                427.015625
+              ],
+              "text": "Votre progression\nÉtapes précédentes (2)\nPaiement et confirmation\nRéalisé\nRemise du véhicule\nÉtape actuelle\nRetour déclaré\nÀ venir\nRécupération vérifiée\nÀ venir\nClôture\nÀ venir",
+              "href": null
+            }
+          ],
+          ".follow-past": [
+            {
+              "box": [
+                33,
+                609.5,
+                324,
+                49
+              ],
+              "text": "Étapes précédentes (2)",
+              "href": null
+            }
+          ],
+          ".timeline [aria-current=step]": [
+            {
+              "box": [
+                41,
+                722.515625,
+                316,
+                60.015625
+              ],
+              "text": "Remise du véhicule\nÉtape actuelle",
+              "href": null
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                16,
+                995.578125,
+                358,
+                1824.8125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule\nAvant la remise\nPaiement fictif\nConfirmé\nCaution\nNon initié\nConstat de départ\nÀ finaliser\nPériode et remise\nDépart\n11 mars 2027, 08:00\nRetour\n12 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nLieu de remise fictif\n\nPoint de rendez-vous fictif · place Démo, Sainte-Anne\n\nÉtat des lieux de départ\nSimuler un échec de caution\nDevis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nTrois suivis distincts\nLocation\nRéservation confirmée\nPaiement fictif\nPaiement simulé réussi\nCaution\nNon initié\n\nLa caution suit son propre contrôle. La clôture ne règle pas la caution.\n\nConversation et aide\nMessagerie\nAssistance\nOuvrir une réclamation\nDemander une annulation\nActualiser le statut\nChanger de persona",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "confirme",
+        "route": "/rental/audit-LP-006",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Votre réservation est confirmée",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                126.484375,
+                48
+              ],
+              "text": "Mes locations",
+              "href": "/rentals"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                980,
+                321.890625,
+                340,
+                153.953125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".next-action": [
+            {
+              "box": [
+                120,
+                321.890625,
+                836,
+                211.9375
+              ],
+              "text": "À vous d’agir · Locataire\n\nContrôler la caution\n\nLe paiement est distinct de la caution. Simulez son contrôle avant la remise des clés.\n\nSimuler le contrôle de caution",
+              "href": null
+            }
+          ],
+          ".next-action .follow-actions": [
+            {
+              "box": [
+                144,
+                445.828125,
+                788,
+                48
+              ],
+              "text": "Simuler le contrôle de caution",
+              "href": null
+            }
+          ],
+          ".follow-progress": [
+            {
+              "box": [
+                120,
+                549.828125,
+                836,
+                426.9375
+              ],
+              "text": "Votre progression\nÉtapes précédentes (2)\nDemande envoyée\nRéalisé\nAcceptation propriétaire\nRéalisé\nPaiement et confirmation\nRéalisé\nRemise du véhicule\nÉtape actuelle\nRetour déclaré\nÀ venir\nRécupération vérifiée\nÀ venir\nClôture\nÀ venir",
+              "href": null
+            }
+          ],
+          ".follow-past": [
+            {
+              "box": [
+                145,
+                614.765625,
+                786,
+                133
+              ],
+              "text": "Étapes précédentes (2)\nDemande envoyée\nRéalisé\nAcceptation propriétaire\nRéalisé",
+              "href": null
+            }
+          ],
+          ".timeline [aria-current=step]": [
+            {
+              "box": [
+                153,
+                791.765625,
+                778,
+                40
+              ],
+              "text": "Remise du véhicule\nÉtape actuelle",
+              "href": null
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                980,
+                321.890625,
+                340,
+                1944.8125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule\nAvant la remise\nPaiement fictif\nConfirmé\nCaution\nNon initié\nConstat de départ\nÀ finaliser\nPériode et remise\nDépart\n11 mars 2027, 08:00\nRetour\n12 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nLieu de remise fictif\n\nPoint de rendez-vous fictif · place Démo, Sainte-Anne\n\nÉtat des lieux de départ\nSimuler un échec de caution\nDevis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nTrois suivis distincts\nLocation\nRéservation confirmée\nPaiement fictif\nPaiement simulé réussi\nCaution\nNon initié\n\nLa caution suit son propre contrôle. La clôture ne règle pas la caution.\n\nConversation et aide\nMessagerie\nAssistance\nOuvrir une réclamation\nDemander une annulation\nActualiser le statut\nChanger de persona",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "retour",
+        "route": "/rental/audit-LP-004",
+        "role": "audit-o02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                150,
+                358,
+                26.609375
+              ],
+              "text": "Retour déclaré",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                136.65625,
+                48
+              ],
+              "text": "Mes demandes",
+              "href": "/owner/requests"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                16,
+                839.53125,
+                358,
+                137.953125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".next-action": [
+            {
+              "box": [
+                16,
+                248.609375,
+                358,
+                251.9375
+              ],
+              "text": "À vous d’agir · Propriétaire\n\nVérifier la récupération des clés\n\nLe retour a été déclaré. Le propriétaire doit vérifier la récupération effective des clés, distincte de la clôture et de la caution.\n\nConfirmer la récupération des clés",
+              "href": null
+            }
+          ],
+          ".next-action .follow-actions": [
+            {
+              "box": [
+                36,
+                416.546875,
+                318,
+                48
+              ],
+              "text": "Confirmer la récupération des clés",
+              "href": null
+            }
+          ],
+          ".follow-progress": [
+            {
+              "box": [
+                16,
+                516.546875,
+                358,
+                306.984375
+              ],
+              "text": "Votre progression\nÉtapes précédentes (4)\nRetour déclaré\nRéalisé\nRécupération vérifiée\nÉtape actuelle\nClôture\nÀ venir",
+              "href": null
+            }
+          ],
+          ".follow-past": [
+            {
+              "box": [
+                33,
+                573.484375,
+                324,
+                49
+              ],
+              "text": "Étapes précédentes (4)",
+              "href": null
+            }
+          ],
+          ".timeline [aria-current=step]": [
+            {
+              "box": [
+                41,
+                686.5,
+                316,
+                60.015625
+              ],
+              "text": "Récupération vérifiée\nÉtape actuelle",
+              "href": null
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                16,
+                839.53125,
+                358,
+                1617.8125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule\nPériode et remise\nDépart\n17 mars 2027, 08:00\nRetour\n18 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nLieu de remise fictif\n\nPoint de rendez-vous fictif · place Démo, Sainte-Anne\n\nDevis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nTrois suivis distincts\nLocation\nRetour déclaré\nPaiement fictif\nPaiement simulé réussi\nCaution\nAutorisation simulée\n\nLa caution suit son propre contrôle. La clôture ne règle pas la caution.\n\nProfil public de la demande\n\nLocataire fictif 2 · membre depuis 2025 · 12 locations fictives terminées.\n\nVérifié · simulation\nConversation et aide\nMessagerie\nAssistance\nOuvrir une réclamation\nActualiser le statut\nChanger de persona",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "retour",
+        "route": "/rental/audit-LP-004",
+        "role": "audit-o02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nMon parc\nDemandes\nProfil\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Retour déclaré",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                136.65625,
+                48
+              ],
+              "text": "Mes demandes",
+              "href": "/owner/requests"
+            }
+          ],
+          ".booking-vehicle": [
+            {
+              "box": [
+                980,
+                277.875,
+                340,
+                153.953125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule",
+              "href": null
+            }
+          ],
+          ".next-action": [
+            {
+              "box": [
+                120,
+                277.875,
+                836,
+                235.9375
+              ],
+              "text": "À vous d’agir · Propriétaire\n\nVérifier la récupération des clés\n\nLe retour a été déclaré. Le propriétaire doit vérifier la récupération effective des clés, distincte de la clôture et de la caution.\n\nConfirmer la récupération des clés",
+              "href": null
+            }
+          ],
+          ".next-action .follow-actions": [
+            {
+              "box": [
+                144,
+                425.8125,
+                788,
+                48
+              ],
+              "text": "Confirmer la récupération des clés",
+              "href": null
+            }
+          ],
+          ".follow-progress": [
+            {
+              "box": [
+                120,
+                529.8125,
+                836,
+                426.9375
+              ],
+              "text": "Votre progression\nÉtapes précédentes (4)\nDemande envoyée\nRéalisé\nAcceptation propriétaire\nRéalisé\nPaiement et confirmation\nRéalisé\nRemise du véhicule\nRéalisé\nRetour déclaré\nRéalisé\nRécupération vérifiée\nÉtape actuelle\nClôture\nÀ venir",
+              "href": null
+            }
+          ],
+          ".follow-past": [
+            {
+              "box": [
+                145,
+                594.75,
+                786,
+                213
+              ],
+              "text": "Étapes précédentes (4)\nDemande envoyée\nRéalisé\nAcceptation propriétaire\nRéalisé\nPaiement et confirmation\nRéalisé\nRemise du véhicule\nRéalisé",
+              "href": null
+            }
+          ],
+          ".timeline [aria-current=step]": [
+            {
+              "box": [
+                153,
+                851.75,
+                778,
+                40
+              ],
+              "text": "Récupération vérifiée\nÉtape actuelle",
+              "href": null
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                980,
+                277.875,
+                340,
+                1737.8125
+              ],
+              "text": "Véhicule fictif 2.1\nIllustration fictive\nFiche véhicule\nPériode et remise\nDépart\n17 mars 2027, 08:00\nRetour\n18 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nLieu de remise fictif\n\nPoint de rendez-vous fictif · place Démo, Sainte-Anne\n\nDevis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nTrois suivis distincts\nLocation\nRetour déclaré\nPaiement fictif\nPaiement simulé réussi\nCaution\nAutorisation simulée\n\nLa caution suit son propre contrôle. La clôture ne règle pas la caution.\n\nProfil public de la demande\n\nLocataire fictif 2 · membre depuis 2025 · 12 locations fictives terminées.\n\nVérifié · simulation\nConversation et aide\nMessagerie\nAssistance\nOuvrir une réclamation\nActualiser le statut\nChanger de persona",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "accepte",
+        "route": "/payment/audit-LP-007",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                150,
+                358,
+                26.609375
+              ],
+              "text": "Paiement de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                134.203125,
+                48
+              ],
+              "text": "Retour au suivi",
+              "href": "/rental/audit-LP-007"
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                16,
+                721.625,
+                358,
+                528.921875
+              ],
+              "text": "Devis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nVotre période\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nCaution · Non initié",
+              "href": null
+            }
+          ],
+          ".payment-panel": [
+            {
+              "box": [
+                16,
+                414.609375,
+                358,
+                291.015625
+              ],
+              "text": "Résultat à simuler\nPaiement réussi\nPaiement refusé\nJ’ai compris que cette opération est entièrement fictive.\n\n31 € · paiement fictif\n\nSimuler le paiement",
+              "href": null
+            }
+          ],
+          "#payment-form button": [
+            {
+              "box": [
+                33,
+                640.625,
+                324,
+                48
+              ],
+              "text": "Simuler le paiement",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "accepte",
+        "route": "/payment/audit-LP-007",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Paiement de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                134.203125,
+                48
+              ],
+              "text": "Retour au suivi",
+              "href": "/rental/audit-LP-007"
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                980,
+                321.890625,
+                340,
+                584.921875
+              ],
+              "text": "Devis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nVotre période\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nCaution · Non initié",
+              "href": null
+            }
+          ],
+          ".payment-panel": [
+            {
+              "box": [
+                120,
+                455.859375,
+                836,
+                290.015625
+              ],
+              "text": "Résultat à simuler\nPaiement réussi\nPaiement refusé\nJ’ai compris que cette opération est entièrement fictive.\n\n31 € · paiement fictif\n\nSimuler le paiement",
+              "href": null
+            }
+          ],
+          "#payment-form button": [
+            {
+              "box": [
+                145,
+                672.875,
+                186.53125,
+                48
+              ],
+              "text": "Simuler le paiement",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "refuse",
+        "route": "/payment/audit-LP-007",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                150,
+                358,
+                26.609375
+              ],
+              "text": "Paiement de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                134.203125,
+                48
+              ],
+              "text": "Retour au suivi",
+              "href": "/rental/audit-LP-007"
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                16,
+                705.625,
+                358,
+                528.921875
+              ],
+              "text": "Devis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nVotre période\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nCaution · Non initié",
+              "href": null
+            }
+          ],
+          ".payment-panel": [
+            {
+              "box": [
+                16,
+                398.609375,
+                358,
+                291.015625
+              ],
+              "text": "Résultat à simuler\nPaiement réussi\nPaiement refusé\nJ’ai compris que cette opération est entièrement fictive.\n\n31 € · paiement fictif\n\nSimuler le paiement",
+              "href": null
+            }
+          ],
+          "#payment-form button": [
+            {
+              "box": [
+                33,
+                624.625,
+                324,
+                48
+              ],
+              "text": "Simuler le paiement",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "refuse",
+        "route": "/payment/audit-LP-007",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "paymentVisible": false,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "Paiement de démonstration",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                134.203125,
+                48
+              ],
+              "text": "Retour au suivi",
+              "href": "/rental/audit-LP-007"
+            }
+          ],
+          ".follow-rail": [
+            {
+              "box": [
+                980,
+                321.890625,
+                340,
+                584.921875
+              ],
+              "text": "Devis simulé\nTarif journalier\n31 € / jour\nDurée\n1 jour\nTotal fictif\n31 €\nCaution séparée\nMontant non défini\n\nFrais · Non définis. Conditions à valider.\n\nVotre période\nDépart\n8 mars 2027, 08:00\nRetour\n9 mars 2027, 08:00\n\nHeure de Guadeloupe\n\nCaution · Non initié",
+              "href": null
+            }
+          ],
+          ".payment-panel": [
+            {
+              "box": [
+                120,
+                419.84375,
+                836,
+                290.015625
+              ],
+              "text": "Résultat à simuler\nPaiement réussi\nPaiement refusé\nJ’ai compris que cette opération est entièrement fictive.\n\n31 € · paiement fictif\n\nSimuler le paiement",
+              "href": null
+            }
+          ],
+          "#payment-form button": [
+            {
+              "box": [
+                145,
+                636.859375,
+                186.53125,
+                48
+              ],
+              "text": "Simuler le paiement",
+              "href": null
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
