@@ -47,5 +47,6 @@ export function rentalNext(r,actorId) {
 export function rentalProgress(status) {
  if(['declined','withdrawn'].includes(status))return [{key:'requested',label:'Demande envoyée',done:true,current:false},{key:status,label:status==='declined'?'Demande refusée':'Demande retirée',done:true,current:true}];
  const keys=['requested','awaiting_payment','confirmed','in_progress','return_reported','returned','completed'],labels=['Demande envoyée','Acceptation propriétaire','Paiement et confirmation','Remise du véhicule','Retour déclaré','Récupération vérifiée','Clôture'],index=keys.indexOf(status);
- return keys.map((key,i)=>({key,label:labels[i],done:index>=i,current:status===key}));
+ const current = status==='confirmed'?'in_progress':status==='return_reported'?'returned':status;
+ return keys.map((key,i)=>({key,label:labels[i],done:index>=i,current:current===key}));
 }

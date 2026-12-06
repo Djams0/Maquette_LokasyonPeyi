@@ -1,19 +1,20 @@
 import {api} from '../http.js';
 import {ownerRequestReturn} from './owner-state.js';
-import {escape,icon,link,notice,empty,badge,statuses,money,date,field,select,kv,bindForm,flash,modal,errorSlot,shellLoading} from '/ui/components.js';
+import {escape,icon,link,notice,badge,statuses,money,date,field,select,kv,bindForm,flash,modal,errorSlot,shellLoading} from '/ui/components.js';
 import {parseSearch} from './search-state.js';
 import {bookingDraft,localRentalDate,requestVehicleURL,rentalNext,rentalProgress,rentalTitles,departureReady,returnReady} from './booking-state.js';
 import {vehicleMedia,bindVehicleMedia} from './vehicle-media.js';
 import {vehiclePresentation,vehicleEstimate} from './vehicle-presentation.js';
 
 const storageRead=key=>{try{return sessionStorage.getItem(key);}catch{return null;}};
-const knownMoney=(value,format=money)=>typeof value==='number'&&Number.isFinite(value)&&value>=0?format(value):'Montant non disponible';
+const hasAmount = value => Number.isFinite(value) && value>=0;
+const knownMoney=(value,format=money)=>hasAmount(value)?format(value):'Montant non disponible';
 function bookingPhoto(v,sizes,m=vehicleMedia(v)) {
  return `<img class="vehicle-image" data-vehicle-image data-photo="${m.photo}" data-vehicle-name="${escape(v.name)}" data-fallback="${m.fallback}" src="${m.src}" ${m.srcset?`srcset="${m.srcset}" sizes="${sizes}"`:''} width="${m.width}" height="${m.height}" alt="${escape(m.alt)}">`;
 }
 function vehicleSummary(v,href) {
  const m=vehicleMedia(v);
- return `<article class="card catalogue-media booking-vehicle">${bookingPhoto(v,'96px',m)}<div><h2>${escape(v.name)}</h2>${v.city?`<p>${escape(v.city)}</p>`:''}<span class="media-label">${m.photo?'Photo de démonstration':'Illustration fictive'}</span>${link(href,'Fiche véhicule','link-button')}</div></article>`;
+ return `<article class="card catalogue-media booking-vehicle">${bookingPhoto(v,'96px',m)}<div><h2>${escape(v.name)}</h2>${v.city?`<p>${escape(v.city)}</p>`:''}<span class="media-label">${m.photo?'Photo de démonstration':'Illustration fictive'}</span>${href?link(href,'Fiche véhicule','link-button'):''}</div></article>`;
 }
 function actionMarkup(action) {
  if(!action)return '';
@@ -36,11 +37,12 @@ const rentalMoney = new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EU
 function rentalTime(value) {
  return `<time datetime="${escape(value)}">${escape(date(value))}</time>`;
 }
-function requestEstimate(estimate) {
+function requestEstimate(estimate, city) {
  return `<h2>Estimation fictive</h2>
-   ${estimate ? `<dl>${kv('Tarif journalier',rentalMoney(estimate.daily)+' / jour')}${kv('Durée',estimate.days+(estimate.days===1?' jour':' jours'))}${kv('Total estimé','<strong>'+rentalMoney(estimate.total)+'</strong>')}</dl>
-     <p class="booking-meta">Durée calculée par tranches de 24 heures arrondies à l’unité supérieure.</p>` : '<p>Montant à confirmer.</p>'}
-   <p class="booking-meta">Frais non définis, conditions d’assurance à valider. Caution séparée, montant non défini.</p>`;
+   <dl>${city?`<div class="key-value request-estimate-city"><dt>Commune de remise</dt><dd>${escape(city)}</dd></div>`:''}
+     ${estimate?`${kv('Tarif et durée',rentalMoney(estimate.daily)+' / jour × '+estimate.days+(estimate.days===1?' jour':' jours'))}${kv('Total estimé','<strong>'+rentalMoney(estimate.total)+'</strong>')}`:''}</dl>
+   ${estimate?'':'<p>Montant à confirmer.</p>'}
+   <p class="booking-meta">Caution séparée, montant non défini.</p>`;
 }
 function readRequestAttempt(storageKey,id) {
  const raw = sessionStorage.getItem(storageKey);
@@ -82,20 +84,20 @@ export async function requestPage(id,me) {
    const canSend = draft.payload && estimate && !blocked;
    main.innerHTML = `<div class="client-operational rental-surface request-surface">
      <a class="booking-back" href="${escape(back)}">${icon('back')} Retour à la fiche</a>
-     <header class="booking-heading"><h1>Votre demande de location</h1><p>Vérifiez le véhicule et la période avant d’envoyer la demande au propriétaire.</p></header>
+     <header class="booking-heading"><h1>Votre demande de location</h1><p>Vérifiez votre trajet avant l’envoi.</p></header>
      <div class="request-layout">
        <div class="request-summary stack">
-         ${vehicleSummary(v,back)}
+         ${vehicleSummary(v)}
          <section class="card booking-period"><h2>Votre période</h2>
            ${displayedPeriod ? `<dl class="request-dates"><div><dt>Départ</dt><dd>${rentalTime(displayedPeriod.start)}</dd></div><div><dt>Retour</dt><dd>${rentalTime(displayedPeriod.end)}</dd></div></dl>
            <p class="booking-meta">Heure de Guadeloupe</p>` : ''}
            ${draft.error ? notice(escape(draft.error),'warning') : ''}
            ${attempt ? '' : '<button type="button" class="secondary" id="edit-booking">Modifier la période</button>'}
          </section>
-         ${v.city ? notice('<strong>Commune de remise</strong><p>'+escape(v.city)+'</p>') : ''}
+         ${v.city ? `<div class="request-handover">${notice('<strong>Commune de remise</strong><p>'+escape(v.city)+'</p>')}</div>` : ''}
        </div>
-       <aside class="card booking-aside request-estimate">${requestEstimate(estimate)}
-         <h3>Après l’envoi</h3><p>Le propriétaire doit accepter la demande. Aucun paiement ni blocage de caution à cette étape.</p>
+       <aside class="card booking-aside request-estimate">${requestEstimate(estimate,v.city)}
+         <p class="booking-meta">Le propriétaire doit accepter la demande. Aucun paiement ni blocage de caution à cette étape.</p>
        </aside>
        <section class="card request-confirmation" aria-labelledby="request-confirmation-title">
          <h2 id="request-confirmation-title">Confirmation de la demande</h2>
@@ -112,6 +114,7 @@ export async function requestPage(id,me) {
        </section>
        <details class="card request-rules"><summary>Annonce et règles du véhicule</summary>
          <p>Version de l’annonce ${escape(v.version??'non fournie')}.</p>
+         <p>Durée arrondie à l’unité supérieure par tranches de 24 heures. Frais non définis et conditions d’assurance à valider.</p>
          ${condition ? `<p>${escape(condition.version)}. Exemple de démonstration.</p>${link(back+'#condition-title','Voir l’état déclaré fictif','link-button')}` : '<p>État non renseigné.</p>'}
          <p>${v.rules?.smoking?'Tabac admis':'Non-fumeur'} · ${v.rules?.pets?'Animaux admis':'Animaux non admis'}</p>
          ${link(back,'Relire les règles du véhicule','link-button')}
@@ -188,10 +191,14 @@ export async function requestPage(id,me) {
  render();
 }
 
+function compareUpcoming(a,b) {
+ return a.priority-b.priority || a.r.start.localeCompare(b.r.start) || a.r.id.localeCompare(b.r.id);
+}
+
 export async function rentals(me) {
  const main = document.getElementById('main'), tab = rentalTab(new URLSearchParams(location.search).get('tab')), section = rentalTabs[tab];
  main.innerHTML = `<div class="client-operational rental-surface">
-   <header class="booking-heading"><h1>Mes locations</h1><p>Les horaires sont affichés en heure de Guadeloupe.</p></header>
+   <header class="booking-heading"><h1>Mes locations</h1><p>Heure de Guadeloupe</p></header>
    <nav class="rental-tabs" aria-label="Rubriques des locations">${Object.entries(rentalTabs).map(([key,item])=>
      `<a class="button secondary" href="?tab=${key}" ${tab===key?'aria-current="page"':''}>${item.label}</a>`).join('')}</nav>
    <div id="rental-list">${shellLoading}</div>
@@ -202,29 +209,39 @@ export async function rentals(me) {
    try {
      const data = await api('/bootstrap');
      if (data.me?.id!==me.id) {location.reload();return;}
-     const items = data.rentals.filter(r=>r.renterId===me.id&&section.statuses.includes(r.status));
+     const items = data.rentals.filter(r=>r.renterId===me.id&&section.statuses.includes(r.status)).map(r=>{
+       const next = rentalNext(r,me.id);
+       const payment = next.primary?.kind==='link' && next.primary.path.startsWith('/payment/') && hasAmount(r.quote?.total);
+       return {r,next,payment,priority:payment?0:r.status==='requested'?1:2};
+     });
+     if (tab==='upcoming') items.sort(compareUpcoming);
      const vehicles = new Map(data.vehicles.map(v=>[v.id,v]));
-     list.innerHTML = items.length ? `<ul class="rental-cards">${items.map(r=>{
-       const vehicle = vehicles.get(r.vehicleId), next = rentalNext(r,me.id);
+     list.innerHTML = items.length ? `<ul class="rental-cards">${items.map(({r,next,payment})=>{
+       const vehicle = vehicles.get(r.vehicleId);
        const detail = '/rental/'+encodeURIComponent(r.id)+'?tab='+tab;
-       const payment = next.primary?.kind==='link'&&next.primary.path.startsWith('/payment/');
-       const label = payment ? next.primary.label : r.status==='requested' ? 'Suivre la demande' : 'Voir le détail';
+       const label = payment ? next.primary.label : r.status==='requested' ? 'Suivre la demande' : next.primary?.kind==='deposit' ? 'Préparer mon départ' : 'Voir le détail';
+       const instruction = payment ? (r.payment==='failed'?'Paiement refusé dans la simulation. La demande reste acceptée.':'À vous de simuler le paiement.')
+         : r.status==='requested'?''
+         : next.primary?.kind==='deposit'?(r.deposit==='simulated_failed'?'Contrôle de caution à réessayer.':'Contrôle de caution à effectuer.')
+         : '';
        return `<li><article class="card booking-list-card">
          <div class="rental-card-trip">
-           ${bookingPhoto(vehicle || {id:r.vehicleId,name:r.vehicleName},'112px')}
+           ${bookingPhoto(vehicle || {id:r.vehicleId,name:r.vehicleName},'(max-width: 899px) 96px, 112px')}
            <div><h2>${escape(r.vehicleName)}</h2>${vehicle?.city?'<p>'+escape(vehicle.city)+'</p>':''}
            <dl class="rental-card-dates"><div><dt>Départ</dt><dd>${rentalTime(r.start)}</dd></div><div><dt>Retour</dt><dd>${rentalTime(r.end)}</dd></div></dl></div>
          </div>
          <div class="rental-card-next">${badge(r.status)}
-           ${next.actor===statuses[r.status] ? '' : `<p><strong>${escape(next.actor)}</strong></p>`}<p>${escape(next.description)}</p>
+           ${r.status==='requested'?'':instruction ? `<p>${escape(instruction)}</p>` : `${next.actor===statuses[r.status]?'':`<p><strong>${escape(next.actor)}</strong></p>`}<p>${escape(next.description)}</p>`}
+         </div>
+         <div class="rental-card-price">
+           <strong>${knownMoney(r.quote?.total,rentalMoney)}</strong><p class="booking-meta">${r.payment==='simulated_paid'?'Montant simulé':'Montant estimé'} · caution séparée</p>
          </div>
          <div class="rental-card-action">
-           <strong>${knownMoney(r.quote?.total,rentalMoney)}</strong><p class="booking-meta">Montant simulé · caution séparée</p>
            ${link(payment?next.primary.path:detail,label,payment?'':'secondary')}
            <span class="booking-meta">Réf. ${escape(r.id)}</span>
          </div>
        </article></li>`;
-     }).join('')}</ul>` : empty(section.empty,section.hint,link('/search','Trouver une voiture'));
+     }).join('')}</ul>` : `<section class="empty card rental-list-empty">${icon('calendar')}<h2>${section.empty}</h2><p>${section.hint}</p>${link('/search','Trouver une voiture')}</section>`;
      bindVehicleMedia(list);
    } catch (error) {
      if (error.status===401) {reauthenticate(location.pathname+location.search);return;}
@@ -260,7 +277,7 @@ function quotePanel(quote) {
 
 function progression(r) {
  const steps = rentalProgress(r.status);
- const past = steps.filter(step=>step.done&&!step.current);
+ const past = steps.filter(step=>step.done&&!step.current).slice(0,-1);
  const remaining = steps.slice(past.length);
  const outcome = r.status==='completed'?'Parcours terminé':['declined','withdrawn'].includes(r.status)?'Parcours arrêté':'Étape actuelle';
  const item = step => `<li class="${step.done?'done':''} ${step.current?'current':''}"${step.current?' aria-current="step"':''}>${escape(step.label)}
@@ -384,6 +401,9 @@ export async function rental(id,me) {
    kv('Caution',statusLabel(r.deposit))+kv('Constat de départ',departureReady(r)?'Finalisé':'À finaliser'):
    r.status==='in_progress'?kv('Constat de retour',returnReady(r)?'Finalisé':'À finaliser'):'';
  const reason = r.status==='declined'?refusalReasons.find(([value])=>value===r.reason)?.[1]:'';
+ const actionTitle = next.primary?.kind==='deposit'?'Contrôler la caution':
+   next.primary?.key==='verify-return'?'Vérifier la récupération des clés':
+   next.primary?'Votre prochaine action':'La suite du parcours';
  main.innerHTML = `<div class="client-operational rental-surface follow-surface">
    <a class="booking-back" href="${owner?ownerRequestReturn(params.get('ownerTab')):listBack}">${icon('back')} ${owner?'Mes demandes':'Mes locations'}</a>
    <header class="booking-heading"><h1>${escape(next.title)}</h1>
@@ -392,10 +412,9 @@ export async function rental(id,me) {
      <div class="follow-column">
        <section class="next-action" aria-labelledby="next-action-title">
          <p class="next-action-actor">${escape(next.actor)}</p>
-         <h2 id="next-action-title">${next.primary?'Votre prochaine action':'La suite du parcours'}</h2>
+         <h2 id="next-action-title">${actionTitle}</h2>
          <p>${escape(next.description)}</p>
          ${reason?`<p>Motif · ${escape(reason)}</p>`:''}
-         ${conditions?`<dl class="follow-prerequisites">${conditions}</dl>`:''}
          ${next.primary||decision?`<div class="follow-actions">${actionMarkup(next.primary)}${decision}</div>`:''}
          <p id="rental-status" class="follow-live" role="status" aria-atomic="true"></p>
        </section>
@@ -403,11 +422,12 @@ export async function rental(id,me) {
      </div>
      <aside class="follow-column follow-rail" aria-label="Véhicule et conditions">
        ${vehicleSummary({id:r.vehicleId,name:r.vehicleName},vehicleBack)}
+       ${conditions?`<section class="card follow-prerequisites"><h2>${r.status==='confirmed'?'Avant la remise':'Avant de déclarer le retour'}</h2><dl>${conditions}</dl></section>`:''}
        <section class="card"><h2>Période et remise</h2>
          <dl class="request-dates"><div><dt>Départ</dt><dd>${rentalTime(r.start)}</dd></div><div><dt>Retour</dt><dd>${rentalTime(r.end)}</dd></div></dl>
          <p class="booking-meta">Heure de Guadeloupe</p>
          ${r.meeting&&meetingStates.includes(r.status)?notice('<strong>Lieu de remise fictif</strong><p>'+escape(r.meeting)+'</p>'):
-         '<p>Le lieu de remise s’affiche après confirmation.</p>'}
+         meetingStates.includes(r.status)?'<p>Lieu de remise non renseigné.</p>':'<p>Le lieu de remise s’affiche après confirmation.</p>'}
          ${secondary?`<div class="follow-actions">${secondary}</div>`:''}
        </section>
        ${quotePanel(r.quote)}
@@ -539,17 +559,19 @@ export async function payment(id,me) {
    const refused = awaiting&&r.payment==='failed';
    const allowed = awaiting&&me.id===r.renterId;
    const amount = knownMoney(r.quote?.total,rentalMoney);
-   const amountAvailable = Number.isFinite(r.quote?.total)&&r.quote.total>=0;
+   const amountAvailable = hasAmount(r.quote?.total);
+   const result = refused?'Paiement refusé simulé. La demande reste acceptée. Aucun montant réel débité. Vous pouvez réessayer.'
+     : paid?'Paiement fictif confirmé. Le suivi indique la prochaine étape.'
+     : 'Cette opération ne débite aucun montant réel. Le contrôle de caution reste séparé.';
    main.innerHTML = `<div class="client-operational rental-surface follow-surface payment-surface">
      <a class="booking-back" href="/rental/${urlId}">${icon('back')} Retour au suivi</a>
      <header class="booking-heading"><h1>Paiement de démonstration</h1><p>${escape(r.vehicleName)}</p>${statusLabel(r.status)}</header>
      <div class="follow-layout">
-       <section class="card payment-panel">
-         <h2 id="payment-state" tabindex="-1">État du paiement</h2>
-         ${refused||paid?'':statusLabel(r.payment)}
-         ${refused?`<div role="status">${notice('Paiement refusé simulé. La demande reste acceptée. Aucun montant réel débité.','error')}</div>`:''}
-         ${paid?`<div role="status">${notice('Paiement fictif confirmé. Le suivi indique la prochaine étape.')}</div>`:''}
-         <p>${refused?'':'Aucun montant réel n’est débité. '}Le contrôle de caution reste séparé du paiement.</p>
+       <div class="follow-column">
+       <div class="payment-result" ${refused||paid?'role="status"':''}>
+         ${notice(`<h2 id="payment-state" tabindex="-1">État du paiement</h2><p>${result}</p>${refused||paid?'':statusLabel(r.payment)}`,refused?'error':'')}
+       </div>
+       <section class="card payment-panel" aria-label="Simulation de paiement">
          ${allowed&&amountAvailable?`<form id="payment-form">
            <fieldset aria-label="Simulation de paiement">
            ${select('Résultat à simuler','outcome',[['success','Paiement réussi'],['failure','Paiement refusé']],pendingRentalValues(r,me,'pay')?.outcome)}
@@ -562,6 +584,7 @@ export async function payment(id,me) {
          <p class="follow-live" id="payment-status" role="status" aria-atomic="true"></p>
          <button type="button" class="secondary" id="payment-refresh" ${allowed&&amountAvailable?'hidden':''}>Actualiser le statut</button>
        </section>
+       </div>
        <aside class="follow-column follow-rail" aria-label="Devis et période">
          ${quotePanel(r.quote)}
          <section class="card"><h2>Votre période</h2>
