@@ -1,0 +1,1546 @@
+{
+  "avant": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "depart",
+        "route": "/inspection/audit-LP-006/departure",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "unobscured": [
+          {
+            "target": "Ouvrir la caméra",
+            "hit": true
+          }
+        ],
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                158,
+                358,
+                26.609375
+              ],
+              "text": "État des lieux de départ",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-006"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                16,
+                232.609375,
+                358,
+                289.9375
+              ],
+              "text": "Vues guidées\n\n5 sur 8 vues enregistrées\n\nProchaine vue · Compteur\n\nCentrez le kilométrage affiché.\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                33,
+                321.546875,
+                324,
+                12
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                16,
+                1247.546875,
+                358,
+                780.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nArrière\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté gauche\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté droit\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nIntérieur\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCompteur\n\nProchaine vue\n\nCarburant / charge\n\nVue à capturer\n\nOuvrir la caméra\nVue générale\n\nVue à capturer\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                16,
+                538.546875,
+                358,
+                693
+              ],
+              "text": "Compteur et observations\nKilométrage au compteur\n\nKilométrage entier compris entre 0 et 2 000 000 km.\n\nCarburant ou charge (%)\nObservations contradictoires / dommages observés\nJe confirme les informations du constat fictif.\n\nLa finalisation exige les huit vues et votre confirmation. Elle verrouille le constat.\n\nSauvegarder et reprendre\nFinaliser le constat",
+              "href": null
+            }
+          ],
+          "[data-next-view]": [
+            {
+              "box": [
+                33,
+                457.546875,
+                324,
+                48
+              ],
+              "text": "Ouvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-finalize": [
+            {
+              "box": [
+                33,
+                1166.546875,
+                324,
+                48
+              ],
+              "text": "Finaliser le constat",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "finalise",
+        "route": "/inspection/audit-LP-004/return",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                158,
+                358,
+                26.609375
+              ],
+              "text": "État des lieux de retour",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-004"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                16,
+                232.609375,
+                358,
+                117.9375
+              ],
+              "text": "Vues guidées\n\n8 sur 8 vues enregistrées",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                33,
+                321.546875,
+                324,
+                12
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                16,
+                842.53125,
+                358,
+                825.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nArrière\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCôté gauche\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCôté droit\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nIntérieur\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCompteur\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCarburant / charge\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nVue générale\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                16,
+                366.546875,
+                358,
+                459.984375
+              ],
+              "text": "Compteur et observations\nKilométrage\n10100 km\nCarburant ou charge\n80 %\n\nAucune observation enregistrée.\n\nConstat finalisé\n\nLe 1 janv. 2027, 08:00. Original conservé.\n\nRevenir à la location\nAjouter une réserve",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "retour",
+        "route": "/inspection/audit-LP-005/return",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "unobscured": [
+          {
+            "target": "Ouvrir la caméra",
+            "hit": true
+          }
+        ],
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                158,
+                358,
+                26.609375
+              ],
+              "text": "État des lieux de retour",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-005"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                16,
+                232.609375,
+                358,
+                289.9375
+              ],
+              "text": "Vues guidées\n\n5 sur 8 vues enregistrées\n\nProchaine vue · Compteur\n\nCentrez le kilométrage affiché.\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                33,
+                321.546875,
+                324,
+                12
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                16,
+                1226.546875,
+                358,
+                780.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nArrière\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté gauche\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté droit\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nIntérieur\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCompteur\n\nProchaine vue\n\nCarburant / charge\n\nVue à capturer\n\nOuvrir la caméra\nVue générale\n\nVue à capturer\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                16,
+                538.546875,
+                358,
+                672
+              ],
+              "text": "Compteur et observations\nKilométrage au compteur\n\nCompteur de départ enregistré · 10 000 km.\n\nCarburant ou charge (%)\nObservations contradictoires / dommages observés\nJe confirme les informations du constat fictif.\n\nLa finalisation exige les huit vues et votre confirmation. Elle verrouille le constat.\n\nSauvegarder et reprendre\nFinaliser le constat",
+              "href": null
+            }
+          ],
+          "[data-next-view]": [
+            {
+              "box": [
+                33,
+                457.546875,
+                324,
+                48
+              ],
+              "text": "Ouvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-finalize": [
+            {
+              "box": [
+                33,
+                1145.546875,
+                324,
+                48
+              ],
+              "text": "Finaliser le constat",
+              "href": null
+            }
+          ]
+        },
+        "keyboard": {
+          "failure": {
+            "dialog": [
+              19,
+              155.546875,
+              352,
+              532.890625
+            ],
+            "message": [
+              44,
+              444.4375,
+              302,
+              87
+            ],
+            "action": [
+              44,
+              615.4375,
+              302,
+              48
+            ],
+            "actionUnobscured": true,
+            "alert": "Accès caméra refusé dans la simulation. Choisissez « Capture réussie » pour réessayer.",
+            "focused": true
+          },
+          "recovered": {
+            "view": "Carburant / charge",
+            "focused": true
+          },
+          "escape": true
+        }
+      },
+      {
+        "name": "depart",
+        "route": "/inspection/audit-LP-006/departure",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "unobscured": [
+          {
+            "target": "Ouvrir la caméra",
+            "hit": true
+          }
+        ],
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "État des lieux de départ",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-006"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                120,
+                261.875,
+                710.390625,
+                305.9375
+              ],
+              "text": "Vues guidées\n\n5 sur 8 vues enregistrées\n\nProchaine vue · Compteur\n\nCentrez le kilométrage affiché.\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                145,
+                358.8125,
+                660.390625,
+                12
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                120,
+                583.8125,
+                710.390625,
+                649.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nArrière\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté gauche\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté droit\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nIntérieur\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCompteur\n\nProchaine vue\n\nCarburant / charge\n\nVue à capturer\n\nOuvrir la caméra\nVue générale\n\nVue à capturer\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                846.390625,
+                261.875,
+                473.609375,
+                607.984375
+              ],
+              "text": "Compteur et observations\nKilométrage au compteur\n\nKilométrage entier compris entre 0 et 2 000 000 km.\n\nCarburant ou charge (%)\nObservations contradictoires / dommages observés\nJe confirme les informations du constat fictif.\n\nLa finalisation exige les huit vues et votre confirmation. Elle verrouille le constat.\n\nSauvegarder et reprendre\nFinaliser le constat",
+              "href": null
+            }
+          ],
+          "[data-next-view]": [
+            {
+              "box": [
+                145,
+                494.8125,
+                160.328125,
+                48
+              ],
+              "text": "Ouvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-finalize": [
+            {
+              "box": [
+                1112.375,
+                796.859375,
+                178.375,
+                48
+              ],
+              "text": "Finaliser le constat",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "finalise",
+        "route": "/inspection/audit-LP-004/return",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "État des lieux de retour",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-004"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                120,
+                261.875,
+                710.390625,
+                133.9375
+              ],
+              "text": "Vues guidées\n\n8 sur 8 vues enregistrées",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                145,
+                358.8125,
+                660.390625,
+                12
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                120,
+                411.8125,
+                710.390625,
+                465.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nArrière\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCôté gauche\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCôté droit\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nIntérieur\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCompteur\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCarburant / charge\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nVue générale\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                846.390625,
+                261.875,
+                473.609375,
+                395.96875
+              ],
+              "text": "Compteur et observations\nKilométrage\n10100 km\nCarburant ou charge\n80 %\n\nAucune observation enregistrée.\n\nConstat finalisé\n\nLe 1 janv. 2027, 08:00. Original conservé.\n\nRevenir à la location\nAjouter une réserve",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "retour",
+        "route": "/inspection/audit-LP-005/return",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "unobscured": [
+          {
+            "target": "Ouvrir la caméra",
+            "hit": true
+          }
+        ],
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "État des lieux de retour",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-005"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                120,
+                261.875,
+                710.390625,
+                305.9375
+              ],
+              "text": "Vues guidées\n\n5 sur 8 vues enregistrées\n\nProchaine vue · Compteur\n\nCentrez le kilométrage affiché.\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                145,
+                358.8125,
+                660.390625,
+                12
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                120,
+                583.8125,
+                710.390625,
+                649.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nArrière\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté gauche\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté droit\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nIntérieur\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCompteur\n\nProchaine vue\n\nCarburant / charge\n\nVue à capturer\n\nOuvrir la caméra\nVue générale\n\nVue à capturer\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                846.390625,
+                261.875,
+                473.609375,
+                607.984375
+              ],
+              "text": "Compteur et observations\nKilométrage au compteur\n\nCompteur de départ enregistré · 10 000 km.\n\nCarburant ou charge (%)\nObservations contradictoires / dommages observés\nJe confirme les informations du constat fictif.\n\nLa finalisation exige les huit vues et votre confirmation. Elle verrouille le constat.\n\nSauvegarder et reprendre\nFinaliser le constat",
+              "href": null
+            }
+          ],
+          "[data-next-view]": [
+            {
+              "box": [
+                145,
+                494.8125,
+                160.328125,
+                48
+              ],
+              "text": "Ouvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-finalize": [
+            {
+              "box": [
+                1112.375,
+                796.859375,
+                178.375,
+                48
+              ],
+              "text": "Finaliser le constat",
+              "href": null
+            }
+          ]
+        },
+        "keyboard": {
+          "failure": {
+            "dialog": [
+              400,
+              268.484375,
+              640,
+              423.015625
+            ],
+            "message": [
+              425,
+              549.5,
+              590,
+              45
+            ],
+            "action": [
+              532.15625,
+              618.5,
+              109.796875,
+              48
+            ],
+            "actionUnobscured": true,
+            "alert": "Accès caméra refusé dans la simulation. Choisissez « Capture réussie » pour réessayer.",
+            "focused": true
+          },
+          "recovered": {
+            "view": "Carburant / charge",
+            "focused": true
+          },
+          "escape": true
+        }
+      }
+    ]
+  },
+  "apres": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "depart",
+        "route": "/inspection/audit-LP-006/departure",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "unobscured": [
+          {
+            "target": "Ouvrir la caméra",
+            "hit": true
+          },
+          {
+            "target": "Compteur et observations",
+            "hit": true
+          }
+        ],
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                150,
+                358,
+                26.609375
+              ],
+              "text": "État des lieux de départ",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-006"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                16,
+                224.609375,
+                358,
+                531
+              ],
+              "text": "Vues enregistrées\n5 sur 8\n06 / 08 · Compteur\nExemple de cadrage\n\nCentrez le kilométrage affiché.\n\nOuvrir la caméra\nCarburant / charge\n\nVue à capturer\n\nOuvrir la caméra\nVue générale\n\nVue à capturer\n\nOuvrir la caméra\nCompteur et observations",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                29,
+                273.609375,
+                332,
+                8
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                16,
+                1480.609375,
+                358,
+                719.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nArrière\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté gauche\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté droit\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nIntérieur\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCompteur\n\nProchaine vue\n\nCarburant / charge\n\nVue à capturer\n\nVue générale\n\nVue à capturer",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                16,
+                771.609375,
+                358,
+                693
+              ],
+              "text": "Compteur et observations\nKilométrage au compteur\n\nKilométrage entier compris entre 0 et 2 000 000 km.\n\nCarburant ou charge (%)\nObservations contradictoires / dommages observés\nJe confirme les informations du constat fictif.\n\nLa finalisation exige les huit vues et votre confirmation. Elle verrouille le constat.\n\nSauvegarder et reprendre\nFinaliser le constat",
+              "href": null
+            }
+          ],
+          "[data-next-view]": [
+            {
+              "box": [
+                29,
+                493.609375,
+                332,
+                48
+              ],
+              "text": "Ouvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-finalize": [
+            {
+              "box": [
+                33,
+                1399.609375,
+                324,
+                48
+              ],
+              "text": "Finaliser le constat",
+              "href": null
+            }
+          ],
+          ".inspection-form-shortcut": [
+            {
+              "box": [
+                16,
+                707.609375,
+                358,
+                48
+              ],
+              "text": "Compteur et observations",
+              "href": "#inspection-details-title"
+            }
+          ]
+        }
+      },
+      {
+        "name": "finalise",
+        "route": "/inspection/audit-LP-004/return",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                150,
+                358,
+                26.609375
+              ],
+              "text": "État des lieux de retour",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-004"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                16,
+                224.609375,
+                358,
+                70
+              ],
+              "text": "Vues enregistrées\n8 sur 8",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                29,
+                273.609375,
+                332,
+                8
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                16,
+                859.59375,
+                358,
+                791.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nArrière\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCôté gauche\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCôté droit\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nIntérieur\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCompteur\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCarburant / charge\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nVue générale\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                16,
+                310.609375,
+                358,
+                532.984375
+              ],
+              "text": "Compteur et observations\nKilométrage\n10 100 km\nCarburant ou charge\n80 %\nObservations\nAucune observation enregistrée.\nConstat finalisé\n\nLe 1 janv. 2027, 08:00. Original conservé.\n\nRevenir à la location\nAjouter une réserve",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "retour",
+        "route": "/inspection/audit-LP-005/return",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "unobscured": [
+          {
+            "target": "Ouvrir la caméra",
+            "hit": true
+          },
+          {
+            "target": "Compteur et observations",
+            "hit": true
+          }
+        ],
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                150,
+                358,
+                26.609375
+              ],
+              "text": "État des lieux de retour",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                16,
+                94,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-005"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                16,
+                224.609375,
+                358,
+                531
+              ],
+              "text": "Vues enregistrées\n5 sur 8\n06 / 08 · Compteur\nExemple de cadrage\n\nCentrez le kilométrage affiché.\n\nOuvrir la caméra\nCarburant / charge\n\nVue à capturer\n\nOuvrir la caméra\nVue générale\n\nVue à capturer\n\nOuvrir la caméra\nCompteur et observations",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                29,
+                273.609375,
+                332,
+                8
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                16,
+                1459.609375,
+                358,
+                719.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nArrière\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté gauche\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté droit\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nIntérieur\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCompteur\n\nProchaine vue\n\nCarburant / charge\n\nVue à capturer\n\nVue générale\n\nVue à capturer",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                16,
+                771.609375,
+                358,
+                672
+              ],
+              "text": "Compteur et observations\nKilométrage au compteur\n\nCompteur de départ enregistré · 10 000 km.\n\nCarburant ou charge (%)\nObservations contradictoires / dommages observés\nJe confirme les informations du constat fictif.\n\nLa finalisation exige les huit vues et votre confirmation. Elle verrouille le constat.\n\nSauvegarder et reprendre\nFinaliser le constat",
+              "href": null
+            }
+          ],
+          "[data-next-view]": [
+            {
+              "box": [
+                29,
+                493.609375,
+                332,
+                48
+              ],
+              "text": "Ouvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-finalize": [
+            {
+              "box": [
+                33,
+                1378.609375,
+                324,
+                48
+              ],
+              "text": "Finaliser le constat",
+              "href": null
+            }
+          ],
+          ".inspection-form-shortcut": [
+            {
+              "box": [
+                16,
+                707.609375,
+                358,
+                48
+              ],
+              "text": "Compteur et observations",
+              "href": "#inspection-details-title"
+            }
+          ]
+        },
+        "keyboard": {
+          "failure": {
+            "dialog": [
+              16,
+              194.5,
+              358,
+              455
+            ],
+            "message": [
+              33,
+              434.5,
+              324,
+              66
+            ],
+            "action": [
+              33,
+              524.5,
+              324,
+              48
+            ],
+            "actionUnobscured": true,
+            "alert": "Accès caméra refusé dans la simulation. Vos vues enregistrées sont conservées.",
+            "focused": true
+          },
+          "recovered": {
+            "view": "Carburant / charge",
+            "focused": true
+          },
+          "escape": true
+        }
+      },
+      {
+        "name": "depart",
+        "route": "/inspection/audit-LP-006/departure",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "unobscured": [
+          {
+            "target": "Ouvrir la caméra",
+            "hit": true
+          }
+        ],
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "État des lieux de départ",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-006"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                120,
+                261.875,
+                789.328125,
+                504
+              ],
+              "text": "Vues enregistrées\n5 sur 8\n06 / 08 · Compteur\nExemple de cadrage\n\nCentrez le kilométrage affiché.\n\nOuvrir la caméra\nCarburant / charge\n\nVue à capturer\n\nOuvrir la caméra\nVue générale\n\nVue à capturer\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                145,
+                322.875,
+                739.328125,
+                8
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                120,
+                781.875,
+                789.328125,
+                587.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nArrière\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté gauche\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté droit\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nIntérieur\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCompteur\n\nProchaine vue\n\nCarburant / charge\n\nVue à capturer\n\nVue générale\n\nVue à capturer",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                925.328125,
+                261.875,
+                394.65625,
+                667.984375
+              ],
+              "text": "Compteur et observations\nKilométrage au compteur\n\nKilométrage entier compris entre 0 et 2 000 000 km.\n\nCarburant ou charge (%)\nObservations contradictoires / dommages observés\nJe confirme les informations du constat fictif.\n\nLa finalisation exige les huit vues et votre confirmation. Elle verrouille le constat.\n\nSauvegarder et reprendre\nFinaliser le constat",
+              "href": null
+            }
+          ],
+          "[data-next-view]": [
+            {
+              "box": [
+                145,
+                566.875,
+                160.328125,
+                48
+              ],
+              "text": "Ouvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-finalize": [
+            {
+              "box": [
+                950.328125,
+                856.859375,
+                178.375,
+                48
+              ],
+              "text": "Finaliser le constat",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "finalise",
+        "route": "/inspection/audit-LP-004/return",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "État des lieux de retour",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-004"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                120,
+                261.875,
+                789.328125,
+                94
+              ],
+              "text": "Vues enregistrées\n8 sur 8",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                145,
+                322.875,
+                739.328125,
+                8
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                120,
+                371.875,
+                789.328125,
+                455.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nArrière\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCôté gauche\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCôté droit\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nIntérieur\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCompteur\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nCarburant / charge\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00\nVue générale\n\nVersion 1 · capture simulée\n\n1 janv. 2027, 08:00",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                925.328125,
+                261.875,
+                394.65625,
+                528.96875
+              ],
+              "text": "Compteur et observations\nKilométrage\n10 100 km\nCarburant ou charge\n80 %\nObservations\nAucune observation enregistrée.\nConstat finalisé\n\nLe 1 janv. 2027, 08:00. Original conservé.\n\nRevenir à la location\nAjouter une réserve",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "retour",
+        "route": "/inspection/audit-LP-005/return",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "unobscured": [
+          {
+            "target": "Ouvrir la caméra",
+            "hit": true
+          }
+        ],
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                180,
+                1200,
+                33.875
+              ],
+              "text": "État des lieux de retour",
+              "href": null
+            }
+          ],
+          ".booking-back": [
+            {
+              "box": [
+                120,
+                116,
+                167,
+                48
+              ],
+              "text": "Retour à la location",
+              "href": "/rental/audit-LP-005"
+            }
+          ],
+          "#inspection-progress": [
+            {
+              "box": [
+                120,
+                261.875,
+                789.328125,
+                504
+              ],
+              "text": "Vues enregistrées\n5 sur 8\n06 / 08 · Compteur\nExemple de cadrage\n\nCentrez le kilométrage affiché.\n\nOuvrir la caméra\nCarburant / charge\n\nVue à capturer\n\nOuvrir la caméra\nVue générale\n\nVue à capturer\n\nOuvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-progress progress": [
+            {
+              "box": [
+                145,
+                322.875,
+                739.328125,
+                8
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#inspection-list": [
+            {
+              "box": [
+                120,
+                781.875,
+                789.328125,
+                587.9375
+              ],
+              "text": "Toutes les vues\nAvant\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nArrière\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté gauche\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCôté droit\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nIntérieur\n\nVersion 1 · capture simulée\n\n21 nov. 2026, 12:00\nRemplacer\nCompteur\n\nProchaine vue\n\nCarburant / charge\n\nVue à capturer\n\nVue générale\n\nVue à capturer",
+              "href": null
+            }
+          ],
+          "#inspection-details": [
+            {
+              "box": [
+                925.328125,
+                261.875,
+                394.65625,
+                667.984375
+              ],
+              "text": "Compteur et observations\nKilométrage au compteur\n\nCompteur de départ enregistré · 10 000 km.\n\nCarburant ou charge (%)\nObservations contradictoires / dommages observés\nJe confirme les informations du constat fictif.\n\nLa finalisation exige les huit vues et votre confirmation. Elle verrouille le constat.\n\nSauvegarder et reprendre\nFinaliser le constat",
+              "href": null
+            }
+          ],
+          "[data-next-view]": [
+            {
+              "box": [
+                145,
+                566.875,
+                160.328125,
+                48
+              ],
+              "text": "Ouvrir la caméra",
+              "href": null
+            }
+          ],
+          "#inspection-finalize": [
+            {
+              "box": [
+                950.328125,
+                856.859375,
+                178.375,
+                48
+              ],
+              "text": "Finaliser le constat",
+              "href": null
+            }
+          ]
+        },
+        "keyboard": {
+          "failure": {
+            "dialog": [
+              490,
+              274.5,
+              460,
+              411
+            ],
+            "message": [
+              515,
+              522.5,
+              410,
+              66
+            ],
+            "action": [
+              515,
+              612.5,
+              191.3125,
+              48
+            ],
+            "actionUnobscured": true,
+            "alert": "Accès caméra refusé dans la simulation. Vos vues enregistrées sont conservées.",
+            "focused": true
+          },
+          "recovered": {
+            "view": "Carburant / charge",
+            "focused": true
+          },
+          "escape": true
+        }
+      }
+    ]
+  }
+}
