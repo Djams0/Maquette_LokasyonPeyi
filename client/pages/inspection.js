@@ -17,6 +17,8 @@ const unknownResult = 'Résultat non confirmé. '+retryMessage;
 const currentInspection = (rental,phase) => rental.inspections.find(item=>item.phase===phase) || {photos:[]};
 const capturedViews = item => views.filter(view=>item.photos.some(photo=>photo.view===view));
 const cameraButton = (view,replace,featured=false) => `<button type="button" data-view="${escape(view)}"${featured?' data-next-view aria-describedby="inspection-framing"':' class="secondary" aria-label="'+escape((replace?'Remplacer':'Ouvrir la caméra')+' · '+view)+'"'}>${replace?'Remplacer':'Ouvrir la caméra'}</button>`;
+const viewNumber = view => views.indexOf(view)+1;
+const framingPreview = `<div class="inspection-frame">${icon('camera')}<span>Exemple de cadrage</span></div>`;
 
 function readAttempt(storage) {
  const saved = JSON.parse(sessionStorage.getItem(storage));
@@ -41,18 +43,18 @@ function returnedInspection(result,id,body,actor,previous) {
    (body.action==='finalize'?result.finalized&&result.actor===actor:!result.finalized);
 }
 
-function photoSummary(item,view,editable,next) {
+function photoSummary(item,view,editable,featured) {
  const photo = item.photos.find(photo=>photo.view===view);
  const prior = item.versions?.filter(photo=>photo.view===view) || [];
- return `<li class="inspection-view">
+ return `<li class="inspection-view${photo?' inspection-view-recorded':''}">
    <span class="inspection-view-icon">${icon(photo?'check':'camera')}</span>
    <div><strong>${view}</strong>
-     <p>${photo?'Version '+escape(photo.version)+' · capture simulée':next===view&&editable?'Prochaine vue':'Vue à capturer'}</p>
+     <p>${photo?'Version '+escape(photo.version)+' · capture simulée':featured===view&&editable?'Prochaine vue':'Vue à capturer'}</p>
      ${photo?.at?`<time datetime="${escape(photo.at)}">${date(photo.at)}</time>`:''}
      ${prior.length?`<details><summary>Versions précédentes (${prior.length})</summary><ul>${prior.map(photo=>
        `<li>Version ${escape(photo.version)} · ${date(photo.at)}</li>`).join('')}</ul></details>`:''}
    </div>
-   ${editable&&next!==view?cameraButton(view,Boolean(photo)):''}
+   ${editable&&featured!==view?cameraButton(view,Boolean(photo)):''}
  </li>`;
 }
 
@@ -95,17 +97,25 @@ export async function inspection(id,phase,me) {
  }
 
  function renderViews(focusView) {
-   const count = capturedViews(item).length, next = views.find(view=>!item.photos.some(photo=>photo.view===view));
-   main.querySelector('#inspection-progress').innerHTML = `<h2 id="inspection-views-title">Vues guidées</h2>
-     <p><strong>${count} sur ${views.length}</strong> vues enregistrées</p>
-     <progress value="${count}" max="${views.length}" aria-label="Progression des photos"></progress>
-     ${editable()&&next?`<div class="inspection-next">
-       <h3>Prochaine vue · ${next}</h3>
-       <div class="inspection-frame">${icon('camera')}<p id="inspection-framing">${framing[views.indexOf(next)]}</p></div>
+   const captured = capturedViews(item);
+   const missing = views.filter(view=>!captured.includes(view));
+   const [next,...following] = missing;
+   const canEdit = editable();
+   const nearby = canEdit&&following.length<=2?following:[];
+   main.querySelector('#inspection-progress').innerHTML = `<div class="card inspection-meter">
+       <div><h2 id="inspection-views-title">Vues enregistrées</h2><strong>${captured.length} sur ${views.length}</strong></div>
+       <progress value="${captured.length}" max="${views.length}" aria-label="Progression des photos"></progress>
+     </div>
+     ${canEdit&&next?`<section class="card inspection-next">
+       <h3 aria-label="Prochaine vue · ${next}">${String(viewNumber(next)).padStart(2,'0')} / 08 · ${next}</h3>
+       ${framingPreview}
+       <p id="inspection-framing">${framing[viewNumber(next)-1]}</p>
        ${cameraButton(next,false,true)}
-     </div>`:''}`;
+     </section>`:''}
+     ${nearby.length?`<ul class="inspection-view-list inspection-upcoming" aria-label="Vues suivantes">${nearby.map(view=>photoSummary(item,view,true,next)).join('')}</ul>`:''}
+     ${canEdit?`<a class="button secondary inspection-form-shortcut" href="#inspection-details-title">Compteur et observations</a>`:''}`;
    main.querySelector('#inspection-list').innerHTML = `<h2 id="inspection-list-title">Toutes les vues</h2>
-     <ol class="inspection-view-list">${views.map(view=>photoSummary(item,view,editable(),next)).join('')}</ol>`;
+     <ol class="inspection-view-list">${views.map(view=>photoSummary(item,view,canEdit&&!nearby.includes(view),next)).join('')}</ol>`;
    updateControls();
    if (focusView) focusCamera(focusView);
  }
@@ -227,9 +237,9 @@ export async function inspection(id,phase,me) {
    <p class="inspection-status" id="inspection-status" role="status" aria-atomic="true"></p>
    <button type="button" class="secondary" id="inspection-refresh" hidden>Actualiser le constat</button>
    <div class="inspection-layout">
-     <section class="card inspection-progress" id="inspection-progress" aria-labelledby="inspection-views-title"></section>
+     <section class="inspection-progress" id="inspection-progress" aria-labelledby="inspection-views-title"></section>
      <section class="card inspection-form-panel" id="inspection-details" aria-labelledby="inspection-details-title"></section>
-     <section class="card inspection-list" id="inspection-list" aria-labelledby="inspection-list-title"></section>
+     <section class="inspection-list" id="inspection-list" aria-labelledby="inspection-list-title"></section>
    </div>
  </div>`;
 
@@ -238,10 +248,10 @@ export async function inspection(id,phase,me) {
    const departureKm = readDepartureKm();
    const heading = '<h2 id="inspection-details-title" tabindex="-1">Compteur et observations</h2>';
    if (!editable()) {
-     panel.innerHTML = heading+`<dl>
-       <div><dt>Kilométrage</dt><dd>${item.km==null?'—':escape(item.km)+' km'}</dd></div>
-       <div><dt>Carburant ou charge</dt><dd>${item.fuel==null?'—':escape(item.fuel)+' %'}</dd></div></dl>
-       <p>${escape(item.observation||'Aucune observation enregistrée.')}</p>
+     panel.innerHTML = heading+`<dl class="inspection-readonly">
+       <div><dt>Kilométrage</dt><dd>${item.km==null?'—':escape(item.km.toLocaleString('fr-FR'))+' km'}</dd></div>
+       <div><dt>Carburant ou charge</dt><dd>${item.fuel==null?'—':escape(item.fuel.toLocaleString('fr-FR'))+' %'}</dd></div>
+       <div><dt>Observations</dt><dd>${escape(item.observation||'Aucune observation enregistrée.')}</dd></div></dl>
        ${item.finalized?notice('<strong>Constat finalisé</strong><p>Le '+date(item.finalizedAt)+'. Original conservé.</p>'):
          notice('Lecture seule dans l’état actuel de la location.')}
        <div class="form-actions">${link(back,'Revenir à la location')}${link('/cases/new?rental='+urlId+'&kind=Dommage','Ajouter une réserve','secondary')}</div>`;
@@ -312,14 +322,23 @@ export async function inspection(id,phase,me) {
    const view = button.dataset.view;
    const replace = item.photos.some(photo=>photo.view===view);
    const dialog = modal('Caméra simulée · '+view,
-     `<div class="inspection-frame">${icon('camera')}<p>${framing[views.indexOf(view)]}</p></div>
-       <p>Aucune caméra réelle n’est activée.</p>
-       ${select('Scénario','outcome',[['success','Capture réussie'],['denied','Accès caméra refusé'],['blur','Photo floue']])}
+     `<p class="inspection-camera-view">${escape(view)} · vue ${viewNumber(view)} sur ${views.length}</p>
+       ${framingPreview}<p class="inspection-framing-help">${framing[viewNumber(view)-1]}</p>
+       <div class="inspection-camera-options">
+         <p>Aucune caméra réelle n’est activée.</p>
+         ${select('Scénario','outcome',[['success','Capture réussie'],['denied','Accès caméra refusé'],['blur','Photo floue']])}
+       </div>
        <button type="button" class="secondary" data-reread hidden>Actualiser le constat</button>`,async values=>{
-     if (values.outcome==='denied') throw Error('Accès caméra refusé dans la simulation. Choisissez « Capture réussie » pour réessayer.');
-     if (values.outcome==='blur') throw Error('Photo floue dans la simulation. Recadrez puis reprenez la capture.');
+     if (values.outcome==='denied'||values.outcome==='blur') {
+       dialog.classList.add('inspection-camera-retry');
+       selector.value = 'success';
+       submit.textContent = 'Réessayer la capture';
+       throw Error(values.outcome==='denied'
+         ? 'Accès caméra refusé dans la simulation. Vos vues enregistrées sont conservées.'
+         : 'Photo floue dans la simulation. Recadrez puis reprenez la capture.');
+     }
      live.textContent = 'Capture simulée en cours.';
-     dialog.querySelector('select').disabled = true;
+     selector.disabled = true;
      dialog.querySelectorAll('[data-close]').forEach(control=>{control.disabled=true;});
      try {
        const result = await mutate({action:'photo',view});
@@ -332,17 +351,27 @@ export async function inspection(id,phase,me) {
        throw error;
      } finally {
        live.textContent = '';
-       dialog.querySelector('select').disabled = false;
+       selector.disabled = false;
        dialog.querySelectorAll('[data-close]').forEach(control=>{control.disabled=false;});
      }
    });
    dialog.classList.add('inspection-camera');
+   const selector = dialog.querySelector('select');
+   const submit = dialog.querySelector('button[type=submit]');
+   const cancel = dialog.querySelector('.form-actions [data-close]');
+   const heading = dialog.querySelector('h2');
+   heading.setAttribute('aria-label',heading.textContent);
+   heading.textContent = 'Caméra simulée';
+   cancel.textContent = 'Revenir aux vues';
+   cancel.before(submit);
    const live = document.createElement('p');
    live.className = 'inspection-status';
    live.setAttribute('role','status');
-   dialog.append(live);
+   const errorMessage = dialog.querySelector('.form-error');
+   errorMessage.before(live);
    dialog.addEventListener('cancel',event=>{if (pending) event.preventDefault();});
    const refresh = dialog.querySelector('[data-reread]');
+   errorMessage.after(refresh);
    refresh.onclick = async()=>{
      refresh.disabled = true;
      live.textContent = 'Lecture du constat en cours.';

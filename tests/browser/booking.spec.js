@@ -533,6 +533,8 @@ test('Constat: à 320 px, capture refusée et remplacement flou conservent la sa
  expect(views).toEqual(inspectionViews);
  const list = page.getByRole('region',{name:'Toutes les vues'});
  expect((await list.boundingBox()).y).toBeGreaterThan((await form.boundingBox()).y);
+ await page.getByRole('link',{name:'Compteur et observations',exact:true}).press('Enter');
+ await expect(page.getByRole('heading',{name:'Compteur et observations',exact:true})).toBeFocused();
  await expect(page.getByRole('button',{name:'Finaliser le constat'})).toBeDisabled();
  await form.getByLabel('Kilométrage au compteur').fill('10000');
  await form.getByLabel('Carburant ou charge').fill('75.5');
@@ -547,8 +549,13 @@ test('Constat: à 320 px, capture refusée et remplacement flou conservent la sa
  await expect(dialog.getByRole('alert')).toContainText('Accès caméra refusé');
  await expect(dialog.getByRole('alert')).toBeFocused();
  expect(requests).toBe(0);
- await dialog.getByLabel('Scénario').selectOption('success');
+ await expect(dialog.getByRole('button',{name:'Revenir aux vues'})).toBeVisible();
+ await page.keyboard.press('Escape');
+ await expect(next).toBeFocused();
+ await next.press('Enter');
+ await dialog.getByLabel('Scénario').selectOption('denied');
  await dialog.getByRole('button',{name:'Confirmer',exact:true}).press('Enter');
+ await dialog.getByRole('button',{name:'Réessayer la capture',exact:true}).press('Enter');
  await expect(progress).toHaveJSProperty('value',1);
  await expect(page.getByRole('heading',{name:'Prochaine vue · Arrière'})).toBeVisible();
  await expect(next).toBeFocused();
@@ -561,8 +568,7 @@ test('Constat: à 320 px, capture refusée et remplacement flou conservent la sa
  await dialog.getByRole('button',{name:'Confirmer',exact:true}).click();
  await expect(dialog.getByRole('alert')).toContainText('Photo floue');
  expect((await record(page,r.id)).inspections[0].photos[0]).toEqual(old);
- await dialog.getByLabel('Scénario').selectOption('success');
- await dialog.getByRole('button',{name:'Confirmer',exact:true}).click();
+ await dialog.getByRole('button',{name:'Réessayer la capture',exact:true}).click();
  await expect(replace).toBeFocused();
  const slot = page.locator('.inspection-view').filter({has:replace});
  await expect(slot).toContainText('Version 2');
@@ -666,6 +672,9 @@ test('Constat: retour borné, sauvegarde, finalisation relue et original verroui
  await fuel.fill('100');
  await save.click();
  expect(await km.evaluate(input=>input.validity.rangeUnderflow)).toBe(true);
+ await km.fill('2000001');
+ await save.click();
+ expect(await km.evaluate(input=>input.validity.rangeOverflow)).toBe(true);
  await km.fill('10000');
  await fuel.fill('101');
  await save.click();
@@ -690,12 +699,20 @@ test('Constat: retour borné, sauvegarde, finalisation relue et original verroui
  await form.getByLabel('Je confirme les informations').check();
  await fuel.fill('100');
  let attempts=0;
+ let release;
+ const responseGate = new Promise(done=>{release=done;});
  await page.route('**/api/v1/rentals/'+r.id+'/inspection',async route=>{
    attempts++;
+   await responseGate;
    expect((await route.fetch()).ok()).toBe(true);
    await route.abort();
  });
  await finalize.click();
+ try {
+   await expect(finalize).toBeDisabled();
+   await expect.poll(()=>attempts).toBe(1);
+   await form.evaluate(el=>el.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true})));
+ } finally {release();}
  await expect(form.getByRole('alert')).toContainText('Résultat non confirmé');
  await expect(page).toHaveURL(client+'/inspection/'+r.id+'/return');
  await page.getByRole('button',{name:'Actualiser le constat'}).click();
