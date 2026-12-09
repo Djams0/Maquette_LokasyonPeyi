@@ -51,13 +51,13 @@ test('Propriétaire: changement de contenu comparé, reprise guidée et réappli
   await expect(page.locator('#draft-conflict h2')).toBeFocused();
   await expect(page.locator('#draft-conflict').getByRole('heading',{name:'Prix journalier fictif',exact:true})).toBeVisible();
   await expect(page.locator('#draft-conflict')).toContainText(/99\s*€/);
-  await page.getByRole('button',{name:'Réappliquer mes champs locaux après comparaison',exact:true}).click();await page.waitForURL(u=>u.searchParams.get('step')==='5');await expect(page.locator('#main h1')).toHaveText('État et photos');
+  await page.getByRole('button',{name:'Garder ma saisie pour la relire',exact:true}).click();await page.waitForURL(u=>u.searchParams.get('step')==='5');await expect(page.locator('#main h1')).toHaveText('État et photos');
   expect(calls).toHaveLength(0);
   await page.goto(client+'/owner/vehicles/new?step=7');await expect(page.getByLabel('Prix journalier fictif (€)',{exact:true})).toHaveValue('99');await expect(page.getByLabel('Présentation et règles du véhicule',{exact:true})).toHaveValue('Nouvelle description fictive locale uniquement.');await page.getByRole('button',{name:'Sauvegarder et quitter',exact:true}).click();await page.waitForURL(u=>u.pathname==='/owner/vehicles');expect(target.store.db.drafts.owner.price).toBe(99);expect(target.store.db.drafts.owner.description).toContain('locale uniquement');
 });
 test('Propriétaire: la version globale n’est pas une version de brouillon, choix explicite du serveur',async({page})=>{
   target.store.db.drafts.owner=complete(1);await open(page);target.store.db.version+=50;await page.getByLabel('Nom / modèle',{exact:true}).fill('Nom local');await page.getByRole('button',{name:'Sauvegarder et quitter',exact:true}).click();await page.waitForURL(u=>u.pathname==='/owner/vehicles');expect(target.store.db.drafts.owner.name).toBe('Nom local');
-  await page.getByRole('link',{name:'Reprendre le brouillon',exact:true}).click();await page.getByLabel('Nom / modèle',{exact:true}).fill('À abandonner explicitement');target.store.db.drafts.owner.name='Nom serveur plus récent';await page.getByRole('button',{name:'Sauvegarder et quitter',exact:true}).click();await expect(page.locator('#draft-conflict')).toBeVisible();await page.getByRole('button',{name:'Utiliser le brouillon relu sans ma saisie locale',exact:true}).click();await expect(page.getByLabel('Nom / modèle',{exact:true})).toHaveValue('Nom serveur plus récent');
+  await page.getByRole('link',{name:'Reprendre le brouillon',exact:true}).click();await page.getByLabel('Nom / modèle',{exact:true}).fill('À abandonner explicitement');target.store.db.drafts.owner.name='Nom serveur plus récent';await page.getByRole('button',{name:'Sauvegarder et quitter',exact:true}).click();await expect(page.locator('#draft-conflict')).toBeVisible();await page.getByRole('button',{name:'Reprendre la version enregistrée',exact:true}).click();await expect(page.getByLabel('Nom / modèle',{exact:true})).toHaveValue('Nom serveur plus récent');
   expect(target.store.db.drafts.owner.name).toBe('Nom serveur plus récent');
 });
 test('Propriétaire: brouillon incomplet sauvegardable, soumission bloquée et dates invalides explicites',async({page})=>{
@@ -352,12 +352,19 @@ test('Assistant: cinq angles et compteur annoncés au clavier à 320 px',async({
 
 test('Assistant: aperçu par section et lien incomplet focalisé sans sauvegarde',async({page})=>{
   target.store.db.drafts.owner = {...complete(9),photos:2,documents:false};
+  await page.setViewportSize({width:390,height:844});
   await open(page,'/owner/vehicles/new?step=9');
   const draftPosts = writes(page,'/owner/draft');
   const submissions = writes(page,'/owner/vehicles');
   const recap = page.getByRole('complementary',{name:'Aperçu du dossier',exact:true});
-  await expect(recap.getByRole('heading',{level:3})).toHaveText(['Véhicule','État et photos','Disponibilité et prix','Revue']);
+  await page.getByRole('link',{name:'Relire l’aperçu du dossier',exact:true}).press('Enter');
+  await expect(recap.getByRole('heading',{level:2})).toBeFocused();
   await expect(recap).toContainText('2 sur 5');
+  const details = recap.getByText('Détails du dossier',{exact:true});
+  await details.press('Enter');
+  await page.setViewportSize({width:1440,height:960});
+  await expect(details).toBeFocused();
+  await expect(recap.getByRole('heading',{level:3})).toHaveText(['Véhicule','État et photos','Disponibilité et prix','Revue']);
   await expect(recap).toContainText('Carte grise, assurance et contrôle technique');
   await page.getByRole('link',{name:'Trois documents synthétiques',exact:true}).click();
   await expect(page.locator('#owner-group-title-2')).toBeFocused();
@@ -400,7 +407,7 @@ test('Assistant: stockage indisponible sans envoi d’annonce ni perte lors de l
   });
   const drafts = writes(page,'/owner/draft');
   await page.getByRole('button',{name:'Sauvegarder et quitter',exact:true}).click();
-  await page.getByRole('button',{name:'Réappliquer mes champs locaux après comparaison',exact:true}).click();
+  await page.getByRole('button',{name:'Garder ma saisie pour la relire',exact:true}).click();
   await expect(page.locator('#draft-status')).toContainText('La comparaison reste ouverte');
   await expect(description).toHaveValue('Description fictive à conserver pendant la comparaison.');
   expect(new URL(page.url()).searchParams.get('step')).toBe('7');
