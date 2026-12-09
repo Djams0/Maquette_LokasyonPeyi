@@ -1,0 +1,251 @@
+R08 · Résultats expurgés
+
+Base d7067e743d91e100b3f1077c7cd93021f1b8c7b5
+Rendu candidat 128462836a0390980ad03a4c9df996d2f6cb6735
+Windows, Node v24.22.2, Playwright 1.56.1, Chromium 141.0.7390.37, Python 3.13.
+Captures internes sur audit-v1. Maquette sur instance seed jetable. Owner et protection sur instances isolées par la suite.
+
+npm run check · OK, 81 modules, 108 scénarios, 31 reliés à une assertion
+npm test · 50 réussis, 0 échec, 0 omis
+python -m unittest discover -s tests -p test_*.py · 2 réussis, 0 échec
+verify_v32.py et verify_extension.py · OK
+npm run audit:start puis npm run smoke · services 8080, 8081, 3001, routes, assets et source API commune OK
+Matrice interne · 44 captures avant et 44 au commit de rendu, 14 réalisations de scénario.
+Instances historiques · 24 captures par arbre, 20/24 paires identiques au pixel, 24/24 structures identiques.
+Protection supplémentaire · 36 paires base/candidat et 36 candidat/témoin, structures identiques.
+
+owner.spec.js + maquette.spec.js, passage initial avec une ancienne assertion de libellé
+  57 attendus, 1 inattendus, 0 instables, 0 omis
+  passed (expected) · visiteur, recherche, carte, galerie, FAQ et absence de cul-de-sac
+  passed (expected) · parcours locataire et propriétaire complet par les interfaces
+  passed (expected) · propriétaire : neuf groupes en quatre sections, brouillon, soumission, dashboard et calendrier
+  passed (expected) · employé, admin et super admin : documents, dossier et permissions
+  passed (expected) · messagerie et action financière à seconde validation
+  passed (expected) · états vide, erreur réseau, reprise et chargement
+  passed (expected) · responsive 320px : client et admin
+  passed (expected) · responsive 375px : client et admin
+  passed (expected) · responsive 390px : client et admin
+  passed (expected) · responsive 430px : client et admin
+  passed (expected) · responsive 768px : client et admin
+  passed (expected) · responsive 1024px : client et admin
+  passed (expected) · responsive 1440px : client et admin
+  passed (expected) · Propriétaire: migration et URL historique du groupe 1
+  passed (expected) · Propriétaire: migration et URL historique du groupe 2
+  passed (expected) · Propriétaire: migration et URL historique du groupe 3
+  passed (expected) · Propriétaire: migration et URL historique du groupe 4
+  passed (expected) · Propriétaire: migration et URL historique du groupe 5
+  passed (expected) · Propriétaire: migration et URL historique du groupe 6
+  passed (expected) · Propriétaire: migration et URL historique du groupe 7
+  passed (expected) · Propriétaire: migration et URL historique du groupe 8
+  passed (expected) · Propriétaire: migration et URL historique du groupe 9
+  passed (expected) · Propriétaire: quatre sections conservent les neuf groupes, gardes et soumission en revue
+  passed (expected) · Propriétaire: saisie locale, choix des vues et étape repris sans sauvegarde implicite
+  passed (expected) · Propriétaire: sauvegarde perdue avant écriture et reprise sans perte
+  passed (expected) · Propriétaire: sauvegarde perdue après écriture et reprise sans perte
+  passed (expected) · Propriétaire: compte distinct et changement de session ne transmettent aucun ancien brouillon
+  failed (unexpected) · Propriétaire: changement de contenu comparé, reprise guidée et réapplication des seuls champs locaux
+  passed (expected) · Propriétaire: la version globale n’est pas une version de brouillon, choix explicite du serveur
+  passed (expected) · Propriétaire: brouillon incomplet sauvegardable, soumission bloquée et dates invalides explicites
+  passed (expected) · Propriétaire: soumission incertaine avant écriture, même clé sans double annonce
+  passed (expected) · Propriétaire: soumission incertaine après écriture, même clé sans double annonce
+  passed (expected) · Propriétaire: publication contrôlée, pause, remplacement documentaire et refus de remise en ligne
+  passed (expected) · Propriétaire: calendrier en liste, blocage conflictuel, libération et annonce obsolète
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 320px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 375px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 390px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 430px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 768px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 1024px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 1280px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 1440px
+  passed (expected) · Propriétaire: accès croisé refusé, parc vide, refus de publication et étape invalide
+  passed (expected) · Propriétaire: interruption initiale conserve la saisie et refus motivé reste visible
+  passed (expected) · Propriétaire: modification pendant une sauvegarde reste locale et exige une seconde sauvegarde
+  passed (expected) · Espace propriétaire: visiteur, activation relue et accès depuis un compte déjà actif
+  passed (expected) · Espace propriétaire: brouillon indisponible distinct du vide et données privées après changement de compte
+  passed (expected) · Espace propriétaire: filtre du parc, identité de la photo et retour à la même vue
+  passed (expected) · OWN-02 : trois compteurs et les deux actions accessibles au premier écran à 390 × 844
+  passed (expected) · Espace propriétaire: pause, remise en ligne, retrait refusé puis autorisé
+  passed (expected) · Espace propriétaire: demande relue dans le suivi et retour au filtre
+  passed (expected) · Espace propriétaire: un calendrier conserve les bornes locales entre deux mois
+  passed (expected) · Espace propriétaire: blocage interrompu avant écriture et une seule période
+  passed (expected) · Espace propriétaire: blocage interrompu après écriture et une seule période
+  passed (expected) · Espace propriétaire: brut simulé, montant absent et réponse à un avis du compte
+  passed (expected) · Assistant: cinq angles et compteur annoncés au clavier à 320 px
+  passed (expected) · Assistant: aperçu par section et lien incomplet focalisé sans sauvegarde
+  passed (expected) · Assistant: stockage indisponible sans envoi d’annonce ni perte lors de la comparaison
+
+Rejeu isolé de la comparaison après correction de l’assertion
+  1 attendus, 0 inattendus, 0 instables, 0 omis
+  passed (expected) · Propriétaire: changement de contenu comparé, reprise guidée et réapplication des seuls champs locaux
+
+owner.spec.js + maquette.spec.js, rejeu complet
+  58 attendus, 0 inattendus, 0 instables, 0 omis
+  passed (expected) · visiteur, recherche, carte, galerie, FAQ et absence de cul-de-sac
+  passed (expected) · parcours locataire et propriétaire complet par les interfaces
+  passed (expected) · propriétaire : neuf groupes en quatre sections, brouillon, soumission, dashboard et calendrier
+  passed (expected) · employé, admin et super admin : documents, dossier et permissions
+  passed (expected) · messagerie et action financière à seconde validation
+  passed (expected) · états vide, erreur réseau, reprise et chargement
+  passed (expected) · responsive 320px : client et admin
+  passed (expected) · responsive 375px : client et admin
+  passed (expected) · responsive 390px : client et admin
+  passed (expected) · responsive 430px : client et admin
+  passed (expected) · responsive 768px : client et admin
+  passed (expected) · responsive 1024px : client et admin
+  passed (expected) · responsive 1440px : client et admin
+  passed (expected) · Propriétaire: migration et URL historique du groupe 1
+  passed (expected) · Propriétaire: migration et URL historique du groupe 2
+  passed (expected) · Propriétaire: migration et URL historique du groupe 3
+  passed (expected) · Propriétaire: migration et URL historique du groupe 4
+  passed (expected) · Propriétaire: migration et URL historique du groupe 5
+  passed (expected) · Propriétaire: migration et URL historique du groupe 6
+  passed (expected) · Propriétaire: migration et URL historique du groupe 7
+  passed (expected) · Propriétaire: migration et URL historique du groupe 8
+  passed (expected) · Propriétaire: migration et URL historique du groupe 9
+  passed (expected) · Propriétaire: quatre sections conservent les neuf groupes, gardes et soumission en revue
+  passed (expected) · Propriétaire: saisie locale, choix des vues et étape repris sans sauvegarde implicite
+  passed (expected) · Propriétaire: sauvegarde perdue avant écriture et reprise sans perte
+  passed (expected) · Propriétaire: sauvegarde perdue après écriture et reprise sans perte
+  passed (expected) · Propriétaire: compte distinct et changement de session ne transmettent aucun ancien brouillon
+  passed (expected) · Propriétaire: changement de contenu comparé, reprise guidée et réapplication des seuls champs locaux
+  passed (expected) · Propriétaire: la version globale n’est pas une version de brouillon, choix explicite du serveur
+  passed (expected) · Propriétaire: brouillon incomplet sauvegardable, soumission bloquée et dates invalides explicites
+  passed (expected) · Propriétaire: soumission incertaine avant écriture, même clé sans double annonce
+  passed (expected) · Propriétaire: soumission incertaine après écriture, même clé sans double annonce
+  passed (expected) · Propriétaire: publication contrôlée, pause, remplacement documentaire et refus de remise en ligne
+  passed (expected) · Propriétaire: calendrier en liste, blocage conflictuel, libération et annonce obsolète
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 320px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 375px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 390px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 430px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 768px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 1024px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 1280px
+  passed (expected) · Propriétaire: parc, assistant et gestion sans débordement à 1440px
+  passed (expected) · Propriétaire: accès croisé refusé, parc vide, refus de publication et étape invalide
+  passed (expected) · Propriétaire: interruption initiale conserve la saisie et refus motivé reste visible
+  passed (expected) · Propriétaire: modification pendant une sauvegarde reste locale et exige une seconde sauvegarde
+  passed (expected) · Espace propriétaire: visiteur, activation relue et accès depuis un compte déjà actif
+  passed (expected) · Espace propriétaire: brouillon indisponible distinct du vide et données privées après changement de compte
+  passed (expected) · Espace propriétaire: filtre du parc, identité de la photo et retour à la même vue
+  passed (expected) · OWN-02 : trois compteurs et les deux actions accessibles au premier écran à 390 × 844
+  passed (expected) · Espace propriétaire: pause, remise en ligne, retrait refusé puis autorisé
+  passed (expected) · Espace propriétaire: demande relue dans le suivi et retour au filtre
+  passed (expected) · Espace propriétaire: un calendrier conserve les bornes locales entre deux mois
+  passed (expected) · Espace propriétaire: blocage interrompu avant écriture et une seule période
+  passed (expected) · Espace propriétaire: blocage interrompu après écriture et une seule période
+  passed (expected) · Espace propriétaire: brut simulé, montant absent et réponse à un avis du compte
+  passed (expected) · Assistant: cinq angles et compteur annoncés au clavier à 320 px
+  passed (expected) · Assistant: aperçu par section et lien incomplet focalisé sans sauvegarde
+  passed (expected) · Assistant: stockage indisponible sans envoi d’annonce ni perte lors de la comparaison
+
+navigation, explorer, search, vehicle et visual-qa
+  72 attendus, 0 inattendus, 0 instables, 0 omis
+  passed (expected) · Explorer: visiteur, photo locale et géométrie à 320px
+  passed (expected) · Explorer: visiteur, photo locale et géométrie à 390px
+  passed (expected) · Explorer: visiteur, photo locale et géométrie à 1440px
+  passed (expected) · Explorer: clavier, dates conservées et reprise du format historique
+  passed (expected) · Explorer: session et catalogue lents ne remplacent ni saisie ni menu
+  passed (expected) · Explorer: recherche utilisable avant la fin du chargement du catalogue
+  passed (expected) · Explorer: vide et erreur gardent recherche, liens et reprise sans perte de saisie
+  passed (expected) · Explorer: stockage refusé et photo en erreur utilisent un repli local
+  passed (expected) · V3.2: heure locale, validation mobile et recherche avec décalage Guadeloupe
+  passed (expected) · V3.2: photo cassée et Clio absente gardent les destinations publiques
+  passed (expected) · V3.2: les sections gardent leur ordre, les cartes du seed et les destinations réelles
+  passed (expected) · V3.2: aéroport par commune, résultat vide et reprise sur le catalogue réel
+  passed (expected) · V3.2: la capacité propriétaire oriente l’action et une session en panne reste neutre
+  passed (expected) · V3.2: catalogue responsive avec médias locaux et crédits accessibles
+  passed (expected) · V3.2: les trois tailles du hero sont servies localement dans un montage isolé
+  passed (expected) · navigation visiteur : trois destinations publiques et next conservé après connexion
+  passed (expected) · navigation responsive : panneau nommé, clavier, focus et changements de largeur
+  passed (expected) · navigation propriétaire : profil, parc, sous-navigation et retours dédiés
+  passed (expected) · navigation de secours : Démo et atelier restaurent la panne simulée
+  passed (expected) · navigation Admin : périmètre, Échap, suspendu et cookies séparés
+  passed (expected) · navigation : next externe refusé et accès visiteur aux liens directs protégé
+  passed (expected) · navigation : identité tardive ou inconnue préserve le menu public et le catalogue
+  passed (expected) · navigation : bascule Démo, récupération des documents et nouvelle vérification au retour
+  passed (expected) · navigation : l’ancre publique ferme le menu et place le focus sur la destination
+  passed (expected) · R01 à 390 px : marque, commandes par rôle, racines et retours
+  passed (expected) · R01 à 1440 px : marque, commandes par rôle, racines et retours
+  passed (expected) · R01 : capsule stable pendant /me et navigation basse en retrait pendant la saisie
+  passed (expected) · Démo : sortie refusée annoncée, attente distincte et un seul changement de session
+  passed (expected) · Cohérence opérationnelle : titres, reflow à 200 % et retour d’atelier utilisable au clavier
+  passed (expected) · Recherche: résultats et filtres sans débordement à 320px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 375px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 390px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 430px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 599px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 600px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 768px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 879px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 880px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 1024px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 1119px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 1120px
+  passed (expected) · Recherche: résultats et filtres sans débordement à 1440px
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: le tiroir suit le focus de la colonne sans le prendre à un autre contrôle
+  passed (expected) · Catalogue V3.2: retirer un badge garde exactement les autres critères
+  passed (expected) · Recherche: A → retour local → B, historique navigateur, reload et dates sur fiche
+  passed (expected) · Recherche: filtre appliqué, annulation, reset, tri et carte préservent la période et les clés API
+  passed (expected) · Recherche: paramètres inconnus, période invalide et doublons restent explicites, sans requête métier
+  passed (expected) · Recherche: résumé éditable, dates corrigées explicitement et dates effacées sur fiche
+  passed (expected) · Recherche: chargement lent, erreur API et état vide gardent les critères et les accès de reprise
+  passed (expected) · Recherche: compte fictif, tous les filtres et dates transmis à la demande existante
+  passed (expected) · Fiche: reflow, galerie 1+2 et action dans le flux à 320px
+  passed (expected) · Fiche: reflow, galerie 1+2 et action dans le flux à 375px
+  passed (expected) · Fiche: reflow, galerie 1+2 et action dans le flux à 390px
+  passed (expected) · Fiche: reflow, galerie 1+2 et action dans le flux à 430px
+  passed (expected) · Fiche: reflow, galerie 1+2 et action dans le flux à 768px
+  passed (expected) · Fiche: reflow, galerie 1+2 et action dans le flux à 1024px
+  passed (expected) · Fiche: reflow, galerie 1+2 et action dans le flux à 1440px
+  passed (expected) · Fiche: galerie clavier nommée, compteur réel, cinq vues, Échap et retour du focus
+  passed (expected) · Fiche: défaut entier et provenance, rendu optionnel hors galerie chargé sur demande
+  passed (expected) · Fiche: galerie à une illustration et état non renseigné ne deviennent pas une déclaration v1
+  passed (expected) · Fiche: absence de photo, SVG et photo de défaut se dégradent sans preuve substituée
+  passed (expected) · V3.2: galeries Clio et Duster séparées, formats à la demande et retour clavier
+  passed (expected) · Fiche: prix non calculable, période invalide et dates proposées sont explicites
+  passed (expected) · Fiche: propriétaire garde la gestion, visiteur garde la demande et son brouillon daté
+  passed (expected) · Fiche: texte à 200 %, hauteur courte et focus en saisie gardent les contrôles atteignables
+  passed (expected) · Fiche: une période vide ouvre les champs et garde la demande au même endroit en paysage
+  passed (expected) · Fiche: erreur API récupérable conserve le contexte et les dates au rechargement
+  passed (expected) · Recette visuelle: onglet Avis entièrement visible au clavier à 320px
+  passed (expected) · Recette visuelle: Nunito pour les titres opérationnels, Lora pour la découverte
+  passed (expected) · Recette V3.2 à 1280 px: recherche et fiche utilisables au clavier
+  passed (expected) · Recette finale : action avant les photos, retour daté et accès par participant
+
+PUB-01, main, huit répétitions
+  8 attendus, 0 inattendus, 0 instables, 0 omis
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+
+PUB-01, R08, huit répétitions
+  8 attendus, 0 inattendus, 0 instables, 0 omis
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+  passed (expected) · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+
+Captures et contrôles effectués par scénario, pour chaque largeur
+  parc · owner ouvre une annonce depuis le parc
+  brouillon · audit-o02 ouvre la reprise step=5 avec deux vues, groupe Photos focalisé
+  groupes · les 9 URL restent accessibles avec le même brouillon complet
+  recap · trois lignes de résumé, carte de confirmation et actions
+  incomplet · consentement fourni, envoi bloqué par les photos, focus sur le message puis groupe 5 avec deux vues conservées
+  conflit · contenu serveur changé de 32 à 33, saisie locale à 35, focus sur la comparaison, choix local à 390 et serveur à 1440, aucune écriture automatique
+  incertain · perte de réponse après écriture, focus au rechargement, même clé et corps, deux requêtes observées, une annonce pending et trois justificatifs
+
+Essais réservés
+  Appareil mobile physique hors essai. Les résultats clavier et reflow concernent Chromium et les dimensions mesurées.
+  Les évolutions de défauts structurés et de révision serveur relèvent de l’arbitrage existant.
