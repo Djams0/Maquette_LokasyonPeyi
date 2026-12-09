@@ -218,7 +218,8 @@ export async function documents() {
 export async function notifications(me) {
   const main = document.getElementById('main');
   main.innerHTML = `<section class="notifications-surface">
-    <header class="notifications-heading"><h1 id="notifications-title" tabindex="-1">Notifications</h1>
+    <header class="notifications-heading"><div><h1 id="notifications-title" tabindex="-1">Notifications</h1>
+      <p>Suivez les mises à jour de vos demandes.</p></div>
       <button type="button" class="secondary" id="read-all" hidden aria-disabled="false">${icon('check')} Tout marquer comme lu</button>
     </header>
     <div class="notifications-feedback"><p id="notifications-status" role="status">Chargement des notifications…</p>
@@ -227,6 +228,7 @@ export async function notifications(me) {
   </section>`;
   const section = main.querySelector('.notifications-surface');
   const title = section.querySelector('#notifications-title'), status = section.querySelector('#notifications-status');
+  const feedback = status.parentElement;
   const read = section.querySelector('#read-all'), refresh = section.querySelector('#refresh-notifications');
   const list = section.querySelector('#notifications-list');
   let busy = false, blocked = false;
@@ -241,6 +243,7 @@ export async function notifications(me) {
     resume.href = current ? '/notifications' : '/login?next=%2Fnotifications';
     resume.textContent = current ? 'Recharger avec le compte courant' : 'Se connecter';
     status.textContent = current ? 'Ce compte ne peut plus consulter les notifications affichées.' : 'Votre session a expiré.';
+    feedback.dataset.state = 'error';
     status.after(resume);
     if (restoreFocus) resume.focus({preventScroll: true});
   }
@@ -256,13 +259,16 @@ export async function notifications(me) {
     read.hidden = unread === 0;
     list.innerHTML = items.length ? `<ul class="notification-list card">${items.map(item => {
       const href = safeNext(item.href);
-      const contents = `<span class="notification-icon">${icon(item.read ? 'check' : 'bell')}</span>
-        <span class="notification-copy"><strong>${escape(item.title)}</strong><small>${date(item.at)}</small></span>
+      const type = href.split(/[/?#]/)[1];
+      const symbol = {messages:'message',rental:'calendar',rentals:'calendar',request:'calendar',payment:'wallet',cases:'file',review:'star'}[type];
+      const contents = `<span class="notification-icon">${icon(href.startsWith('/profile/documents') ? 'shield' : symbol || 'bell')}</span>
+        <span class="notification-copy"><strong>${escape(item.title)}</strong><time datetime="${escape(item.at)}">${date(item.at)}</time></span>
         <span class="notification-state">${item.read ? 'Lue' : 'Non lue'}</span>`;
       return `<li class="${item.read ? '' : 'unread'}">${href !== '/'
         ? `<a class="notification-row" href="${escape(href)}">${contents}${icon('arrow')}</a>`
         : `<div class="notification-row">${contents}</div>`}</li>`;
-    }).join('')}</ul>` : empty('Aucune notification', 'Vos notifications de location, de compte et de messagerie apparaîtront ici.');
+    }).join('')}</ul>` : `<div class="empty card notification-empty"><span class="message-empty-icon">${icon('bell')}</span>
+      <h2>Vous êtes à jour</h2><p>Aucune notification pour le moment. Les nouvelles apparaîtront ici.</p></div>`;
     return unread;
   }
 
@@ -270,6 +276,7 @@ export async function notifications(me) {
     if (busy || blocked) return;
     const action = document.activeElement;
     busy = true;
+    delete feedback.dataset.state;
     read.setAttribute('aria-disabled', 'true');
     refresh.setAttribute('aria-disabled', 'true');
     status.textContent = mark ? 'Marquage des notifications en cours…' : 'Chargement des notifications…';
@@ -291,6 +298,7 @@ export async function notifications(me) {
       if (error.status === 401 || error.status === 403) { block(error.status === 403); return; }
       read.hidden = true;
       refresh.hidden = false;
+      feedback.dataset.state = 'error';
       status.textContent = writeAttempted
         ? 'Le marquage n’a pas pu être vérifié. Actualisez les notifications pour connaître leur état.'
         : 'Les notifications sont indisponibles. Actualisez pour réessayer.';

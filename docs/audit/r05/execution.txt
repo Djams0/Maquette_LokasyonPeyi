@@ -1,0 +1,105 @@
+R05 · Résultats expurgés
+Node 24.22.2 · Playwright 1.56.1 · Chromium 141.0.7390.37 · Python 3.13.5 · Windows
+
+npm run check → 81 modules, 108 scénarios documentés, dont 31 reliés à une assertion.
+npm test → 50 réussites, 0 échec, 0 omis.
+python -m unittest discover -s tests -p 'test_*.py' → 2 réussites, 0 échec.
+python est l’exécutable Python 3 disponible sous Windows.
+npm run smoke → services client, administration et API commune disponibles sur la graine historique jetable.
+Les cinq fichiers générés ou référencés extraits en CRLF ont été normalisés aux octets des blobs HEAD. Leur diff Git est vide.
+
+npx playwright test tests/browser/messaging.spec.js tests/browser/account.spec.js tests/browser/navigation.spec.js
+48 réussites, 0 échec, 0 omis (26 messagerie et notifications, 8 compte, 14 navigation).
+Rejeu ciblé après ajout de l’effacement du lien véhicule lors d’un changement de compte → 1 réussite.
+
+npx playwright test tests/browser/search.spec.js --grep "tiroir unique" --repeat-each=8
+PUB-01 sur main puis R05 → 8 réussites chacun, 0 échec, 0 omis. Brouillon et focus préservés à 390 → 880 → 390 px.
+
+npx playwright test tests/browser/search.spec.js
+main puis R05 → 22 réussites chacun, 0 échec, 0 omis.
+
+Captures appariées à 390 × 844 et 1440 × 960 sur audit-v1. Clavier de poste émulé et zone réduite à 390 × 540 vérifiés.
+Clavier virtuel sur appareil omis. Le recouvrement sur téléphone reste hors mesure.
+
+24 vues publiques visiteur et 12 connectées par passage, avec rejeu témoin. Mesures DOM identiques dans toutes les paires.
+
+Détail des assertions navigateur sur R05
+OK · account.spec.js · compte : connexion et inscription conservent le retour à la fiche et à la demande datée
+OK · account.spec.js · compte : persona suspendue masquée, refus après sélection et reprise sans contexte
+OK · account.spec.js · compte : inscription valide requise, refus API et confirmation après réponse
+OK · account.spec.js · compte : réponse d’inscription perdue, saisie conservée et aucune création en double
+OK · account.spec.js · compte : pièces requises, contrôle, motif, et version retrouvée après perte de réponse
+OK · account.spec.js · compte : profil mobile compact, accès par rôle et déconnexion au clavier
+OK · account.spec.js · compte : envoi interrompu avant écriture et reprise avec la même clé
+OK · account.spec.js · compte : panneau Deshaies crédité, clavier mobile et texte agrandi à 320 px
+OK · messaging.spec.js · Messagerie: liste et fil séparés, commandes à 320px
+OK · messaging.spec.js · Messagerie: liste et fil séparés, commandes à 375px
+OK · messaging.spec.js · Messagerie: liste et fil séparés, commandes à 390px
+OK · messaging.spec.js · Messagerie: liste et fil séparés, commandes à 430px
+OK · messaging.spec.js · Messagerie: liste et fil séparés, commandes à 768px
+OK · messaging.spec.js · Messagerie: liste et fil séparés, commandes à 1024px
+OK · messaging.spec.js · Messagerie: liste et fil séparés, commandes à 1280px
+OK · messaging.spec.js · Messagerie: liste et fil séparés, commandes à 1440px
+OK · messaging.spec.js · MSG-02 : trois échanges et composition au clavier dans le premier écran à 390 × 844
+OK · messaging.spec.js · Messagerie: deux sessions, tiers exclu, double clic et identité serveur
+OK · messaging.spec.js · Messagerie: perte avant écriture, reload, même clé et même résultat
+OK · messaging.spec.js · Messagerie: perte après écriture, reload, même clé et même résultat
+OK · messaging.spec.js · Messagerie: panne avant POST et correction après refus définitif
+OK · messaging.spec.js · Messagerie: clé et corps incompatibles restent à vérifier sans réessai dangereux
+OK · messaging.spec.js · Messagerie: appartenance perdue interdit le replay, même si le cache possède le résultat
+OK · messaging.spec.js · Messagerie: compte changé masque le privé, brouillon limité au compte et au fil
+OK · messaging.spec.js · Messagerie: actualiser préserve le nœud, la sélection, le texte et la lecture
+OK · messaging.spec.js · Messagerie: recherche locale et retour, erreur de lecture récupérable
+OK · messaging.spec.js · Messagerie: clé absente ne permet que la vérification, et retour navigateur garde le brouillon
+OK · messaging.spec.js · Messagerie: historique navigateur reprend le bon fil et son texte sans envoi implicite
+OK · messaging.spec.js · Messagerie: une reprise sans prévol réussi conserve le résultat incertain
+OK · messaging.spec.js · Messagerie: une sauvegarde illisible laisse consulter le fil sans créer de clé
+OK · messaging.spec.js · Notifications: vide, cible du message, lecture globale et retour clavier
+OK · messaging.spec.js · Notifications: réponse perdue avant le marquage, relecture seule
+OK · messaging.spec.js · Notifications: réponse perdue après le marquage, relecture seule
+OK · messaging.spec.js · Notifications: une session changée efface la liste et empêche le marquage
+OK · navigation.spec.js · navigation visiteur : trois destinations publiques et next conservé après connexion
+OK · navigation.spec.js · navigation responsive : panneau nommé, clavier, focus et changements de largeur
+OK · navigation.spec.js · navigation propriétaire : profil, parc, sous-navigation et retours dédiés
+OK · navigation.spec.js · navigation de secours : Démo et atelier restaurent la panne simulée
+OK · navigation.spec.js · navigation Admin : périmètre, Échap, suspendu et cookies séparés
+OK · navigation.spec.js · navigation : next externe refusé et accès visiteur aux liens directs protégé
+OK · navigation.spec.js · navigation : identité tardive ou inconnue préserve le menu public et le catalogue
+OK · navigation.spec.js · navigation : bascule Démo, récupération des documents et nouvelle vérification au retour
+OK · navigation.spec.js · navigation : l’ancre publique ferme le menu et place le focus sur la destination
+OK · navigation.spec.js · R01 à 390 px : marque, commandes par rôle, racines et retours
+OK · navigation.spec.js · R01 à 1440 px : marque, commandes par rôle, racines et retours
+OK · navigation.spec.js · R01 : capsule stable pendant /me et navigation basse en retrait pendant la saisie
+OK · navigation.spec.js · Démo : sortie refusée annoncée, attente distincte et un seul changement de session
+OK · navigation.spec.js · Cohérence opérationnelle : titres, reflow à 200 % et retour d’atelier utilisable au clavier
+
+Détail des assertions catalogue, exécutées sur main et R05
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 320px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 375px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 390px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 430px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 599px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 600px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 768px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 879px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 880px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 1024px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 1119px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 1120px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 1440px
+OK · search.spec.js · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+OK · search.spec.js · Catalogue V3.2: le tiroir suit le focus de la colonne sans le prendre à un autre contrôle
+OK · search.spec.js · Catalogue V3.2: retirer un badge garde exactement les autres critères
+OK · search.spec.js · Recherche: A → retour local → B, historique navigateur, reload et dates sur fiche
+OK · search.spec.js · Recherche: filtre appliqué, annulation, reset, tri et carte préservent la période et les clés API
+OK · search.spec.js · Recherche: paramètres inconnus, période invalide et doublons restent explicites, sans requête métier
+OK · search.spec.js · Recherche: résumé éditable, dates corrigées explicitement et dates effacées sur fiche
+OK · search.spec.js · Recherche: chargement lent, erreur API et état vide gardent les critères et les accès de reprise
+OK · search.spec.js · Recherche: compte fictif, tous les filtres et dates transmis à la demande existante
+
+Vérificateurs du handoff
+python tools/verify_v32.py
+OK correction V3.2 · 9 prompts · 33 routes · 40 critères · 80 lignes de recette.
+OK · 364 fichiers, 972 liens, 16 photos, 32 fichiers photo, 10 prompts.
+python tools/verify_extension.py
+OK extension · 33 routes · 12 prompts · 24 PNG protégés · 37 ressources runtime · 2 PDF.

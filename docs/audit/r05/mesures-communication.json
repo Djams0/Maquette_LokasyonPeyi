@@ -1,0 +1,4093 @@
+{
+  "avant": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "boite",
+        "route": "/messages?q=remise",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                299.171875,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                16,
+                267.875,
+                358,
+                372.03125
+              ],
+              "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05\nPhoto de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+              "href": null
+            }
+          ],
+          ".message-row": [
+            {
+              "box": [
+                33,
+                380.875,
+                324,
+                133.015625
+              ],
+              "text": "Illustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05",
+              "href": "/messages?q=remise&conversation=r05-v3"
+            },
+            {
+              "box": [
+                33,
+                513.890625,
+                324,
+                109.015625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+              "href": "/messages?q=remise&conversation=r05-v1"
+            }
+          ]
+        }
+      },
+      {
+        "name": "vide",
+        "route": "/messages",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                299.171875,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                16,
+                267.875,
+                358,
+                321.875
+              ],
+              "text": "Rechercher dans vos échanges\nAucun échange pour le moment\n\nContactez un propriétaire depuis la fiche de son véhicule.\n\nExplorer les véhicules",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "filtre-vide",
+        "route": "/messages?q=introuvable",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                299.171875,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                16,
+                267.875,
+                358,
+                293.9375
+              ],
+              "text": "Rechercher dans vos échanges\nAucun résultat\n\nEssayez une autre recherche dans vos conversations.\n\nEffacer la recherche",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "court",
+        "route": "/messages?q=remise&conversation=r05-v1",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "editor": {
+          "box": [
+            33,
+            748.46875,
+            324,
+            96
+          ],
+          "within": false,
+          "hit": true,
+          "focused": false
+        },
+        "send": {
+          "box": [
+            234.5625,
+            924.515625,
+            122.4375,
+            48
+          ],
+          "within": false,
+          "hit": false,
+          "focused": false
+        },
+        "stream": {
+          "top": 20,
+          "extent": 356,
+          "visible": 336
+        },
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour aux messages",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                136,
+                174.359375,
+                33.875
+              ],
+              "text": "Conversation",
+              "href": null
+            }
+          ],
+          ".message-thread": [
+            {
+              "box": [
+                16,
+                205.875,
+                358,
+                783.640625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n\nVous et votre interlocuteur\n\nVoir le véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\nVotre message\n1 500 caractères maximum. Échanges fictifs : ne partagez ni coordonnées réelles ni moyen de paiement.\nEnvoyer",
+              "href": null
+            }
+          ],
+          ".message-context": [
+            {
+              "box": [
+                33,
+                222.875,
+                324,
+                124
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n\nVous et votre interlocuteur\n\nVoir le véhicule",
+              "href": null
+            }
+          ],
+          "#message-stream": [
+            {
+              "box": [
+                33,
+                362.875,
+                324,
+                337.59375
+              ],
+              "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54",
+              "href": null
+            }
+          ],
+          "#message-text": [
+            {
+              "box": [
+                33,
+                748.46875,
+                324,
+                96
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#message-form button": [
+            {
+              "box": [
+                234.5625,
+                924.515625,
+                122.4375,
+                48
+              ],
+              "text": "Envoyer",
+              "href": null
+            }
+          ],
+          "#send-state": [
+            {
+              "box": [
+                33,
+                700.46875,
+                324,
+                0
+              ],
+              "text": "",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "long",
+        "route": "/messages?q=remise&conversation=r05-v3",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "editor": {
+          "box": [
+            33,
+            748.46875,
+            324,
+            96
+          ],
+          "within": false,
+          "hit": true,
+          "focused": false
+        },
+        "send": {
+          "box": [
+            234.5625,
+            924.515625,
+            122.4375,
+            48
+          ],
+          "within": false,
+          "hit": false,
+          "focused": false
+        },
+        "stream": {
+          "top": 1300,
+          "extent": 1636,
+          "visible": 336
+        },
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour aux messages",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                136,
+                174.359375,
+                33.875
+              ],
+              "text": "Conversation",
+              "href": null
+            }
+          ],
+          ".message-thread": [
+            {
+              "box": [
+                16,
+                205.875,
+                358,
+                783.640625
+              ],
+              "text": "Illustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\n1 500 caractères maximum. Échanges fictifs : ne partagez ni coordonnées réelles ni moyen de paiement.\nEnvoyer",
+              "href": null
+            }
+          ],
+          ".message-context": [
+            {
+              "box": [
+                33,
+                222.875,
+                324,
+                124
+              ],
+              "text": "Illustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule",
+              "href": null
+            }
+          ],
+          "#message-stream": [
+            {
+              "box": [
+                33,
+                362.875,
+                324,
+                337.59375
+              ],
+              "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05",
+              "href": null
+            }
+          ],
+          "#message-text": [
+            {
+              "box": [
+                33,
+                748.46875,
+                324,
+                96
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#message-form button": [
+            {
+              "box": [
+                234.5625,
+                924.515625,
+                122.4375,
+                48
+              ],
+              "text": "Envoyer",
+              "href": null
+            }
+          ],
+          "#send-state": [
+            {
+              "box": [
+                33,
+                700.46875,
+                324,
+                0
+              ],
+              "text": "",
+              "href": null
+            }
+          ]
+        },
+        "keyboard": {
+          "scrollY": 0,
+          "scrollWidth": 390,
+          "editor": {
+            "box": [
+              33,
+              748.46875,
+              324,
+              96
+            ],
+            "within": false,
+            "hit": true,
+            "focused": true
+          },
+          "send": {
+            "box": [
+              234.5625,
+              924.515625,
+              122.4375,
+              48
+            ],
+            "within": false,
+            "hit": false,
+            "focused": false
+          },
+          "stream": {
+            "top": 0,
+            "extent": 1636,
+            "visible": 336
+          },
+          "elements": {
+            "#shell > header": [
+              {
+                "box": [
+                  16,
+                  12,
+                  358,
+                  56
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            ".context-nav": [
+              {
+                "box": [
+                  0,
+                  68,
+                  390,
+                  52
+                ],
+                "text": "Retour aux messages",
+                "href": null
+              }
+            ],
+            ".bottom-nav": [],
+            "main": [
+              {
+                "box": [
+                  0,
+                  120,
+                  390,
+                  1021.515625
+                ],
+                "text": "Conversation\nActualiser\n\nIllustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\n1 500 caractères maximum. Échanges fictifs : ne partagez ni coordonnées réelles ni moyen de paiement.\nEnvoyer\n\nContacter l’assistance",
+                "href": null
+              }
+            ],
+            "main h1": [
+              {
+                "box": [
+                  16,
+                  136,
+                  174.359375,
+                  33.875
+                ],
+                "text": "Conversation",
+                "href": null
+              }
+            ],
+            ".message-inbox": [],
+            ".message-row": [],
+            ".message-thread": [
+              {
+                "box": [
+                  16,
+                  205.875,
+                  358,
+                  783.640625
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\n1 500 caractères maximum. Échanges fictifs : ne partagez ni coordonnées réelles ni moyen de paiement.\nEnvoyer",
+                "href": null
+              }
+            ],
+            ".message-context": [
+              {
+                "box": [
+                  33,
+                  222.875,
+                  324,
+                  124
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule",
+                "href": null
+              }
+            ],
+            "#message-stream": [
+              {
+                "box": [
+                  33,
+                  362.875,
+                  324,
+                  337.59375
+                ],
+                "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05",
+                "href": null
+              }
+            ],
+            "#message-text": [
+              {
+                "box": [
+                  33,
+                  748.46875,
+                  324,
+                  96
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#message-form button": [
+              {
+                "box": [
+                  234.5625,
+                  924.515625,
+                  122.4375,
+                  48
+                ],
+                "text": "Envoyer",
+                "href": null
+              }
+            ],
+            "#send-state": [
+              {
+                "box": [
+                  33,
+                  700.46875,
+                  324,
+                  0
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#notifications-list": [],
+            ".notification-row": [],
+            "#read-all": [],
+            "#search-items": [],
+            "#search-items .catalogue-card": [],
+            ".vehicle-detail-layout": [],
+            "#explorer-catalogue": []
+          }
+        },
+        "accountSwitch": true
+      },
+      {
+        "name": "notifications",
+        "route": "/notifications",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour au profil",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                136,
+                169.75,
+                33.875
+              ],
+              "text": "Notifications",
+              "href": null
+            }
+          ],
+          "#notifications-list": [
+            {
+              "box": [
+                16,
+                277.875,
+                358,
+                1745.25
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nLue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nRésultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue\nRésultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": null
+            }
+          ],
+          ".notification-row": [
+            {
+              "box": [
+                33,
+                278.875,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                33,
+                384.890625,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nLue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                33,
+                490.90625,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                33,
+                596.921875,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                33,
+                702.9375,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                33,
+                808.953125,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                33,
+                914.96875,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                33,
+                1020.984375,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-004"
+            },
+            {
+              "box": [
+                33,
+                1127,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-004"
+            },
+            {
+              "box": [
+                33,
+                1233.015625,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-005"
+            },
+            {
+              "box": [
+                33,
+                1339.03125,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-005"
+            },
+            {
+              "box": [
+                33,
+                1445.046875,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-006"
+            },
+            {
+              "box": [
+                33,
+                1551.0625,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-007"
+            },
+            {
+              "box": [
+                33,
+                1657.078125,
+                324,
+                105.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-008"
+            },
+            {
+              "box": [
+                33,
+                1763.09375,
+                324,
+                129.015625
+              ],
+              "text": "Résultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                33,
+                1893.109375,
+                324,
+                129.015625
+              ],
+              "text": "Résultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/profile/documents"
+            }
+          ],
+          "#read-all": [
+            {
+              "box": [
+                16,
+                177.875,
+                242.65625,
+                48
+              ],
+              "text": "Tout marquer comme lu",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "notifications-vide",
+        "route": "/notifications",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour au profil",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                136,
+                169.75,
+                33.875
+              ],
+              "text": "Notifications",
+              "href": null
+            }
+          ],
+          "#notifications-list": [
+            {
+              "box": [
+                16,
+                197.875,
+                358,
+                203.9375
+              ],
+              "text": "Aucune notification\n\nVos notifications de location, de compte et de messagerie apparaîtront ici.",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "boite",
+        "route": "/messages?q=remise",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                116,
+                299.171875,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                225.875,
+                320,
+                372.03125
+              ],
+              "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05\nPhoto de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+              "href": null
+            }
+          ],
+          ".message-row": [
+            {
+              "box": [
+                169,
+                338.875,
+                286,
+                133.015625
+              ],
+              "text": "Illustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05",
+              "href": "/messages?q=remise&conversation=r05-v3"
+            },
+            {
+              "box": [
+                169,
+                471.890625,
+                286,
+                109.015625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+              "href": "/messages?q=remise&conversation=r05-v1"
+            }
+          ]
+        }
+      },
+      {
+        "name": "vide",
+        "route": "/messages",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                116,
+                299.171875,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                225.875,
+                320,
+                321.875
+              ],
+              "text": "Rechercher dans vos échanges\nAucun échange pour le moment\n\nContactez un propriétaire depuis la fiche de son véhicule.\n\nExplorer les véhicules",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "filtre-vide",
+        "route": "/messages?q=introuvable",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                116,
+                299.171875,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                225.875,
+                320,
+                293.9375
+              ],
+              "text": "Rechercher dans vos échanges\nAucun résultat\n\nEssayez une autre recherche dans vos conversations.\n\nEffacer la recherche",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "court",
+        "route": "/messages?q=remise&conversation=r05-v1",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "editor": {
+          "box": [
+            513,
+            746.875,
+            758,
+            96
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "send": {
+          "box": [
+            1148.5625,
+            850.875,
+            122.4375,
+            48
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "stream": {
+          "top": 0,
+          "extent": 382,
+          "visible": 382
+        },
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour aux messages",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                148,
+                174.359375,
+                33.875
+              ],
+              "text": "Conversation",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                217.875,
+                320,
+                372.03125
+              ],
+              "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05\nPhoto de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+              "href": null
+            }
+          ],
+          ".message-row": [
+            {
+              "box": [
+                169,
+                330.875,
+                286,
+                133.015625
+              ],
+              "text": "Illustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05",
+              "href": "/messages?q=remise&conversation=r05-v3"
+            },
+            {
+              "box": [
+                169,
+                463.890625,
+                286,
+                109.015625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+              "href": "/messages?q=remise&conversation=r05-v1"
+            }
+          ],
+          ".message-thread": [
+            {
+              "box": [
+                496,
+                217.875,
+                792,
+                698
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n\nVous et votre interlocuteur\n\nVoir le véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\nVotre message\n1 500 caractères maximum. Échanges fictifs : ne partagez ni coordonnées réelles ni moyen de paiement.\nEnvoyer",
+              "href": null
+            }
+          ],
+          ".message-context": [
+            {
+              "box": [
+                513,
+                234.875,
+                758,
+                64
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n\nVous et votre interlocuteur\n\nVoir le véhicule",
+              "href": null
+            }
+          ],
+          "#message-stream": [
+            {
+              "box": [
+                513,
+                314.875,
+                758,
+                384
+              ],
+              "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54",
+              "href": null
+            }
+          ],
+          "#message-text": [
+            {
+              "box": [
+                513,
+                746.875,
+                758,
+                96
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#message-form button": [
+            {
+              "box": [
+                1148.5625,
+                850.875,
+                122.4375,
+                48
+              ],
+              "text": "Envoyer",
+              "href": null
+            }
+          ],
+          "#send-state": [
+            {
+              "box": [
+                513,
+                698.875,
+                758,
+                0
+              ],
+              "text": "",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "long",
+        "route": "/messages?q=remise&conversation=r05-v3",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "editor": {
+          "box": [
+            513,
+            746.875,
+            758,
+            96
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "send": {
+          "box": [
+            1148.5625,
+            850.875,
+            122.4375,
+            48
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "stream": {
+          "top": 874,
+          "extent": 1256,
+          "visible": 382
+        },
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour aux messages",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                148,
+                174.359375,
+                33.875
+              ],
+              "text": "Conversation",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                217.875,
+                320,
+                372.03125
+              ],
+              "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05\nPhoto de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+              "href": null
+            }
+          ],
+          ".message-row": [
+            {
+              "box": [
+                169,
+                330.875,
+                286,
+                133.015625
+              ],
+              "text": "Illustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05",
+              "href": "/messages?q=remise&conversation=r05-v3"
+            },
+            {
+              "box": [
+                169,
+                463.890625,
+                286,
+                109.015625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+              "href": "/messages?q=remise&conversation=r05-v1"
+            }
+          ],
+          ".message-thread": [
+            {
+              "box": [
+                496,
+                217.875,
+                792,
+                698
+              ],
+              "text": "Illustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\n1 500 caractères maximum. Échanges fictifs : ne partagez ni coordonnées réelles ni moyen de paiement.\nEnvoyer",
+              "href": null
+            }
+          ],
+          ".message-context": [
+            {
+              "box": [
+                513,
+                234.875,
+                758,
+                64
+              ],
+              "text": "Illustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule",
+              "href": null
+            }
+          ],
+          "#message-stream": [
+            {
+              "box": [
+                513,
+                314.875,
+                758,
+                384
+              ],
+              "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05",
+              "href": null
+            }
+          ],
+          "#message-text": [
+            {
+              "box": [
+                513,
+                746.875,
+                758,
+                96
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#message-form button": [
+            {
+              "box": [
+                1148.5625,
+                850.875,
+                122.4375,
+                48
+              ],
+              "text": "Envoyer",
+              "href": null
+            }
+          ],
+          "#send-state": [
+            {
+              "box": [
+                513,
+                698.875,
+                758,
+                0
+              ],
+              "text": "",
+              "href": null
+            }
+          ]
+        },
+        "keyboard": {
+          "scrollY": 0,
+          "scrollWidth": 1440,
+          "editor": {
+            "box": [
+              513,
+              746.875,
+              758,
+              96
+            ],
+            "within": true,
+            "hit": true,
+            "focused": true
+          },
+          "send": {
+            "box": [
+              1148.5625,
+              850.875,
+              122.4375,
+              48
+            ],
+            "within": true,
+            "hit": true,
+            "focused": false
+          },
+          "stream": {
+            "top": 0,
+            "extent": 1256,
+            "visible": 382
+          },
+          "elements": {
+            "#shell > header": [
+              {
+                "box": [
+                  112,
+                  16,
+                  1216,
+                  64
+                ],
+                "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+                "href": null
+              }
+            ],
+            ".context-nav": [
+              {
+                "box": [
+                  80,
+                  80,
+                  1280,
+                  52
+                ],
+                "text": "Retour aux messages",
+                "href": null
+              }
+            ],
+            ".bottom-nav": [],
+            "main": [
+              {
+                "box": [
+                  120,
+                  132,
+                  1200,
+                  911.875
+                ],
+                "text": "Conversation\nActualiser\n\nRechercher dans vos échanges\nIllustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05\nPhoto de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54\nIllustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\n1 500 caractères maximum. Échanges fictifs : ne partagez ni coordonnées réelles ni moyen de paiement.\nEnvoyer\n\nContacter l’assistance",
+                "href": null
+              }
+            ],
+            "main h1": [
+              {
+                "box": [
+                  152,
+                  148,
+                  174.359375,
+                  33.875
+                ],
+                "text": "Conversation",
+                "href": null
+              }
+            ],
+            ".message-inbox": [
+              {
+                "box": [
+                  152,
+                  217.875,
+                  320,
+                  372.03125
+                ],
+                "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05\nPhoto de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+                "href": null
+              }
+            ],
+            ".message-row": [
+              {
+                "box": [
+                  169,
+                  330.875,
+                  286,
+                  133.015625
+                ],
+                "text": "Illustration fictive\nRenault Clio\nJe note la période déjà convenue.\n21 nov. 2026, 11:05",
+                "href": "/messages?q=remise&conversation=r05-v3"
+              },
+              {
+                "box": [
+                  169,
+                  463.890625,
+                  286,
+                  109.015625
+                ],
+                "text": "Photo de démonstration\nPeugeot 208\nMerci, à bientôt !\n21 nov. 2026, 10:54",
+                "href": "/messages?q=remise&conversation=r05-v1"
+              }
+            ],
+            ".message-thread": [
+              {
+                "box": [
+                  496,
+                  217.875,
+                  792,
+                  698
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\n1 500 caractères maximum. Échanges fictifs : ne partagez ni coordonnées réelles ni moyen de paiement.\nEnvoyer",
+                "href": null
+              }
+            ],
+            ".message-context": [
+              {
+                "box": [
+                  513,
+                  234.875,
+                  758,
+                  64
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nVous et votre interlocuteur\n\nVoir le véhicule",
+                "href": null
+              }
+            ],
+            "#message-stream": [
+              {
+                "box": [
+                  513,
+                  314.875,
+                  758,
+                  384
+                ],
+                "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05",
+                "href": null
+              }
+            ],
+            "#message-text": [
+              {
+                "box": [
+                  513,
+                  746.875,
+                  758,
+                  96
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#message-form button": [
+              {
+                "box": [
+                  1148.5625,
+                  850.875,
+                  122.4375,
+                  48
+                ],
+                "text": "Envoyer",
+                "href": null
+              }
+            ],
+            "#send-state": [
+              {
+                "box": [
+                  513,
+                  698.875,
+                  758,
+                  0
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#notifications-list": [],
+            ".notification-row": [],
+            "#read-all": [],
+            "#search-items": [],
+            "#search-items .catalogue-card": [],
+            ".vehicle-detail-layout": [],
+            "#explorer-catalogue": []
+          }
+        },
+        "accountSwitch": true
+      },
+      {
+        "name": "notifications",
+        "route": "/notifications",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour au profil",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                155.0625,
+                169.75,
+                33.875
+              ],
+              "text": "Notifications",
+              "href": null
+            }
+          ],
+          "#notifications-list": [
+            {
+              "box": [
+                120,
+                248,
+                1200,
+                1169.25
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nLue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nRésultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue\nRésultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": null
+            }
+          ],
+          ".notification-row": [
+            {
+              "box": [
+                137,
+                249,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                137,
+                322.015625,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nLue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                137,
+                395.03125,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                137,
+                468.046875,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                137,
+                541.0625,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                137,
+                614.078125,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                137,
+                687.09375,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                137,
+                760.109375,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-004"
+            },
+            {
+              "box": [
+                137,
+                833.125,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-004"
+            },
+            {
+              "box": [
+                137,
+                906.140625,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-005"
+            },
+            {
+              "box": [
+                137,
+                979.15625,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-005"
+            },
+            {
+              "box": [
+                137,
+                1052.171875,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-006"
+            },
+            {
+              "box": [
+                137,
+                1125.1875,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-007"
+            },
+            {
+              "box": [
+                137,
+                1198.203125,
+                1166,
+                72.015625
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-008"
+            },
+            {
+              "box": [
+                137,
+                1271.21875,
+                1166,
+                72.015625
+              ],
+              "text": "Résultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                137,
+                1344.234375,
+                1166,
+                72.015625
+              ],
+              "text": "Résultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/profile/documents"
+            }
+          ],
+          "#read-all": [
+            {
+              "box": [
+                1077.34375,
+                148,
+                242.65625,
+                48
+              ],
+              "text": "Tout marquer comme lu",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "notifications-vide",
+        "route": "/notifications",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour au profil",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                120,
+                148,
+                169.75,
+                33.875
+              ],
+              "text": "Notifications",
+              "href": null
+            }
+          ],
+          "#notifications-list": [
+            {
+              "box": [
+                120,
+                209.875,
+                1200,
+                259.9375
+              ],
+              "text": "Aucune notification\n\nVos notifications de location, de compte et de messagerie apparaîtront ici.",
+              "href": null
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "apres": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "boite",
+        "route": "/messages?q=remise",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                302,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                16,
+                171.875,
+                358,
+                332.03125
+              ],
+              "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.\nPhoto de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+              "href": null
+            }
+          ],
+          ".message-row": [
+            {
+              "box": [
+                33,
+                284.875,
+                324,
+                101.015625
+              ],
+              "text": "Illustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.",
+              "href": "/messages?q=remise&conversation=r05-v3"
+            },
+            {
+              "box": [
+                33,
+                385.890625,
+                324,
+                101.015625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+              "href": "/messages?q=remise&conversation=r05-v1"
+            }
+          ]
+        }
+      },
+      {
+        "name": "vide",
+        "route": "/messages",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                302,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                16,
+                171.875,
+                358,
+                384.859375
+              ],
+              "text": "Rechercher dans vos échanges\nAucun échange pour le moment\n\nContactez un propriétaire depuis la fiche de son véhicule.\n\nExplorer les véhicules",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "filtre-vide",
+        "route": "/messages?q=introuvable",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".bottom-nav": [
+            {
+              "box": [
+                0,
+                779,
+                390,
+                65
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                94,
+                302,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                16,
+                171.875,
+                358,
+                384.859375
+              ],
+              "text": "Rechercher dans vos échanges\nAucun résultat\n\nEssayez une autre recherche dans vos conversations.\n\nEffacer la recherche",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "court",
+        "route": "/messages?q=remise&conversation=r05-v1",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "editor": {
+          "box": [
+            33,
+            583,
+            221.5625,
+            72
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "send": {
+          "box": [
+            262.5625,
+            607,
+            94.4375,
+            48
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "stream": {
+          "top": 8,
+          "extent": 308,
+          "visible": 300
+        },
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour aux messages",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                136,
+                1,
+                338.75
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-thread": [
+            {
+              "box": [
+                16,
+                136,
+                358,
+                652.046875
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n\nConversation de véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.\nVoir le véhicule",
+              "href": null
+            }
+          ],
+          ".message-context": [
+            {
+              "box": [
+                33,
+                153,
+                268,
+                48
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n\nConversation de véhicule",
+              "href": null
+            }
+          ],
+          "#message-stream": [
+            {
+              "box": [
+                33,
+                226,
+                324,
+                300
+              ],
+              "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54",
+              "href": null
+            }
+          ],
+          "#message-text": [
+            {
+              "box": [
+                33,
+                583,
+                221.5625,
+                72
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#message-form button": [
+            {
+              "box": [
+                262.5625,
+                607,
+                94.4375,
+                48
+              ],
+              "text": "Envoyer",
+              "href": null
+            }
+          ],
+          "#send-state": [
+            {
+              "box": [
+                33,
+                526,
+                324,
+                0
+              ],
+              "text": "",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "long",
+        "route": "/messages?q=remise&conversation=r05-v3",
+        "role": "renter",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "editor": {
+          "box": [
+            33,
+            583,
+            221.5625,
+            72
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "send": {
+          "box": [
+            262.5625,
+            607,
+            94.4375,
+            48
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "stream": {
+          "top": 1112,
+          "extent": 1412,
+          "visible": 300
+        },
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour aux messages",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                136,
+                1,
+                338.75
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-thread": [
+            {
+              "box": [
+                16,
+                136,
+                358,
+                652.046875
+              ],
+              "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.\nVoir le véhicule",
+              "href": null
+            }
+          ],
+          ".message-context": [
+            {
+              "box": [
+                33,
+                153,
+                268,
+                48
+              ],
+              "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule",
+              "href": null
+            }
+          ],
+          "#message-stream": [
+            {
+              "box": [
+                33,
+                226,
+                324,
+                300
+              ],
+              "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05",
+              "href": null
+            }
+          ],
+          "#message-text": [
+            {
+              "box": [
+                33,
+                583,
+                221.5625,
+                72
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#message-form button": [
+            {
+              "box": [
+                262.5625,
+                607,
+                94.4375,
+                48
+              ],
+              "text": "Envoyer",
+              "href": null
+            }
+          ],
+          "#send-state": [
+            {
+              "box": [
+                33,
+                526,
+                324,
+                0
+              ],
+              "text": "",
+              "href": null
+            }
+          ]
+        },
+        "keyboard": {
+          "scrollY": 0,
+          "scrollWidth": 390,
+          "editor": {
+            "box": [
+              33,
+              583,
+              221.5625,
+              72
+            ],
+            "within": true,
+            "hit": true,
+            "focused": true
+          },
+          "send": {
+            "box": [
+              262.5625,
+              607,
+              94.4375,
+              48
+            ],
+            "within": true,
+            "hit": true,
+            "focused": false
+          },
+          "stream": {
+            "top": 0,
+            "extent": 1412,
+            "visible": 300
+          },
+          "elements": {
+            "#shell > header": [
+              {
+                "box": [
+                  16,
+                  12,
+                  358,
+                  56
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            ".context-nav": [
+              {
+                "box": [
+                  0,
+                  68,
+                  390,
+                  52
+                ],
+                "text": "Retour aux messages",
+                "href": null
+              }
+            ],
+            ".bottom-nav": [],
+            "main": [
+              {
+                "box": [
+                  0,
+                  120,
+                  390,
+                  820.046875
+                ],
+                "text": "Messagerie\n\nIllustration fictive\nRenault Clio\n\nConversation de véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.\nVoir le véhicule\n\nContacter l’assistance",
+                "href": null
+              }
+            ],
+            "main h1": [
+              {
+                "box": [
+                  16,
+                  136,
+                  1,
+                  338.75
+                ],
+                "text": "Messagerie",
+                "href": null
+              }
+            ],
+            ".message-inbox": [],
+            ".message-row": [],
+            ".message-thread": [
+              {
+                "box": [
+                  16,
+                  136,
+                  358,
+                  652.046875
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.\nVoir le véhicule",
+                "href": null
+              }
+            ],
+            ".message-context": [
+              {
+                "box": [
+                  33,
+                  153,
+                  268,
+                  48
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule",
+                "href": null
+              }
+            ],
+            "#message-stream": [
+              {
+                "box": [
+                  33,
+                  226,
+                  324,
+                  300
+                ],
+                "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05",
+                "href": null
+              }
+            ],
+            "#message-text": [
+              {
+                "box": [
+                  33,
+                  583,
+                  221.5625,
+                  72
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#message-form button": [
+              {
+                "box": [
+                  262.5625,
+                  607,
+                  94.4375,
+                  48
+                ],
+                "text": "Envoyer",
+                "href": null
+              }
+            ],
+            "#send-state": [
+              {
+                "box": [
+                  33,
+                  526,
+                  324,
+                  0
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#notifications-list": [],
+            ".notification-row": [],
+            "#read-all": [],
+            "#search-items": [],
+            "#search-items .catalogue-card": [],
+            ".vehicle-detail-layout": [],
+            "#explorer-catalogue": []
+          }
+        },
+        "reflow540": {
+          "scrollY": 184,
+          "scrollWidth": 390,
+          "editor": {
+            "box": [
+              33,
+              234,
+              221.5625,
+              72
+            ],
+            "within": true,
+            "hit": true,
+            "focused": true
+          },
+          "send": {
+            "box": [
+              262.5625,
+              258,
+              94.4375,
+              48
+            ],
+            "within": true,
+            "hit": true,
+            "focused": false
+          },
+          "stream": {
+            "top": 0,
+            "extent": 1412,
+            "visible": 135
+          },
+          "elements": {
+            "#shell > header": [
+              {
+                "box": [
+                  16,
+                  -172,
+                  358,
+                  56
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            ".context-nav": [
+              {
+                "box": [
+                  0,
+                  -116,
+                  390,
+                  52
+                ],
+                "text": "Retour aux messages",
+                "href": null
+              }
+            ],
+            ".bottom-nav": [],
+            "main": [
+              {
+                "box": [
+                  0,
+                  -64,
+                  390,
+                  655.046875
+                ],
+                "text": "Messagerie\n\nIllustration fictive\nRenault Clio\n\nConversation de véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.\nVoir le véhicule\n\nContacter l’assistance",
+                "href": null
+              }
+            ],
+            "main h1": [
+              {
+                "box": [
+                  16,
+                  -48,
+                  1,
+                  338.75
+                ],
+                "text": "Messagerie",
+                "href": null
+              }
+            ],
+            ".message-inbox": [],
+            ".message-row": [],
+            ".message-thread": [
+              {
+                "box": [
+                  16,
+                  -48,
+                  358,
+                  487.046875
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.\nVoir le véhicule",
+                "href": null
+              }
+            ],
+            ".message-context": [
+              {
+                "box": [
+                  33,
+                  -31,
+                  268,
+                  48
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule",
+                "href": null
+              }
+            ],
+            "#message-stream": [
+              {
+                "box": [
+                  33,
+                  42,
+                  324,
+                  135
+                ],
+                "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05",
+                "href": null
+              }
+            ],
+            "#message-text": [
+              {
+                "box": [
+                  33,
+                  234,
+                  221.5625,
+                  72
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#message-form button": [
+              {
+                "box": [
+                  262.5625,
+                  258,
+                  94.4375,
+                  48
+                ],
+                "text": "Envoyer",
+                "href": null
+              }
+            ],
+            "#send-state": [
+              {
+                "box": [
+                  33,
+                  177,
+                  324,
+                  0
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#notifications-list": [],
+            ".notification-row": [],
+            "#read-all": [],
+            "#search-items": [],
+            "#search-items .catalogue-card": [],
+            ".vehicle-detail-layout": [],
+            "#explorer-catalogue": []
+          }
+        },
+        "accountSwitch": true
+      },
+      {
+        "name": "notifications",
+        "route": "/notifications",
+        "role": "audit-r02",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour au profil",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                136,
+                294.234375,
+                33.875
+              ],
+              "text": "Notifications",
+              "href": null
+            }
+          ],
+          "#notifications-list": [
+            {
+              "box": [
+                16,
+                305.875,
+                358,
+                1761
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nLue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nRésultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue\nRésultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": null
+            }
+          ],
+          ".notification-row": [
+            {
+              "box": [
+                33,
+                306.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                33,
+                413.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nLue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                33,
+                520.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                33,
+                627.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                33,
+                734.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                33,
+                841.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                33,
+                948.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                33,
+                1055.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-004"
+            },
+            {
+              "box": [
+                33,
+                1162.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-004"
+            },
+            {
+              "box": [
+                33,
+                1269.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-005"
+            },
+            {
+              "box": [
+                33,
+                1376.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-005"
+            },
+            {
+              "box": [
+                33,
+                1483.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-006"
+            },
+            {
+              "box": [
+                33,
+                1590.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-007"
+            },
+            {
+              "box": [
+                33,
+                1697.875,
+                324,
+                106
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-008"
+            },
+            {
+              "box": [
+                33,
+                1804.875,
+                324,
+                130
+              ],
+              "text": "Résultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                33,
+                1935.875,
+                324,
+                130
+              ],
+              "text": "Résultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/profile/documents"
+            }
+          ],
+          "#read-all": [
+            {
+              "box": [
+                16,
+                205.875,
+                242.65625,
+                48
+              ],
+              "text": "Tout marquer comme lu",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "notifications-vide",
+        "route": "/notifications",
+        "role": "newcomer",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                16,
+                12,
+                358,
+                56
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                0,
+                68,
+                390,
+                52
+              ],
+              "text": "Retour au profil",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                16,
+                136,
+                294.234375,
+                33.875
+              ],
+              "text": "Notifications",
+              "href": null
+            }
+          ],
+          "#notifications-list": [
+            {
+              "box": [
+                16,
+                225.875,
+                358,
+                209.9375
+              ],
+              "text": "Vous êtes à jour\n\nAucune notification pour le moment. Les nouvelles apparaîtront ici.",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "boite",
+        "route": "/messages?q=remise",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                116,
+                267.703125,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                193.875,
+                320,
+                356.03125
+              ],
+              "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.\nPhoto de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+              "href": null
+            }
+          ],
+          ".message-row": [
+            {
+              "box": [
+                169,
+                306.875,
+                286,
+                125.015625
+              ],
+              "text": "Illustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.",
+              "href": "/messages?q=remise&conversation=r05-v3"
+            },
+            {
+              "box": [
+                169,
+                431.890625,
+                286,
+                101.015625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+              "href": "/messages?q=remise&conversation=r05-v1"
+            }
+          ]
+        }
+      },
+      {
+        "name": "vide",
+        "route": "/messages",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                116,
+                267.703125,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                193.875,
+                320,
+                407.71875
+              ],
+              "text": "Rechercher dans vos échanges\nAucun échange pour le moment\n\nContactez un propriétaire depuis la fiche de son véhicule.\n\nExplorer les véhicules",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "filtre-vide",
+        "route": "/messages?q=introuvable",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                116,
+                267.703125,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                193.875,
+                320,
+                384.859375
+              ],
+              "text": "Rechercher dans vos échanges\nAucun résultat\n\nEssayez une autre recherche dans vos conversations.\n\nEffacer la recherche",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "court",
+        "route": "/messages?q=remise&conversation=r05-v1",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "editor": {
+          "box": [
+            513,
+            748.875,
+            627.5625,
+            72
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "send": {
+          "box": [
+            1148.5625,
+            772.875,
+            122.4375,
+            48
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "stream": {
+          "top": 0,
+          "extent": 384,
+          "visible": 384
+        },
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour aux messages",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                148,
+                150.0625,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                201.875,
+                320,
+                356.03125
+              ],
+              "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.\nPhoto de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+              "href": null
+            }
+          ],
+          ".message-row": [
+            {
+              "box": [
+                169,
+                314.875,
+                286,
+                125.015625
+              ],
+              "text": "Illustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.",
+              "href": "/messages?q=remise&conversation=r05-v3"
+            },
+            {
+              "box": [
+                169,
+                439.890625,
+                286,
+                101.015625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+              "href": "/messages?q=remise&conversation=r05-v1"
+            }
+          ],
+          ".message-thread": [
+            {
+              "box": [
+                496,
+                201.875,
+                792,
+                664.015625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n\nConversation de véhicule\n\nVoir le véhicule\nActualiser\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.",
+              "href": null
+            }
+          ],
+          ".message-context": [
+            {
+              "box": [
+                513,
+                218.875,
+                618.65625,
+                64
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n\nConversation de véhicule\n\nVoir le véhicule",
+              "href": null
+            }
+          ],
+          "#message-stream": [
+            {
+              "box": [
+                513,
+                307.875,
+                758,
+                384
+              ],
+              "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54",
+              "href": null
+            }
+          ],
+          "#message-text": [
+            {
+              "box": [
+                513,
+                748.875,
+                627.5625,
+                72
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#message-form button": [
+            {
+              "box": [
+                1148.5625,
+                772.875,
+                122.4375,
+                48
+              ],
+              "text": "Envoyer",
+              "href": null
+            }
+          ],
+          "#send-state": [
+            {
+              "box": [
+                513,
+                691.875,
+                758,
+                0
+              ],
+              "text": "",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "long",
+        "route": "/messages?q=remise&conversation=r05-v3",
+        "role": "renter",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "editor": {
+          "box": [
+            513,
+            748.875,
+            627.5625,
+            72
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "send": {
+          "box": [
+            1148.5625,
+            772.875,
+            122.4375,
+            48
+          ],
+          "within": true,
+          "hit": true,
+          "focused": false
+        },
+        "stream": {
+          "top": 648,
+          "extent": 1032,
+          "visible": 384
+        },
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour aux messages",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                152,
+                148,
+                150.0625,
+                33.875
+              ],
+              "text": "Messagerie",
+              "href": null
+            }
+          ],
+          ".message-inbox": [
+            {
+              "box": [
+                152,
+                201.875,
+                320,
+                356.03125
+              ],
+              "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.\nPhoto de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+              "href": null
+            }
+          ],
+          ".message-row": [
+            {
+              "box": [
+                169,
+                314.875,
+                286,
+                125.015625
+              ],
+              "text": "Illustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.",
+              "href": "/messages?q=remise&conversation=r05-v3"
+            },
+            {
+              "box": [
+                169,
+                439.890625,
+                286,
+                101.015625
+              ],
+              "text": "Photo de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+              "href": "/messages?q=remise&conversation=r05-v1"
+            }
+          ],
+          ".message-thread": [
+            {
+              "box": [
+                496,
+                201.875,
+                792,
+                664.015625
+              ],
+              "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule\n\nVoir le véhicule\nActualiser\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.",
+              "href": null
+            }
+          ],
+          ".message-context": [
+            {
+              "box": [
+                513,
+                218.875,
+                618.65625,
+                64
+              ],
+              "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule\n\nVoir le véhicule",
+              "href": null
+            }
+          ],
+          "#message-stream": [
+            {
+              "box": [
+                513,
+                307.875,
+                758,
+                384
+              ],
+              "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05",
+              "href": null
+            }
+          ],
+          "#message-text": [
+            {
+              "box": [
+                513,
+                748.875,
+                627.5625,
+                72
+              ],
+              "text": "",
+              "href": null
+            }
+          ],
+          "#message-form button": [
+            {
+              "box": [
+                1148.5625,
+                772.875,
+                122.4375,
+                48
+              ],
+              "text": "Envoyer",
+              "href": null
+            }
+          ],
+          "#send-state": [
+            {
+              "box": [
+                513,
+                691.875,
+                758,
+                0
+              ],
+              "text": "",
+              "href": null
+            }
+          ]
+        },
+        "keyboard": {
+          "scrollY": 0,
+          "scrollWidth": 1440,
+          "editor": {
+            "box": [
+              513,
+              748.875,
+              627.5625,
+              72
+            ],
+            "within": true,
+            "hit": true,
+            "focused": true
+          },
+          "send": {
+            "box": [
+              1148.5625,
+              772.875,
+              122.4375,
+              48
+            ],
+            "within": true,
+            "hit": true,
+            "focused": false
+          },
+          "stream": {
+            "top": 0,
+            "extent": 1032,
+            "visible": 384
+          },
+          "elements": {
+            "#shell > header": [
+              {
+                "box": [
+                  112,
+                  16,
+                  1216,
+                  64
+                ],
+                "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+                "href": null
+              }
+            ],
+            ".context-nav": [
+              {
+                "box": [
+                  80,
+                  80,
+                  1280,
+                  52
+                ],
+                "text": "Retour aux messages",
+                "href": null
+              }
+            ],
+            ".bottom-nav": [],
+            "main": [
+              {
+                "box": [
+                  120,
+                  132,
+                  1200,
+                  861.890625
+                ],
+                "text": "Messagerie\n\nRechercher dans vos échanges\nIllustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.\nPhoto de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !\nIllustration fictive\nRenault Clio\n\nConversation de véhicule\n\nVoir le véhicule\nActualiser\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.\n\nContacter l’assistance",
+                "href": null
+              }
+            ],
+            "main h1": [
+              {
+                "box": [
+                  152,
+                  148,
+                  150.0625,
+                  33.875
+                ],
+                "text": "Messagerie",
+                "href": null
+              }
+            ],
+            ".message-inbox": [
+              {
+                "box": [
+                  152,
+                  201.875,
+                  320,
+                  356.03125
+                ],
+                "text": "Rechercher dans vos échanges\nIllustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.\nPhoto de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+                "href": null
+              }
+            ],
+            ".message-row": [
+              {
+                "box": [
+                  169,
+                  314.875,
+                  286,
+                  125.015625
+                ],
+                "text": "Illustration fictive\nRenault Clio\n21 nov. 2026, 11:05\nJe note la période déjà convenue.",
+                "href": "/messages?q=remise&conversation=r05-v3"
+              },
+              {
+                "box": [
+                  169,
+                  439.890625,
+                  286,
+                  101.015625
+                ],
+                "text": "Photo de démonstration\nPeugeot 208\n21 nov. 2026, 10:54\nMerci, à bientôt !",
+                "href": "/messages?q=remise&conversation=r05-v1"
+              }
+            ],
+            ".message-thread": [
+              {
+                "box": [
+                  496,
+                  201.875,
+                  792,
+                  664.015625
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule\n\nVoir le véhicule\nActualiser\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05\nVotre message\nEnvoyer\n1 500 caractères maximum. Réservez ce fil aux échanges fictifs. Gardez vos coordonnées et moyens de paiement privés.",
+                "href": null
+              }
+            ],
+            ".message-context": [
+              {
+                "box": [
+                  513,
+                  218.875,
+                  618.65625,
+                  64
+                ],
+                "text": "Illustration fictive\nRenault Clio\n\nConversation de véhicule\n\nVoir le véhicule",
+                "href": null
+              }
+            ],
+            "#message-stream": [
+              {
+                "box": [
+                  513,
+                  307.875,
+                  758,
+                  384
+                ],
+                "text": "Bonjour, peut-on confirmer le lieu de remise ?\n\nVous · 21 nov. 2026, 10:52\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVotre interlocuteur · 21 nov. 2026, 10:53\n\nMerci, à bientôt !\n\nVous · 21 nov. 2026, 10:54\n\nJe relis aussi les consignes pour le retour.\n\nVotre interlocuteur · 21 nov. 2026, 10:55\n\nLe point de rendez-vous est bien indiqué.\n\nVous · 21 nov. 2026, 10:56\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVotre interlocuteur · 21 nov. 2026, 10:57\n\nJe note la période déjà convenue.\n\nVous · 21 nov. 2026, 10:58\n\nBonjour, peut-on confirmer le lieu de remise ?\n\nVotre interlocuteur · 21 nov. 2026, 10:59\n\nBonjour, le lieu et les informations sont sur la fiche.\n\nVous · 21 nov. 2026, 11:00\n\nMerci, à bientôt !\n\nVotre interlocuteur · 21 nov. 2026, 11:01\n\nJe relis aussi les consignes pour le retour.\n\nVous · 21 nov. 2026, 11:02\n\nLe point de rendez-vous est bien indiqué.\n\nVotre interlocuteur · 21 nov. 2026, 11:03\n\nJe vous écrirai si mon heure d’arrivée change.\n\nVous · 21 nov. 2026, 11:04\n\nJe note la période déjà convenue.\n\nVotre interlocuteur · 21 nov. 2026, 11:05",
+                "href": null
+              }
+            ],
+            "#message-text": [
+              {
+                "box": [
+                  513,
+                  748.875,
+                  627.5625,
+                  72
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#message-form button": [
+              {
+                "box": [
+                  1148.5625,
+                  772.875,
+                  122.4375,
+                  48
+                ],
+                "text": "Envoyer",
+                "href": null
+              }
+            ],
+            "#send-state": [
+              {
+                "box": [
+                  513,
+                  691.875,
+                  758,
+                  0
+                ],
+                "text": "",
+                "href": null
+              }
+            ],
+            "#notifications-list": [],
+            ".notification-row": [],
+            "#read-all": [],
+            "#search-items": [],
+            "#search-items .catalogue-card": [],
+            ".vehicle-detail-layout": [],
+            "#explorer-catalogue": []
+          }
+        },
+        "accountSwitch": true
+      },
+      {
+        "name": "notifications",
+        "route": "/notifications",
+        "role": "audit-r02",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour au profil",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                200,
+                148,
+                294.234375,
+                33.875
+              ],
+              "text": "Notifications",
+              "href": null
+            }
+          ],
+          "#notifications-list": [
+            {
+              "box": [
+                200,
+                261.875,
+                1040,
+                1185
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nLue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nMise à jour de votre location\n1 janv. 2027, 08:00\nNon lue\nRésultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue\nRésultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": null
+            }
+          ],
+          ".notification-row": [
+            {
+              "box": [
+                217,
+                262.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                217,
+                336.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nLue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                217,
+                410.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                217,
+                484.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-002"
+            },
+            {
+              "box": [
+                217,
+                558.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                217,
+                632.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                217,
+                706.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-003"
+            },
+            {
+              "box": [
+                217,
+                780.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-004"
+            },
+            {
+              "box": [
+                217,
+                854.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-004"
+            },
+            {
+              "box": [
+                217,
+                928.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-005"
+            },
+            {
+              "box": [
+                217,
+                1002.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-005"
+            },
+            {
+              "box": [
+                217,
+                1076.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-006"
+            },
+            {
+              "box": [
+                217,
+                1150.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-007"
+            },
+            {
+              "box": [
+                217,
+                1224.875,
+                1006,
+                73
+              ],
+              "text": "Mise à jour de votre location\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/rental/audit-LP-008"
+            },
+            {
+              "box": [
+                217,
+                1298.875,
+                1006,
+                73
+              ],
+              "text": "Résultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/profile/documents"
+            },
+            {
+              "box": [
+                217,
+                1372.875,
+                1006,
+                73
+              ],
+              "text": "Résultat de votre contrôle documentaire\n1 janv. 2027, 08:00\nNon lue",
+              "href": "/profile/documents"
+            }
+          ],
+          "#read-all": [
+            {
+              "box": [
+                997.34375,
+                154.9375,
+                242.65625,
+                48
+              ],
+              "text": "Tout marquer comme lu",
+              "href": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "notifications-vide",
+        "route": "/notifications",
+        "role": "newcomer",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "elements": {
+          "#shell > header": [
+            {
+              "box": [
+                112,
+                16,
+                1216,
+                64
+              ],
+              "text": "Explorer\nLocations\nMessages\nDocuments\nCompte",
+              "href": null
+            }
+          ],
+          ".context-nav": [
+            {
+              "box": [
+                80,
+                80,
+                1280,
+                52
+              ],
+              "text": "Retour au profil",
+              "href": null
+            }
+          ],
+          "main h1": [
+            {
+              "box": [
+                200,
+                148,
+                294.234375,
+                33.875
+              ],
+              "text": "Notifications",
+              "href": null
+            }
+          ],
+          "#notifications-list": [
+            {
+              "box": [
+                200,
+                237.875,
+                1040,
+                265.9375
+              ],
+              "text": "Vous êtes à jour\n\nAucune notification pour le moment. Les nouvelles apparaîtront ici.",
+              "href": null
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
