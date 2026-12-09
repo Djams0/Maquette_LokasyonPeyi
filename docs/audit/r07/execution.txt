@@ -1,0 +1,191 @@
+R07 · Résultats expurgés
+Node 24.22.2 · Playwright 1.56.1 · Chromium 141.0.7390.37 · Python 3.13.5 · Windows
+
+npm run check → 81 modules, 108 scénarios documentés, dont 31 reliés à une assertion.
+npm test → 50 réussites, 0 échec, 0 omis.
+python -m unittest discover -s tests -p 'test_*.py' → 2 réussites, 0 échec.
+python est l’exécutable Python 3 disponible sous Windows.
+npm run audit:start puis npm run smoke → client, admin, API, routes et assets disponibles sur la graine audit-v1 jetable.
+Le premier lanceur imbriqué n’a pas rendu les services joignables. Le démarrage par la commande audit:start puis le smoke en session séparée ont réussi.
+Les cinq fichiers générés ou référencés extraits en CRLF ont été normalisés aux octets des blobs HEAD. Leur diff Git est vide.
+
+npx playwright test tests/browser/owner.spec.js tests/browser/booking.spec.js tests/browser/navigation.spec.js
+97 réussites, 0 échec, 0 omis (45 propriétaire, 38 réservation, 14 navigation).
+Suites de protection → 58 réussites, 0 échec, 0 omis (15 Explorer, 22 catalogue, 17 fiche, 4 QA visuelle).
+PUB-01 séparé, huit répétitions → 8/8 avant et 8/8 après, 0 échec, 0 omis.
+
+44 vues appariées par arbre à 390 × 844 et 1440 × 960. Les états du tableau de bord utilisent les mêmes données et scroll nul.
+Brouillon enregistré par le mock à l’étape 5. Liens vers cette étape et vers audit-LP-009 suivis au clavier.
+Conflit 409, dates conservées, blocage et libération sans doublon avec retour du focus au titre du calendrier.
+155 € bruts simulés recalculés d’après cinq paiements de 31 €, compte vide et montant manquant vérifiés.
+
+36 vues de protection par passage, comparées au rejeu témoin et au passage avec attente des images visibles. Mesures DOM identiques dans les 108 paires.
+Passage avec attente des images visibles → 21/24 visiteur, 12/12 connecté, 0 pixels différents sur le catalogue 1280.
+Capteur et comparateur du handoff, deux instances historiques → 20/24 au pixel près, 24 relevés structurés concordants. Écarts observés : protected-catalogue-430.png (11 px), protected-catalogue-768.png (52 px), protected-catalogue-1024.png (87 px), protected-catalogue-1280.png (34 px).
+Clavier testé en Chromium. Appareil et lecteur d’écran physiques hors de cette exécution.
+
+Détail des assertions navigateur sur R07
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 320px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 375px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 390px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 430px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 768px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 1024px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 1280px
+OK · booking.spec.js · Réservation: récapitulatif, action et reflow à 1440px
+OK · booking.spec.js · Réservation: modifier, annuler, revenir à la fiche et envoyer conservent le véhicule, la période et les critères
+OK · booking.spec.js · Réservation: brouillon absent, corrompu, autre véhicule ou dates invalides ne produisent aucune demande implicite
+OK · booking.spec.js · Réservation: réponse perdue, double validation et reload réutilisent la même clé sans seconde demande
+OK · booking.spec.js · Réservation: conflit serveur conserve le brouillon et permet une période corrigée
+OK · booking.spec.js · Réservation: refus et retrait gardent une progression sans paiement
+OK · booking.spec.js · Réservation: paiement réservé au locataire, refus simulé puis récupération sans caution confondue
+OK · booking.spec.js · Réservation: prérequis, retour déclaré, récupération et clôture restent séparés par rôle
+OK · booking.spec.js · Réservation: session expirée reprend le même brouillon après connexion, sans envoi automatique
+OK · booking.spec.js · Réservation: tiers refusé et conflit d’état ne donnent aucun droit ni confirmation optimiste
+OK · booking.spec.js · Réservation: conversation du bon véhicule et des bonnes parties, aide indépendante si lecture indisponible
+OK · booking.spec.js · Locations: onglets et retours gardent la période, la prochaine action et le bon participant
+OK · booking.spec.js · LOC-01 : le paiement disponible ouvre la liste et reste visible au-dessus de la barre mobile
+OK · booking.spec.js · Locations: chargement, échec et reprise se distinguent de la liste vide
+OK · booking.spec.js · Demande: compte incomplet, véhicule propre et période passée empêchent l’envoi
+OK · booking.spec.js · Demande: une coupure avant écriture conserve la clé et la période même après un retour fiche
+OK · booking.spec.js · Demande: un formulaire ouvert sous un autre compte ne peut pas envoyer
+OK · booking.spec.js · Demande: le calcul conserve les centimes et un tarif absent bloque la confirmation
+OK · booking.spec.js · Paiement: réponse perdue après écriture, statut relu sans double simulation
+OK · booking.spec.js · Paiement: après une coupure avant écriture, la relecture conserve la saisie et la clé
+OK · booking.spec.js · Suivi: une acceptation à réponse perdue impose une relecture et garde le rendez-vous masqué
+OK · booking.spec.js · Suivi: à 320 px, sept jalons, étapes précédentes accessibles et statut inconnu sans action
+OK · booking.spec.js · Paiement: session expirée rend la connexion puis le devis sans envoi automatique
+OK · booking.spec.js · Paiement: un 409 concurrent affiche le résultat relu et retire la commande
+OK · booking.spec.js · Suivi: un prérequis refusé par l’API garde la confirmation et le focus dans le dialogue
+OK · booking.spec.js · Constat: à 320 px, capture refusée et remplacement flou conservent la saisie et les versions
+OK · booking.spec.js · Constat: réponse de capture perdue après écriture, relecture et focus sans seconde version
+OK · booking.spec.js · Constat: capture interrompue avant écriture, relecture puis reprise avec la même clé et la même vue
+OK · booking.spec.js · Constat: retour borné, sauvegarde, finalisation relue et original verrouillé
+OK · booking.spec.js · Constat: phase inconnue et accès tiers donnent une sortie générique
+OK · booking.spec.js · Constat: une autre vue enregistrée pendant la coupure conserve la clé de la capture en attente
+OK · navigation.spec.js · navigation visiteur : trois destinations publiques et next conservé après connexion
+OK · navigation.spec.js · navigation responsive : panneau nommé, clavier, focus et changements de largeur
+OK · navigation.spec.js · navigation propriétaire : profil, parc, sous-navigation et retours dédiés
+OK · navigation.spec.js · navigation de secours : Démo et atelier restaurent la panne simulée
+OK · navigation.spec.js · navigation Admin : périmètre, Échap, suspendu et cookies séparés
+OK · navigation.spec.js · navigation : next externe refusé et accès visiteur aux liens directs protégé
+OK · navigation.spec.js · navigation : identité tardive ou inconnue préserve le menu public et le catalogue
+OK · navigation.spec.js · navigation : bascule Démo, récupération des documents et nouvelle vérification au retour
+OK · navigation.spec.js · navigation : l’ancre publique ferme le menu et place le focus sur la destination
+OK · navigation.spec.js · R01 à 390 px : marque, commandes par rôle, racines et retours
+OK · navigation.spec.js · R01 à 1440 px : marque, commandes par rôle, racines et retours
+OK · navigation.spec.js · R01 : capsule stable pendant /me et navigation basse en retrait pendant la saisie
+OK · navigation.spec.js · Démo : sortie refusée annoncée, attente distincte et un seul changement de session
+OK · navigation.spec.js · Cohérence opérationnelle : titres, reflow à 200 % et retour d’atelier utilisable au clavier
+OK · owner.spec.js · Propriétaire: migration et URL historique du groupe 1
+OK · owner.spec.js · Propriétaire: migration et URL historique du groupe 2
+OK · owner.spec.js · Propriétaire: migration et URL historique du groupe 3
+OK · owner.spec.js · Propriétaire: migration et URL historique du groupe 4
+OK · owner.spec.js · Propriétaire: migration et URL historique du groupe 5
+OK · owner.spec.js · Propriétaire: migration et URL historique du groupe 6
+OK · owner.spec.js · Propriétaire: migration et URL historique du groupe 7
+OK · owner.spec.js · Propriétaire: migration et URL historique du groupe 8
+OK · owner.spec.js · Propriétaire: migration et URL historique du groupe 9
+OK · owner.spec.js · Propriétaire: quatre sections conservent les neuf groupes, gardes et soumission en revue
+OK · owner.spec.js · Propriétaire: saisie locale, choix des vues et étape repris sans sauvegarde implicite
+OK · owner.spec.js · Propriétaire: sauvegarde perdue avant écriture et reprise sans perte
+OK · owner.spec.js · Propriétaire: sauvegarde perdue après écriture et reprise sans perte
+OK · owner.spec.js · Propriétaire: compte distinct et changement de session ne transmettent aucun ancien brouillon
+OK · owner.spec.js · Propriétaire: changement de contenu comparé, reprise guidée et réapplication des seuls champs locaux
+OK · owner.spec.js · Propriétaire: la version globale n’est pas une version de brouillon, choix explicite du serveur
+OK · owner.spec.js · Propriétaire: brouillon incomplet sauvegardable, soumission bloquée et dates invalides explicites
+OK · owner.spec.js · Propriétaire: soumission incertaine avant écriture, même clé sans double annonce
+OK · owner.spec.js · Propriétaire: soumission incertaine après écriture, même clé sans double annonce
+OK · owner.spec.js · Propriétaire: publication contrôlée, pause, remplacement documentaire et refus de remise en ligne
+OK · owner.spec.js · Propriétaire: calendrier en liste, blocage conflictuel, libération et annonce obsolète
+OK · owner.spec.js · Propriétaire: parc, assistant et gestion sans débordement à 320px
+OK · owner.spec.js · Propriétaire: parc, assistant et gestion sans débordement à 375px
+OK · owner.spec.js · Propriétaire: parc, assistant et gestion sans débordement à 390px
+OK · owner.spec.js · Propriétaire: parc, assistant et gestion sans débordement à 430px
+OK · owner.spec.js · Propriétaire: parc, assistant et gestion sans débordement à 768px
+OK · owner.spec.js · Propriétaire: parc, assistant et gestion sans débordement à 1024px
+OK · owner.spec.js · Propriétaire: parc, assistant et gestion sans débordement à 1280px
+OK · owner.spec.js · Propriétaire: parc, assistant et gestion sans débordement à 1440px
+OK · owner.spec.js · Propriétaire: accès croisé refusé, parc vide, refus de publication et étape invalide
+OK · owner.spec.js · Propriétaire: interruption initiale conserve la saisie et refus motivé reste visible
+OK · owner.spec.js · Propriétaire: modification pendant une sauvegarde reste locale et exige une seconde sauvegarde
+OK · owner.spec.js · Espace propriétaire: visiteur, activation relue et accès depuis un compte déjà actif
+OK · owner.spec.js · Espace propriétaire: brouillon indisponible distinct du vide et données privées après changement de compte
+OK · owner.spec.js · Espace propriétaire: filtre du parc, identité de la photo et retour à la même vue
+OK · owner.spec.js · OWN-02 : trois compteurs et les deux actions accessibles au premier écran à 390 × 844
+OK · owner.spec.js · Espace propriétaire: pause, remise en ligne, retrait refusé puis autorisé
+OK · owner.spec.js · Espace propriétaire: demande relue dans le suivi et retour au filtre
+OK · owner.spec.js · Espace propriétaire: un calendrier conserve les bornes locales entre deux mois
+OK · owner.spec.js · Espace propriétaire: blocage interrompu avant écriture et une seule période
+OK · owner.spec.js · Espace propriétaire: blocage interrompu après écriture et une seule période
+OK · owner.spec.js · Espace propriétaire: brut simulé, montant absent et réponse à un avis du compte
+OK · owner.spec.js · Assistant: cinq angles et compteur annoncés au clavier à 320 px
+OK · owner.spec.js · Assistant: aperçu par section et lien incomplet focalisé sans sauvegarde
+OK · owner.spec.js · Assistant: stockage indisponible sans envoi d’annonce ni perte lors de la comparaison
+OK · explorer.spec.js · Explorer: visiteur, photo locale et géométrie à 320px
+OK · explorer.spec.js · Explorer: visiteur, photo locale et géométrie à 390px
+OK · explorer.spec.js · Explorer: visiteur, photo locale et géométrie à 1440px
+OK · explorer.spec.js · Explorer: clavier, dates conservées et reprise du format historique
+OK · explorer.spec.js · Explorer: session et catalogue lents ne remplacent ni saisie ni menu
+OK · explorer.spec.js · Explorer: recherche utilisable avant la fin du chargement du catalogue
+OK · explorer.spec.js · Explorer: vide et erreur gardent recherche, liens et reprise sans perte de saisie
+OK · explorer.spec.js · Explorer: stockage refusé et photo en erreur utilisent un repli local
+OK · explorer.spec.js · V3.2: heure locale, validation mobile et recherche avec décalage Guadeloupe
+OK · explorer.spec.js · V3.2: photo cassée et Clio absente gardent les destinations publiques
+OK · explorer.spec.js · V3.2: les sections gardent leur ordre, les cartes du seed et les destinations réelles
+OK · explorer.spec.js · V3.2: aéroport par commune, résultat vide et reprise sur le catalogue réel
+OK · explorer.spec.js · V3.2: la capacité propriétaire oriente l’action et une session en panne reste neutre
+OK · explorer.spec.js · V3.2: catalogue responsive avec médias locaux et crédits accessibles
+OK · explorer.spec.js · V3.2: les trois tailles du hero sont servies localement dans un montage isolé
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 320px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 375px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 390px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 430px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 599px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 600px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 768px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 879px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 880px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 1024px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 1119px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 1120px
+OK · search.spec.js · Recherche: résultats et filtres sans débordement à 1440px
+OK · search.spec.js · Catalogue V3.2: tiroir unique, boucle de focus et brouillon au changement de largeur
+OK · search.spec.js · Catalogue V3.2: le tiroir suit le focus de la colonne sans le prendre à un autre contrôle
+OK · search.spec.js · Catalogue V3.2: retirer un badge garde exactement les autres critères
+OK · search.spec.js · Recherche: A → retour local → B, historique navigateur, reload et dates sur fiche
+OK · search.spec.js · Recherche: filtre appliqué, annulation, reset, tri et carte préservent la période et les clés API
+OK · search.spec.js · Recherche: paramètres inconnus, période invalide et doublons restent explicites, sans requête métier
+OK · search.spec.js · Recherche: résumé éditable, dates corrigées explicitement et dates effacées sur fiche
+OK · search.spec.js · Recherche: chargement lent, erreur API et état vide gardent les critères et les accès de reprise
+OK · search.spec.js · Recherche: compte fictif, tous les filtres et dates transmis à la demande existante
+OK · vehicle.spec.js · Fiche: reflow, galerie 1+2 et action dans le flux à 320px
+OK · vehicle.spec.js · Fiche: reflow, galerie 1+2 et action dans le flux à 375px
+OK · vehicle.spec.js · Fiche: reflow, galerie 1+2 et action dans le flux à 390px
+OK · vehicle.spec.js · Fiche: reflow, galerie 1+2 et action dans le flux à 430px
+OK · vehicle.spec.js · Fiche: reflow, galerie 1+2 et action dans le flux à 768px
+OK · vehicle.spec.js · Fiche: reflow, galerie 1+2 et action dans le flux à 1024px
+OK · vehicle.spec.js · Fiche: reflow, galerie 1+2 et action dans le flux à 1440px
+OK · vehicle.spec.js · Fiche: galerie clavier nommée, compteur réel, cinq vues, Échap et retour du focus
+OK · vehicle.spec.js · Fiche: défaut entier et provenance, rendu optionnel hors galerie chargé sur demande
+OK · vehicle.spec.js · Fiche: galerie à une illustration et état non renseigné ne deviennent pas une déclaration v1
+OK · vehicle.spec.js · Fiche: absence de photo, SVG et photo de défaut se dégradent sans preuve substituée
+OK · vehicle.spec.js · V3.2: galeries Clio et Duster séparées, formats à la demande et retour clavier
+OK · vehicle.spec.js · Fiche: prix non calculable, période invalide et dates proposées sont explicites
+OK · vehicle.spec.js · Fiche: propriétaire garde la gestion, visiteur garde la demande et son brouillon daté
+OK · vehicle.spec.js · Fiche: texte à 200 %, hauteur courte et focus en saisie gardent les contrôles atteignables
+OK · vehicle.spec.js · Fiche: une période vide ouvre les champs et garde la demande au même endroit en paysage
+OK · vehicle.spec.js · Fiche: erreur API récupérable conserve le contexte et les dates au rechargement
+OK · visual-qa.spec.js · Recette visuelle: onglet Avis entièrement visible au clavier à 320px
+OK · visual-qa.spec.js · Recette visuelle: Nunito pour les titres opérationnels, Lora pour la découverte
+OK · visual-qa.spec.js · Recette V3.2 à 1280 px: recherche et fiche utilisables au clavier
+OK · visual-qa.spec.js · Recette finale : action avant les photos, retour daté et accès par participant
+
+Synchronisation documentaire de main `dbb0ded` (PR #47). Aucun écart sur les fichiers d’exécution, les assets, les tests et la CI entre les deux bases.
+
+Vérificateurs du handoff après synchronisation
+python tools/verify_v32.py
+OK correction V3.2 · 9 prompts · 33 routes · 40 critères · 80 lignes de recette.
+OK · 364 fichiers, 978 liens, 16 photos, 32 fichiers photo, 10 prompts.
+python tools/verify_extension.py
+OK extension · 33 routes · 12 prompts · 24 PNG protégés · 37 ressources runtime · 2 PDF.

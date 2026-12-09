@@ -71,7 +71,7 @@ export function ownerDraftErrors(value) {
   if (!start || !end || end <= start) errors.push({group: 8, label: 'Période de disponibilité valide · heure Guadeloupe'});
   return errors;
 }
-export const ownerRequestTabs = {all: 'Toutes', requested: 'À traiter', in_progress: 'En cours', return_reported: 'Retours', completed: 'Clôturées'};
+export const ownerRequestTabs = {requested: 'À traiter', all: 'Toutes', in_progress: 'En cours', return_reported: 'Retours', completed: 'Clôturées'};
 export const ownerRequestReturn = tab => '/owner/requests' + (tab !== 'all' && Object.hasOwn(rentalTitles, tab) ? '?tab=' + tab : '');
 
 export function ownerCalendarItems(vehicle, rentals) {

@@ -11,9 +11,12 @@ export async function ownerStart(me) {
   const main = document.getElementById('main');
   main.innerHTML = `<div class="client-operational owner-start-surface">
     <figure class="owner-intro">
-      <img src="/assets/v32/editorial/deshaies-grande-anse-1440.webp" alt="Grande Anse à Deshaies, vue depuis le rivage" width="1440" height="553">
-      <div class="owner-intro-copy"><h1>Proposez votre voiture au Péyi</h1><p>Découvrez le parcours de location entre particuliers en Guadeloupe.</p>${action}</div>
-      <figcaption><a href="/assets/v32/credits.html">Grande Anse, Deshaies · crédit photo</a></figcaption>
+      <img src="/assets/v32/editorial/deshaies-grande-anse-1440.webp"
+        srcset="/assets/v32/editorial/deshaies-grande-anse-720.webp 720w, /assets/v32/editorial/deshaies-grande-anse-1440.webp 1440w"
+        sizes="(max-width:767px) 100vw, 1152px" alt="Grande Anse à Deshaies, vue depuis le rivage" width="1440" height="553">
+      <div class="owner-intro-copy"><p class="eyebrow">Espace propriétaire</p><h1>Proposez votre voiture au Péyi.</h1>
+        <p>Choisissez vos disponibilités, puis gérez les demandes depuis votre espace.</p>${action}</div>
+      <figcaption><a href="/assets/v32/credits.html">Grande Anse, Deshaies · Tournasol7 · CC BY 4.0 · recadrage</a></figcaption>
     </figure>
     <div class="owner-start-layout">
       <section class="card"><h2>Estimer un revenu brut</h2><form id="estimate">
