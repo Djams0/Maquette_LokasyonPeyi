@@ -2350,8 +2350,7 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
 .owner-intro img {
   display: block;
   width: 100%;
-  height: 100%;
-  min-height: 310px;
+  height: clamp(310px, 30vw, 430px);
   object-fit: cover;
   border-radius: var(--lp-radius-gallery);
 }
@@ -2360,11 +2359,13 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
   color: var(--lp-color-surface);
   padding: clamp(1rem,4vw,2rem);
   margin: var(--lp-space-24);
-  max-width: 32rem;
+  max-width: 34rem;
   border-radius: var(--lp-radius-card);
 }
 .owner-intro img, .owner-intro-copy { grid-area: 1 / 1; }
-.owner-intro h1 { color: inherit; font-family: var(--lp-font-ui); }
+.owner-intro-copy .eyebrow { color: var(--lp-color-ochre); margin-block: 0 var(--lp-space-8); }
+.owner-intro h1 { color: inherit; font-family: var(--lp-font-editorial); font-weight: 500; margin: 0; }
+.owner-intro-copy p:not(.eyebrow) { margin-block: var(--lp-space-8) var(--lp-space-12); }
 .owner-intro figcaption { font-size: var(--lp-text-meta); }
 .owner-intro figcaption a { display: inline-flex; align-items: center; min-block-size: 44px; }
 .owner-start-layout {
@@ -2375,33 +2376,91 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
   margin-block: var(--lp-space-20);
 }
 .owner-start-layout .price { margin-block: var(--lp-space-16) var(--lp-space-8); }
+#estimate { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--lp-space-8); }
+#estimate .field { margin: 0; }
+#estimate :is(button,.form-error) { grid-column: 1 / -1; }
+#estimate .form-error:empty { display: none; }
+.owner-start-layout .card :is(h2,p) { margin-block: 0 var(--lp-space-12); }
 .owner-activation { scroll-margin-block-start: var(--lp-space-24); }
 .owner-activation form { max-width: 38rem; }
 .owner-activation .check { min-height: 44px; }
-.owner-dashboard-layout { display: grid; gap: var(--lp-space-20); }
+.owner-review-main > .subnav { margin-block: 0 var(--lp-space-12); }
+.owner-review-main > .subnav a { border-radius: var(--lp-radius-pill); }
+.owner-surface .owner-heading { margin-block: var(--lp-space-8) var(--lp-space-16); }
+.owner-surface .owner-heading :is(h1,p) { margin-block: 0 var(--lp-space-8); }
+.owner-surface .owner-heading p { color: var(--muted); }
+.owner-view-dashboard .owner-counts {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: var(--lp-space-8);
+  margin-block: var(--lp-space-12);
+}
+.owner-view-dashboard .owner-counts .card { padding: var(--lp-space-12); }
+.owner-view-dashboard .owner-counts span { margin-top: var(--lp-space-4); }
+.owner-dashboard-layout { display: grid; gap: var(--lp-space-12); }
 .owner-dashboard-layout > * { min-width: 0; }
-.owner-dashboard-layout aside { display: grid; gap: var(--lp-space-16); align-content: start; }
+.owner-dashboard-layout aside { display: grid; gap: var(--lp-space-12); align-content: start; }
+.owner-dashboard-layout :is(.owner-priority,.owner-draft-card) {
+  margin: 0;
+  padding: var(--lp-space-16);
+}
+.owner-dashboard-layout .owner-priority .badge { background: var(--lp-color-surface); color: var(--lp-color-deep); }
+.owner-dashboard-layout :is(.owner-priority,.owner-draft-card) :is(h2,p) { margin-block: var(--lp-space-8) 0; }
+.owner-dashboard-layout .owner-draft-card { border-inline-start: 1px solid var(--line); }
+.owner-dashboard-layout .owner-draft-card a { margin-block-start: var(--lp-space-12); }
 .owner-dashboard-layout .owner-shortcuts a { flex: 1 1 10rem; }
+.owner-dashboard-fleet .section-heading :is(h2,a) { margin: 0; }
+.owner-media { min-width: 0; margin: 0; }
+.owner-media figcaption { font-size: var(--lp-text-meta); line-height: var(--lp-leading-meta); }
+.owner-media figcaption a { min-block-size: 44px; display: inline-flex; align-items: center; }
 .owner-surface .owner-vehicle-row { display: grid; gap: var(--lp-space-12); padding: var(--lp-space-16); }
 .owner-surface .owner-vehicle-row > div { min-width: 0; }
 .owner-surface .owner-vehicle-row .owner-hero-media { aspect-ratio: auto; }
 .owner-surface .owner-vehicle-row .owner-hero-media img { display: block; height: auto; aspect-ratio: 1.65; }
-.owner-surface .owner-vehicle-row .media-label {
-  position: static;
-  display: block;
-  max-width: none;
-  padding: var(--lp-space-4) 0;
-}
+.owner-surface .owner-vehicle-row .media-label { font-size: .75rem; inset-inline-start: var(--lp-space-4); inset-block-start: var(--lp-space-4); }
 .owner-surface .owner-draft-card { margin-block-start: var(--lp-space-16); }
-.owner-fleet-filters { margin-block: var(--lp-space-16); }
-.owner-fleet-filters summary { min-height: 48px; align-content: center; cursor: pointer; text-decoration: underline; }
-.owner-fleet-filters .owner-filters { margin-block: var(--lp-space-8); }
-.owner-surface .owner-vehicle-row h2 { margin-block: var(--lp-space-8); }
-.owner-surface .owner-vehicle-row .owner-text-link { display: flex; align-items: center; min-height: 44px; }
-.owner-surface .owner-vehicle-row .owner-text-link,
-.owner-surface .owner-vehicle-row .owner-card-actions { margin-block: var(--lp-space-4) 0; }
-.owner-surface .owner-request .owner-role { margin-block: var(--lp-space-12) var(--lp-space-4); }
-.owner-surface .owner-request .button { width: fit-content; }
+.owner-dashboard-layout .owner-draft-card { margin-block-start: 0; }
+.owner-fleet-filters { margin-block: var(--lp-space-12); }
+.owner-fleet-filters details { margin: 0; padding: 0; background: transparent; border: 0; }
+.owner-fleet-filters details > div { display: flex; flex-wrap: wrap; gap: var(--lp-space-8); }
+.owner-fleet-filters summary {
+  display: list-item;
+  min-block-size: 44px;
+  align-content: center;
+  padding-inline: var(--lp-space-12);
+  font-size: var(--lp-text-meta);
+  font-weight: var(--lp-weight-strong);
+  border: 1px solid var(--line);
+  border-radius: var(--lp-radius-pill);
+  background: var(--surface);
+  cursor: pointer;
+}
+.owner-surface .owner-filters a { min-height: 44px; padding-inline: var(--lp-space-12); background: var(--surface); }
+.owner-surface .owner-filters a[aria-current] { background: var(--lp-color-action); }
+.owner-surface .owner-vehicle-row :is(h2,p) { margin-block: var(--lp-space-4); }
+.owner-surface .owner-vehicle-row .owner-card-actions { margin: 0; }
+.owner-surface .owner-vehicle-row .button { margin: 0; }
+.owner-view-requests .owner-request-list, .owner-review-list { display: grid; grid-template-columns: minmax(0,1fr); gap: var(--lp-space-12); }
+.owner-request :is(h2,p), .owner-review-list :is(h2,h3,p) { margin-block: var(--lp-space-4); }
+.owner-request .owner-card-actions, .owner-review-list button { margin-block-start: var(--lp-space-12); }
+.owner-view-revenue .notice p { margin: 0; }
+.owner-payment-list h2 { margin-block: 0 var(--lp-space-8); }
+.owner-payment-list ul { list-style: none; padding: 0; margin: 0; }
+.owner-payment-list li + li { border-block-start: 1px solid var(--line); }
+.owner-payment-list a {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto auto;
+  align-items: center;
+  min-block-size: 44px;
+  gap: var(--lp-space-12);
+  padding-block: var(--lp-space-12);
+  color: inherit;
+  text-decoration: none;
+}
+.owner-payment-list a > span > span { display: block; font-size: var(--lp-text-meta); color: var(--muted); }
+.owner-payment-list a > .icon, .owner-period-row > .icon { margin: 0; color: var(--lp-color-action); }
+.owner-view-vehicle .owner-vehicle-heading .badge { margin-block-start: var(--lp-space-4); }
+.owner-view-vehicle .owner-hero-media.catalogue-media { aspect-ratio: 2.15; }
+.owner-view-vehicle .owner-shortcuts .card { min-height: 44px; }
 .owner-review-reply {
   background: var(--lp-color-info-bg);
   border-radius: var(--lp-radius-control);
@@ -2410,43 +2469,98 @@ a.notification-row:hover { background: var(--lp-color-ivory); }
 }
 .owner-surface .owner-calendar { margin-block-start: var(--lp-space-24); }
 .owner-calendar-layout { display: grid; gap: var(--lp-space-24); align-items: start; }
+.owner-calendar > h2, .owner-calendar > .owner-meta { margin-block: 0 var(--lp-space-8); }
 .owner-calendar-layout > * { min-width: 0; }
 .owner-calendar-layout form {
   border-radius: var(--lp-radius-card);
   border: 1px solid var(--line);
   padding: var(--lp-space-16);
 }
-.owner-month-controls { display: flex; gap: var(--lp-space-8); flex-wrap: wrap; align-items: center; }
-.owner-month-controls input { flex: 1 1 9rem; max-inline-size: 18rem; }
+.owner-month-controls { display: grid; grid-template-columns: auto minmax(0,1fr) auto; gap: var(--lp-space-8); align-items: center; max-inline-size: 23rem; }
+.owner-month-controls input { inline-size: 100%; }
 .owner-month-controls button { min-inline-size: 44px; }
 .owner-surface #owner-month-status { margin-block: var(--lp-space-8); }
 .owner-surface #owner-month-status:empty, .owner-surface #owner-context:empty { display: none; }
-.owner-surface .owner-calendar-list { margin-block-end: 0; }
+.owner-agenda { margin-block-start: var(--lp-space-12); border: 1px solid var(--line); border-radius: var(--lp-radius-card); padding: var(--lp-space-12); }
+.owner-agenda h3 { margin: 0; }
+.owner-surface .owner-calendar-list { margin-block: var(--lp-space-4) 0; gap: var(--lp-space-4); }
+.owner-calendar-list .owner-period { padding: 0; border: 0; }
+.owner-calendar-list .owner-period[hidden] { display: none; }
+.owner-calendar-list .owner-period.blocked { background: var(--lp-color-disabled-bg); }
+.owner-period-row {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  gap: var(--lp-space-8);
+  align-items: center;
+  min-block-size: 44px;
+  padding: var(--lp-space-8);
+  color: inherit;
+  text-decoration: none;
+}
+.owner-period-copy > span { display: block; color: var(--muted); font-size: var(--lp-text-meta); }
+.owner-period-copy > strong { display: block; font-size: var(--lp-text-meta); }
+.owner-period-copy > span .badge { margin-inline-start: var(--lp-space-4); }
 .owner-surface .owner-day { min-height: 48px; }
 .owner-surface input, .owner-surface textarea, .owner-start-surface input { max-inline-size: 100%; min-inline-size: 0; }
 @media (min-width: 768px) {
   .owner-start-layout { grid-template-columns: repeat(3,minmax(0,1fr)); }
   .owner-fleet-filters summary { display: none; }
+  .owner-request { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: var(--lp-space-16); align-items: center; }
+  .owner-request .owner-card-actions { margin: 0; }
 }
 @media (min-width: 1024px) {
-  .owner-dashboard-layout { grid-template-columns: minmax(0,1.7fr) minmax(260px,1fr); }
+  .owner-dashboard-layout {
+    grid-template-columns: minmax(0,2fr) minmax(260px,1fr);
+    grid-template-areas: "priority draft" "fleet draft";
+    align-items: start;
+  }
+  .owner-dashboard-layout .owner-priority { grid-area: priority; }
+  .owner-dashboard-layout aside { grid-area: draft; }
+  .owner-dashboard-fleet { grid-area: fleet; }
   .owner-surface .owner-vehicle-list { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .owner-dashboard-fleet .owner-vehicle-list { grid-template-columns: minmax(0,1fr); }
+  .owner-dashboard-fleet .owner-vehicle-row { grid-template-columns: minmax(100px,25%) minmax(0,1fr) auto; align-items: center; }
+  .owner-dashboard-fleet .owner-card-actions { flex-direction: column; align-items: flex-start; }
   .owner-calendar-layout { grid-template-columns: minmax(0,1fr) minmax(265px,300px); }
 }
 @media (max-width: 767px) {
-  .owner-intro img { grid-area: auto; min-height: 0; height: clamp(110px,35vw,230px); }
-  .owner-intro-copy { grid-area: auto; margin: 0; border-top-left-radius: 0; border-top-right-radius: 0; }
-  .owner-intro img { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
-  .owner-intro h1 { font-size: clamp(1.55rem,5vw,2.4rem); }
-  .owner-surface .owner-vehicle-row { grid-template-columns: minmax(0,30%) minmax(0,1fr); align-items: start; }
-  .owner-surface .owner-vehicle-row .owner-hero-media img { aspect-ratio: 1; }
-  .owner-surface .owner-request .button { width: 100%; }
+  .owner-intro img { align-self: start; height: clamp(186px,50vw,260px); }
+  .owner-intro-copy { margin: 4.25rem var(--lp-space-12) 0; padding: var(--lp-space-16); max-width: none; }
+  .owner-intro h1 { font-size: clamp(1.65rem,6vw,2.4rem); margin-block-end: var(--lp-space-12); }
+  .owner-intro-copy p:not(.eyebrow) { display: none; }
+  .owner-intro-copy .button { inline-size: 100%; }
+  .owner-start-layout { margin-block-start: var(--lp-space-8); gap: var(--lp-space-12); }
+  .owner-start-layout .card { padding: var(--lp-space-12); }
+  .owner-review-main > .subnav { margin-block-end: var(--lp-space-8); }
+  .owner-review-main > .subnav a { padding-inline: var(--lp-space-12); align-content: center; white-space: nowrap; }
+  .owner-surface .owner-vehicle-row { grid-template-columns: minmax(0,33%) minmax(0,1fr); align-items: start; gap: var(--lp-space-8); }
+  .owner-surface .owner-vehicle-row .owner-hero-media img { aspect-ratio: 1.25; }
+  .owner-vehicle-row .owner-card-actions { grid-column: 1 / -1; justify-content: space-between; }
+  .owner-vehicle-row .media-label {
+    position: static;
+    display: block;
+    max-width: none;
+    padding: var(--lp-space-4);
+    border-radius: 0;
+  }
+  .owner-fleet-filters details { flex-basis: 100%; }
+  .owner-fleet-filters details summary { inline-size: fit-content; }
+  .owner-fleet-filters details > div { margin-block-start: var(--lp-space-8); }
+  .owner-view-vehicles .owner-heading > .button,
+  .owner-dashboard-layout :is(.owner-priority,.owner-draft-card) > .button,
+  .owner-request .button, .owner-review-list button, #block-dates button { inline-size: 100%; }
+  .owner-view-vehicle .owner-shortcuts { display: grid; gap: 0; border: 1px solid var(--line); border-radius: var(--lp-radius-card); background: var(--surface); }
+  .owner-view-vehicle .owner-shortcuts a.card { box-shadow: none; border: 0; border-radius: 0; padding: var(--lp-space-8) var(--lp-space-12); background: transparent; }
+  .owner-view-vehicle .owner-shortcuts a + a { border-block-start: 1px solid var(--line); }
+  .owner-view-vehicle .owner-shortcuts a::after { content: '›'; margin-inline-start: auto; }
+  .owner-payment-list a { grid-template-columns: auto minmax(0,1fr) auto; gap: var(--lp-space-8); }
+  .owner-payment-list a > .badge { grid-column: 2; grid-row: 2; justify-self: start; }
+  .owner-payment-list a > .icon:last-child { grid-column: 3; grid-row: 1; }
 }
 @media (max-width: 600px) {
-  .owner-review-main > .subnav { flex-wrap: wrap; overflow: visible; }
-  .owner-review-main > .subnav a { min-height: 44px; align-content: center; white-space: normal; }
-  .owner-surface .owner-counts { grid-template-columns: repeat(auto-fit,minmax(min(100%,7rem),1fr)); }
   .owner-surface .card { padding: var(--lp-space-16); }
+  .owner-surface .owner-counts .card { padding: var(--lp-space-8); }
+  .owner-view-revenue .owner-counts strong { font-size: clamp(1rem, 4vw, 1.35rem); }
 }
 
 /* Assistant propriétaire. */

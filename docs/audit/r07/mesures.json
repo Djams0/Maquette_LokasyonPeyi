@@ -1,0 +1,5947 @@
+{
+  "avant": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "introduction",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                32,
+                428.5,
+                231.390625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/login?next=/owner/start",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                33,
+                801.46875,
+                96.53125,
+                48
+              ],
+              "within": false,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "activation",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                32,
+                428.5,
+                231.390625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#activate",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                33,
+                801.46875,
+                96.53125,
+                48
+              ],
+              "within": false,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "activation-formulaire",
+        "width": 390,
+        "height": 844,
+        "scrollY": 1356,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                32,
+                -927.5,
+                231.390625,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#activate",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                33,
+                -554.53125,
+                96.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "active",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                32,
+                428.5,
+                270.28125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner",
+              "text": "Ouvrir mon espace propriétaire"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                33,
+                801.46875,
+                96.53125,
+                48
+              ],
+              "within": false,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "tableau",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": [
+          0,
+          779,
+          390,
+          65
+        ],
+        "limit": 779,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [
+            {
+              "box": [
+                16,
+                239.890625,
+                173,
+                89.953125
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/requests?tab=requested",
+              "text": "1\nDemandes à traiter"
+            },
+            {
+              "box": [
+                201,
+                239.890625,
+                173,
+                89.953125
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles",
+              "text": "1\nVéhicules"
+            },
+            {
+              "box": [
+                16,
+                341.84375,
+                173,
+                89.953125
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/new",
+              "text": "1\nBrouillon à reprendre"
+            }
+          ],
+          ".owner-priority a": [
+            {
+              "box": [
+                40,
+                675.75,
+                197.828125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/rental/audit-LP-009?ownerTab=requested",
+              "text": "Examiner la demande"
+            }
+          ],
+          ".owner-draft-card a": [
+            {
+              "box": [
+                36,
+                948.6875,
+                205.078125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/new?step=5",
+              "text": "Reprendre le brouillon"
+            }
+          ],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                142.1875,
+                1365.5625,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/audit-v02-1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                1417.5625,
+                214.8125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/audit-v02-1#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                142.1875,
+                640.75,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                692.75,
+                214.8125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                142.1875,
+                909.625,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v2",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                961.625,
+                214.8125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v2#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                142.1875,
+                1154.5,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v3",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                1206.5,
+                214.8125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v3#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                142.1875,
+                1399.375,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v4",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                1451.375,
+                214.8125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v4#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                142.1875,
+                1644.25,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v6",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                1696.25,
+                214.8125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v6#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-mixte",
+        "width": 390,
+        "height": 844,
+        "scrollY": 1284,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                142.1875,
+                -643.25,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                -591.25,
+                214.8125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v1#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                142.1875,
+                -374.375,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v2",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                -322.375,
+                214.8125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v2#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                142.1875,
+                -129.5,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v3",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                -77.5,
+                214.8125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v3#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                142.1875,
+                115.375,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v4",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                167.375,
+                214.8125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v4#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                142.1875,
+                360.25,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                412.25,
+                214.8125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-filtre",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                142.1875,
+                640.75,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6?status=pending",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                142.1875,
+                692.75,
+                214.8125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6?status=pending#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [
+            {
+              "box": [
+                36,
+                896.671875,
+                205.078125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/new?step=1",
+              "text": "Reprendre le brouillon"
+            }
+          ],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2026-11",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                16,
+                619.265625,
+                358,
+                64
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                2821.046875,
+                179.125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion-audit",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                16,
+                667.28125,
+                358,
+                64
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                33,
+                3046.953125,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Demande · créneau non réservé En attente du propriétaire\n\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\n\nOuvrir la demande"
+            },
+            {
+              "box": [
+                33,
+                3256.96875,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Acceptée · paiement attendu\n\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                3466.984375,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Réservation confirmée\n\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                3677,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Location en cours\n\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                3887.015625,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Retour déclaré\n\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\n\nConsulter la location"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                4350,
+                179.125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion-refus",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier",
+        "width": 390,
+        "height": 844,
+        "scrollY": 2806,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                16,
+                -2138.71875,
+                358,
+                64
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                33,
+                240.953125,
+                324,
+                198.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Demande · créneau non réservé En attente du propriétaire\n\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\n\nOuvrir la demande"
+            },
+            {
+              "box": [
+                33,
+                450.96875,
+                324,
+                198.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Créneau occupé par la location Acceptée · paiement attendu\n\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                660.984375,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": true,
+              "href": null,
+              "text": "Créneau occupé par la location Réservation confirmée\n\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                871,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Location en cours\n\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                1081.015625,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Retour déclaré\n\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\n\nConsulter la location"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                1544,
+                179.125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier-formulaire",
+        "width": 390,
+        "height": 844,
+        "scrollY": 3995,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                16,
+                -3327.71875,
+                358,
+                64
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                33,
+                -948.046875,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Demande · créneau non réservé En attente du propriétaire\n\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\n\nOuvrir la demande"
+            },
+            {
+              "box": [
+                33,
+                -738.03125,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Acceptée · paiement attendu\n\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                -528.015625,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Réservation confirmée\n\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                -318,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Location en cours\n\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                -107.984375,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Retour déclaré\n\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\n\nConsulter la location"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                355,
+                179.125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier-bloque",
+        "width": 390,
+        "height": 844,
+        "scrollY": 2806,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                16,
+                -2138.71875,
+                358,
+                64
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                33,
+                240.953125,
+                324,
+                198.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Demande · créneau non réservé En attente du propriétaire\n\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\n\nOuvrir la demande"
+            },
+            {
+              "box": [
+                33,
+                450.96875,
+                324,
+                198.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Créneau occupé par la location Acceptée · paiement attendu\n\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                660.984375,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": true,
+              "href": null,
+              "text": "Créneau occupé par la location Réservation confirmée\n\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                871,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Location en cours\n\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                1081.015625,
+                324,
+                198.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Retour déclaré\n\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                33,
+                1291.03125,
+                324,
+                170
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Indisponible · blocage manuel\n\nDu 25 mars 2027, 09:00 au 26 mars 2027, 09:00\n\nLibérer"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                1726,
+                179.125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "demandes",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [
+            {
+              "box": [
+                33,
+                844.828125,
+                324,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/rental/audit-LP-009?ownerTab=requested",
+              "text": "Examiner la demande"
+            }
+          ],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "demandes-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "revenus",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "revenus-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "reputation",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": [
+            {
+              "box": [
+                33,
+                556.84375,
+                181.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Répondre à cet avis"
+            }
+          ]
+        }
+      },
+      {
+        "name": "reputation-reponse",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": [
+            {
+              "box": [
+                33,
+                692.78125,
+                189.8125,
+                48
+              ],
+              "within": true,
+              "hit": false,
+              "href": null,
+              "text": "Modifier ma réponse"
+            }
+          ]
+        }
+      },
+      {
+        "name": "reputation-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "introduction",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                176,
+                411.34375,
+                231.390625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/login?next=/owner/start",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                145,
+                925.796875,
+                96.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "activation",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                176,
+                411.34375,
+                231.390625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#activate",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                145,
+                925.796875,
+                96.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "activation-formulaire",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 651,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                176,
+                -239.65625,
+                231.390625,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#activate",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                145,
+                274.796875,
+                96.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "active",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                176,
+                411.34375,
+                270.28125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner",
+              "text": "Ouvrir mon espace propriétaire"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                145,
+                925.796875,
+                96.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "tableau",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [
+            {
+              "box": [
+                120,
+                321.890625,
+                392,
+                105.953125
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/requests?tab=requested",
+              "text": "1\nDemandes à traiter"
+            },
+            {
+              "box": [
+                524,
+                321.890625,
+                392,
+                105.953125
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles",
+              "text": "1\nVéhicules"
+            },
+            {
+              "box": [
+                928,
+                321.890625,
+                392,
+                105.953125
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/new",
+              "text": "1\nBrouillon à reprendre"
+            }
+          ],
+          ".owner-priority a": [
+            {
+              "box": [
+                144,
+                623.796875,
+                197.828125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/rental/audit-LP-009?ownerTab=requested",
+              "text": "Examiner la demande"
+            }
+          ],
+          ".owner-draft-card a": [
+            {
+              "box": [
+                910.953125,
+                612.78125,
+                205.078125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/new?step=5",
+              "text": "Reprendre le brouillon"
+            }
+          ],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                145,
+                1307.3125,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/audit-v02-1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                145,
+                1359.3125,
+                339.328125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/audit-v02-1#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                145,
+                776.40625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                145,
+                828.40625,
+                339.328125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                550.328125,
+                776.40625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v2",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                550.328125,
+                828.40625,
+                339.328125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v2#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                955.65625,
+                776.421875,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v3",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                955.65625,
+                828.421875,
+                339.34375,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v3#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                145,
+                1282.953125,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v4",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                145,
+                1334.953125,
+                339.328125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v4#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                550.328125,
+                1282.953125,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v6",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                550.328125,
+                1334.953125,
+                339.328125,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v6#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-mixte",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 660,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                145,
+                116.40625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                145,
+                168.40625,
+                339.328125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                550.328125,
+                116.40625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v2",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                550.328125,
+                168.40625,
+                339.328125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v2#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                955.65625,
+                116.421875,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v3",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                955.65625,
+                168.421875,
+                339.34375,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v3#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                145,
+                622.953125,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v4",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                145,
+                674.953125,
+                339.328125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v4#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                550.328125,
+                622.953125,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                550.328125,
+                674.953125,
+                339.328125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-filtre",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                145,
+                776.40625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6?status=pending",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                145,
+                828.40625,
+                339.328125,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6?status=pending#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [
+            {
+              "box": [
+                148,
+                802.671875,
+                205.078125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/new?step=1",
+              "text": "Reprendre le brouillon"
+            }
+          ],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2026-11",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                790.1875,
+                231.59375,
+                74
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                1973.09375,
+                702,
+                50
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                2170.0625,
+                179.125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion-audit",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                790.1875,
+                231.59375,
+                74
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                1893.09375,
+                702,
+                50
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                145,
+                2339.046875,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Demande · créneau non réservé En attente du propriétaire\n\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\n\nOuvrir la demande"
+            },
+            {
+              "box": [
+                145,
+                2501.0625,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Acceptée · paiement attendu\n\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                2663.078125,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Réservation confirmée\n\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                2825.09375,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Location en cours\n\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                2987.109375,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Retour déclaré\n\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\n\nConsulter la location"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                2090.0625,
+                179.125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion-refus",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 1684,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                -893.8125,
+                231.59375,
+                74
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                209.09375,
+                702,
+                50
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                145,
+                655.046875,
+                826,
+                150.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Demande · créneau non réservé En attente du propriétaire\n\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\n\nOuvrir la demande"
+            },
+            {
+              "box": [
+                145,
+                817.0625,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": true,
+              "href": null,
+              "text": "Créneau occupé par la location Acceptée · paiement attendu\n\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                979.078125,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Réservation confirmée\n\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                1141.09375,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Location en cours\n\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                1303.109375,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Retour déclaré\n\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\n\nConsulter la location"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                406.0625,
+                179.125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier-formulaire",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 1849,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                -1058.8125,
+                231.59375,
+                74
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                44.09375,
+                702,
+                50
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                145,
+                490.046875,
+                826,
+                150.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Demande · créneau non réservé En attente du propriétaire\n\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\n\nOuvrir la demande"
+            },
+            {
+              "box": [
+                145,
+                652.0625,
+                826,
+                150.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Créneau occupé par la location Acceptée · paiement attendu\n\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                814.078125,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": true,
+              "href": null,
+              "text": "Créneau occupé par la location Réservation confirmée\n\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                976.09375,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Location en cours\n\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                1138.109375,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Retour déclaré\n\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\n\nConsulter la location"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                241.0625,
+                179.125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier-bloque",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 1684,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                -893.8125,
+                231.59375,
+                74
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                209.09375,
+                702,
+                50
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                145,
+                655.046875,
+                826,
+                150.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Demande · créneau non réservé En attente du propriétaire\n\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\n\nOuvrir la demande"
+            },
+            {
+              "box": [
+                145,
+                817.0625,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": true,
+              "href": null,
+              "text": "Créneau occupé par la location Acceptée · paiement attendu\n\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                979.078125,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Réservation confirmée\n\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                1141.09375,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Location en cours\n\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                1303.109375,
+                826,
+                150.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Créneau occupé par la location Retour déclaré\n\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\n\nConsulter la location"
+            },
+            {
+              "box": [
+                145,
+                1465.125,
+                826,
+                146
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Indisponible · blocage manuel\n\nDu 25 mars 2027, 09:00 au 26 mars 2027, 09:00\n\nLibérer"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                406.0625,
+                179.125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "demandes",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [
+            {
+              "box": [
+                145,
+                646.8125,
+                197.828125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/rental/audit-LP-009?ownerTab=requested",
+              "text": "Examiner la demande"
+            }
+          ],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "demandes-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "revenus",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "revenus-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "reputation",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": [
+            {
+              "box": [
+                145,
+                498.84375,
+                181.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Répondre à cet avis"
+            }
+          ]
+        }
+      },
+      {
+        "name": "reputation-reponse",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": [
+            {
+              "box": [
+                145,
+                610.78125,
+                189.8125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Modifier ma réponse"
+            }
+          ]
+        }
+      },
+      {
+        "name": "reputation-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      }
+    ]
+  },
+  "apres": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "introduction",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                44,
+                323.890625,
+                302,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/login?next=/owner/start",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                33,
+                580.84375,
+                324,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "activation",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                44,
+                323.890625,
+                302,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#activate",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                33,
+                580.84375,
+                324,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "activation-formulaire",
+        "width": 390,
+        "height": 844,
+        "scrollY": 1084,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                44,
+                -760.109375,
+                302,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#activate",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                33,
+                -503.15625,
+                324,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "active",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                44,
+                323.890625,
+                302,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner",
+              "text": "Ouvrir mon espace propriétaire"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                33,
+                580.84375,
+                324,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "tableau",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": [
+          0,
+          779,
+          390,
+          65
+        ],
+        "limit": 779,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [
+            {
+              "box": [
+                16,
+                183.875,
+                114,
+                105.96875
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/requests?tab=requested",
+              "text": "1\nDemandes à traiter"
+            },
+            {
+              "box": [
+                138,
+                183.875,
+                114,
+                105.96875
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles",
+              "text": "1\nVéhicules"
+            },
+            {
+              "box": [
+                260,
+                183.875,
+                114,
+                105.96875
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/new?step=5",
+              "text": "1\nBrouillon à reprendre"
+            }
+          ],
+          ".owner-priority a": [
+            {
+              "box": [
+                32,
+                425.796875,
+                326,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/rental/audit-LP-009?ownerTab=requested",
+              "text": "Examiner la demande"
+            }
+          ],
+          ".owner-draft-card a": [
+            {
+              "box": [
+                33,
+                626.75,
+                324,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/new?step=5",
+              "text": "Reprendre le brouillon"
+            }
+          ],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                33,
+                1031.625,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/audit-v02-1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                1031.625,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/audit-v02-1#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                33,
+                637.703125,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                637.703125,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                33,
+                863.53125,
+                106.90625,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/assets/v32/credits.html#photo-11",
+              "text": "Crédit de la photo de modèle"
+            },
+            {
+              "box": [
+                33,
+                915.53125,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v2",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                915.53125,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v2#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                33,
+                1141.359375,
+                106.90625,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/assets/v32/credits.html#photo-4",
+              "text": "Crédit de la photo de modèle"
+            },
+            {
+              "box": [
+                33,
+                1193.359375,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v3",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                1193.359375,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v3#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                33,
+                1414.234375,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v4",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                1414.234375,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v4#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                33,
+                1635.109375,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v6",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                1635.109375,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v6#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-mixte",
+        "width": 390,
+        "height": 844,
+        "scrollY": 1263,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                33,
+                -625.296875,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                -625.296875,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v1#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                33,
+                -399.46875,
+                106.90625,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/assets/v32/credits.html#photo-11",
+              "text": "Crédit de la photo de modèle"
+            },
+            {
+              "box": [
+                33,
+                -347.46875,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v2",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                -347.46875,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v2#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                33,
+                -121.640625,
+                106.90625,
+                44
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/assets/v32/credits.html#photo-4",
+              "text": "Crédit de la photo de modèle"
+            },
+            {
+              "box": [
+                33,
+                -69.640625,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v3",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                -69.640625,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v3#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                33,
+                151.234375,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v4",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                151.234375,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v4#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                33,
+                372.109375,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                372.109375,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-filtre",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                33,
+                624.75,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6?status=pending",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                236.0625,
+                624.75,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6?status=pending#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [
+            {
+              "box": [
+                36,
+                844.6875,
+                205.078125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/new?step=1",
+              "text": "Reprendre le brouillon"
+            }
+          ],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2026-11",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                17,
+                519.40625,
+                356,
+                56
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                95,
+                2233.265625,
+                200,
+                50
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                2706.21875,
+                290,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion-audit",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                17,
+                519.40625,
+                356,
+                56
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                95,
+                2716.125,
+                200,
+                50
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                46,
+                2819.0625,
+                298,
+                58
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "2 mars, 08:00 – 3 mars, 08:00\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\nDemande · créneau non réservé"
+            },
+            {
+              "box": [
+                46,
+                2881.0625,
+                298,
+                86.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "8 mars, 08:00 – 9 mars, 08:00\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\nCréneau occupé par la location Acceptée · paiement attendu"
+            },
+            {
+              "box": [
+                46,
+                2971.078125,
+                298,
+                86.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "11 mars, 08:00 – 12 mars, 08:00\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\nCréneau occupé par la location Réservation confirmée"
+            },
+            {
+              "box": [
+                46,
+                3061.09375,
+                298,
+                86.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "14 mars, 08:00 – 15 mars, 08:00\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\nCréneau occupé par la location Location en cours"
+            },
+            {
+              "box": [
+                46,
+                3151.109375,
+                298,
+                86.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "17 mars, 08:00 – 18 mars, 08:00\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\nCréneau occupé par la location Retour déclaré"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                3571.125,
+                290,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion-refus",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier",
+        "width": 390,
+        "height": 844,
+        "scrollY": 2591,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                17,
+                -2071.59375,
+                356,
+                56
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                95,
+                125.125,
+                200,
+                50
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                46,
+                228.0625,
+                298,
+                58
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "2 mars, 08:00 – 3 mars, 08:00\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\nDemande · créneau non réservé"
+            },
+            {
+              "box": [
+                46,
+                290.0625,
+                298,
+                86.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "8 mars, 08:00 – 9 mars, 08:00\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\nCréneau occupé par la location Acceptée · paiement attendu"
+            },
+            {
+              "box": [
+                46,
+                380.078125,
+                298,
+                86.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "11 mars, 08:00 – 12 mars, 08:00\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\nCréneau occupé par la location Réservation confirmée"
+            },
+            {
+              "box": [
+                46,
+                470.09375,
+                298,
+                86.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "14 mars, 08:00 – 15 mars, 08:00\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\nCréneau occupé par la location Location en cours"
+            },
+            {
+              "box": [
+                46,
+                560.109375,
+                298,
+                86.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "17 mars, 08:00 – 18 mars, 08:00\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\nCréneau occupé par la location Retour déclaré"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                980.125,
+                290,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier-formulaire",
+        "width": 390,
+        "height": 844,
+        "scrollY": 3216,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                17,
+                -2696.59375,
+                356,
+                56
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                95,
+                -499.875,
+                200,
+                50
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                46,
+                -396.9375,
+                298,
+                58
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "2 mars, 08:00 – 3 mars, 08:00\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\nDemande · créneau non réservé"
+            },
+            {
+              "box": [
+                46,
+                -334.9375,
+                298,
+                86.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "8 mars, 08:00 – 9 mars, 08:00\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\nCréneau occupé par la location Acceptée · paiement attendu"
+            },
+            {
+              "box": [
+                46,
+                -244.921875,
+                298,
+                86.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "11 mars, 08:00 – 12 mars, 08:00\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\nCréneau occupé par la location Réservation confirmée"
+            },
+            {
+              "box": [
+                46,
+                -154.90625,
+                298,
+                86.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "14 mars, 08:00 – 15 mars, 08:00\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\nCréneau occupé par la location Location en cours"
+            },
+            {
+              "box": [
+                46,
+                -64.890625,
+                298,
+                86.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "17 mars, 08:00 – 18 mars, 08:00\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\nCréneau occupé par la location Retour déclaré"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                355.125,
+                290,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier-bloque",
+        "width": 390,
+        "height": 844,
+        "scrollY": 2591,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                17,
+                -2071.59375,
+                356,
+                56
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                95,
+                125.125,
+                200,
+                50
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                46,
+                228.0625,
+                298,
+                58
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "2 mars, 08:00 – 3 mars, 08:00\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\nDemande · créneau non réservé"
+            },
+            {
+              "box": [
+                46,
+                290.0625,
+                298,
+                86.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "8 mars, 08:00 – 9 mars, 08:00\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\nCréneau occupé par la location Acceptée · paiement attendu"
+            },
+            {
+              "box": [
+                46,
+                380.078125,
+                298,
+                86.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "11 mars, 08:00 – 12 mars, 08:00\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\nCréneau occupé par la location Réservation confirmée"
+            },
+            {
+              "box": [
+                46,
+                470.09375,
+                298,
+                86.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "14 mars, 08:00 – 15 mars, 08:00\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\nCréneau occupé par la location Location en cours"
+            },
+            {
+              "box": [
+                46,
+                560.109375,
+                298,
+                86.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "17 mars, 08:00 – 18 mars, 08:00\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\nCréneau occupé par la location Retour déclaré"
+            },
+            {
+              "box": [
+                46,
+                650.125,
+                298,
+                100
+              ],
+              "within": true,
+              "hit": false,
+              "href": null,
+              "text": "25 mars, 09:00 – 26 mars, 09:00\nDu 25 mars 2027, 09:00 au 26 mars 2027, 09:00\nIndisponible · blocage manuel\nLibérer"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                50,
+                1084.125,
+                290,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "demandes",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [
+            {
+              "box": [
+                33,
+                634.875,
+                324,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/rental/audit-LP-009?ownerTab=requested",
+              "text": "Examiner la demande"
+            }
+          ],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "demandes-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "revenus",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "revenus-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "reputation",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": [
+            {
+              "box": [
+                33,
+                458.828125,
+                324,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Répondre à cet avis"
+            }
+          ]
+        }
+      },
+      {
+        "name": "reputation-reponse",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": [
+            {
+              "box": [
+                33,
+                586.765625,
+                324,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Modifier ma réponse"
+            }
+          ]
+        }
+      },
+      {
+        "name": "reputation-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottom": null,
+        "limit": 844,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "introduction",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                176,
+                403.9375,
+                231.390625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/login?next=/owner/start",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                145,
+                790.953125,
+                336.65625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "activation",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                176,
+                403.9375,
+                231.390625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#activate",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                145,
+                790.953125,
+                336.65625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "activation-formulaire",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 500,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                176,
+                -96.0625,
+                231.390625,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#activate",
+              "text": "Commencer mon parcours"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                145,
+                290.953125,
+                336.65625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "active",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [
+            {
+              "box": [
+                176,
+                403.9375,
+                270.28125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner",
+              "text": "Ouvrir mon espace propriétaire"
+            }
+          ],
+          "#estimate button": [
+            {
+              "box": [
+                145,
+                790.953125,
+                336.65625,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Calculer"
+            }
+          ],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "tableau",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [
+            {
+              "box": [
+                120,
+                265.875,
+                394.65625,
+                101.953125
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/requests?tab=requested",
+              "text": "1\nDemandes à traiter"
+            },
+            {
+              "box": [
+                522.65625,
+                265.875,
+                394.671875,
+                101.953125
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles",
+              "text": "1\nVéhicules"
+            },
+            {
+              "box": [
+                925.328125,
+                265.875,
+                394.65625,
+                101.953125
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/new?step=5",
+              "text": "1\nBrouillon à reprendre"
+            }
+          ],
+          ".owner-priority a": [
+            {
+              "box": [
+                136,
+                503.78125,
+                197.828125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/rental/audit-LP-009?ownerTab=requested",
+              "text": "Examiner la demande"
+            }
+          ],
+          ".owner-draft-card a": [
+            {
+              "box": [
+                949,
+                512.78125,
+                205.078125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/new?step=5",
+              "text": "Reprendre le brouillon"
+            }
+          ],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                725.46875,
+                676.21875,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/audit-v02-1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                725.46875,
+                736.21875,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/audit-v02-1#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                145,
+                760.734375,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                318.53125,
+                760.734375,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                550.328125,
+                592.515625,
+                182.296875,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/assets/v32/credits.html#photo-11",
+              "text": "Crédit de la photo de modèle"
+            },
+            {
+              "box": [
+                550.328125,
+                775.390625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v2",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                723.859375,
+                775.390625,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v2#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                955.65625,
+                592.53125,
+                182.296875,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/assets/v32/credits.html#photo-4",
+              "text": "Crédit de la photo de modèle"
+            },
+            {
+              "box": [
+                955.65625,
+                775.40625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v3",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                1129.1875,
+                775.40625,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v3#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                145,
+                1233.921875,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v4",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                318.53125,
+                1233.921875,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v4#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                550.328125,
+                1233.921875,
+                161.53125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v6",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                723.859375,
+                1233.921875,
+                120.9375,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": "/owner/vehicles/v6#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-mixte",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 563,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                145,
+                197.734375,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                318.53125,
+                197.734375,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v1#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                550.328125,
+                29.515625,
+                182.296875,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/assets/v32/credits.html#photo-11",
+              "text": "Crédit de la photo de modèle"
+            },
+            {
+              "box": [
+                550.328125,
+                212.390625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v2",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                723.859375,
+                212.390625,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v2#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                955.65625,
+                29.53125,
+                182.296875,
+                44
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/assets/v32/credits.html#photo-4",
+              "text": "Crédit de la photo de modèle"
+            },
+            {
+              "box": [
+                955.65625,
+                212.40625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v3",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                1129.1875,
+                212.40625,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v3#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                145,
+                670.921875,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v4",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                318.53125,
+                670.921875,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v4#owner-calendar",
+              "text": "Voir le calendrier"
+            },
+            {
+              "box": [
+                550.328125,
+                670.921875,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                723.859375,
+                670.921875,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-filtre",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [
+            {
+              "box": [
+                145,
+                731.390625,
+                161.53125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6?status=pending",
+              "text": "Gérer le véhicule"
+            },
+            {
+              "box": [
+                318.53125,
+                731.390625,
+                120.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/v6?status=pending#owner-calendar",
+              "text": "Voir le calendrier"
+            }
+          ],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "parc-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [
+            {
+              "box": [
+                148,
+                745.6875,
+                205.078125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/owner/vehicles/new?step=1",
+              "text": "Reprendre le brouillon"
+            }
+          ],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2026-11",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                712.203125,
+                231.59375,
+                74
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                1819.109375,
+                244,
+                50
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                2092.109375,
+                179.125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion-audit",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                712.203125,
+                231.59375,
+                74
+              ],
+              "within": true,
+              "hit": true,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                1739.109375,
+                244,
+                50
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                158,
+                2190.0625,
+                800,
+                58
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "2 mars, 08:00 – 3 mars, 08:00\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\nDemande · créneau non réservé"
+            },
+            {
+              "box": [
+                158,
+                2252.0625,
+                800,
+                65.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "8 mars, 08:00 – 9 mars, 08:00\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\nCréneau occupé par la location Acceptée · paiement attendu"
+            },
+            {
+              "box": [
+                158,
+                2321.078125,
+                800,
+                65.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "11 mars, 08:00 – 12 mars, 08:00\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\nCréneau occupé par la location Réservation confirmée"
+            },
+            {
+              "box": [
+                158,
+                2390.09375,
+                800,
+                65.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "14 mars, 08:00 – 15 mars, 08:00\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\nCréneau occupé par la location Location en cours"
+            },
+            {
+              "box": [
+                158,
+                2459.109375,
+                800,
+                65.015625
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "17 mars, 08:00 – 18 mars, 08:00\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\nCréneau occupé par la location Retour déclaré"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                2012.109375,
+                179.125,
+                48
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "gestion-refus",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 1606,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                -893.796875,
+                231.59375,
+                74
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                133.109375,
+                244,
+                50
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                158,
+                584.0625,
+                800,
+                58
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "2 mars, 08:00 – 3 mars, 08:00\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\nDemande · créneau non réservé"
+            },
+            {
+              "box": [
+                158,
+                646.0625,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "8 mars, 08:00 – 9 mars, 08:00\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\nCréneau occupé par la location Acceptée · paiement attendu"
+            },
+            {
+              "box": [
+                158,
+                715.078125,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "11 mars, 08:00 – 12 mars, 08:00\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\nCréneau occupé par la location Réservation confirmée"
+            },
+            {
+              "box": [
+                158,
+                784.09375,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "14 mars, 08:00 – 15 mars, 08:00\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\nCréneau occupé par la location Location en cours"
+            },
+            {
+              "box": [
+                158,
+                853.109375,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "17 mars, 08:00 – 18 mars, 08:00\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\nCréneau occupé par la location Retour déclaré"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                406.109375,
+                179.125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier-formulaire",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 1715,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                -1002.796875,
+                231.59375,
+                74
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                24.109375,
+                244,
+                50
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                158,
+                475.0625,
+                800,
+                58
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "2 mars, 08:00 – 3 mars, 08:00\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\nDemande · créneau non réservé"
+            },
+            {
+              "box": [
+                158,
+                537.0625,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "8 mars, 08:00 – 9 mars, 08:00\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\nCréneau occupé par la location Acceptée · paiement attendu"
+            },
+            {
+              "box": [
+                158,
+                606.078125,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "11 mars, 08:00 – 12 mars, 08:00\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\nCréneau occupé par la location Réservation confirmée"
+            },
+            {
+              "box": [
+                158,
+                675.09375,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "14 mars, 08:00 – 15 mars, 08:00\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\nCréneau occupé par la location Location en cours"
+            },
+            {
+              "box": [
+                158,
+                744.109375,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "17 mars, 08:00 – 18 mars, 08:00\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\nCréneau occupé par la location Retour déclaré"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                297.109375,
+                179.125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "calendrier-bloque",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 1606,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "month": "2027-03",
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [
+            {
+              "box": [
+                120,
+                -893.796875,
+                231.59375,
+                74
+              ],
+              "within": false,
+              "hit": false,
+              "href": "#owner-calendar",
+              "text": "Calendrier"
+            }
+          ],
+          "#owner-month": [
+            {
+              "box": [
+                207,
+                133.109375,
+                244,
+                50
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": ""
+            }
+          ],
+          ".owner-calendar-list article": [
+            {
+              "box": [
+                158,
+                584.0625,
+                800,
+                58
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "2 mars, 08:00 – 3 mars, 08:00\nDu 2 mars 2027, 08:00 au 3 mars 2027, 08:00\nDemande · créneau non réservé"
+            },
+            {
+              "box": [
+                158,
+                646.0625,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "8 mars, 08:00 – 9 mars, 08:00\nDu 8 mars 2027, 08:00 au 9 mars 2027, 08:00\nCréneau occupé par la location Acceptée · paiement attendu"
+            },
+            {
+              "box": [
+                158,
+                715.078125,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "11 mars, 08:00 – 12 mars, 08:00\nDu 11 mars 2027, 08:00 au 12 mars 2027, 08:00\nCréneau occupé par la location Réservation confirmée"
+            },
+            {
+              "box": [
+                158,
+                784.09375,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "14 mars, 08:00 – 15 mars, 08:00\nDu 14 mars 2027, 08:00 au 15 mars 2027, 08:00\nCréneau occupé par la location Location en cours"
+            },
+            {
+              "box": [
+                158,
+                853.109375,
+                800,
+                65.015625
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "17 mars, 08:00 – 18 mars, 08:00\nDu 17 mars 2027, 08:00 au 18 mars 2027, 08:00\nCréneau occupé par la location Retour déclaré"
+            },
+            {
+              "box": [
+                158,
+                922.125,
+                800,
+                64
+              ],
+              "within": false,
+              "hit": false,
+              "href": null,
+              "text": "25 mars, 09:00 – 26 mars, 09:00\nDu 25 mars 2027, 09:00 au 26 mars 2027, 09:00\nIndisponible · blocage manuel\nLibérer"
+            }
+          ],
+          "#block-dates button": [
+            {
+              "box": [
+                1012,
+                406.109375,
+                179.125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Bloquer ce créneau"
+            }
+          ],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "demandes",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [
+            {
+              "box": [
+                1097.171875,
+                436.859375,
+                197.828125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": "/rental/audit-LP-009?ownerTab=requested",
+              "text": "Examiner la demande"
+            }
+          ],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "demandes-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "revenus",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "revenus-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      },
+      {
+        "name": "reputation",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": [
+            {
+              "box": [
+                145,
+                458.828125,
+                181.9375,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Répondre à cet avis"
+            }
+          ]
+        }
+      },
+      {
+        "name": "reputation-reponse",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": [
+            {
+              "box": [
+                145,
+                562.765625,
+                189.8125,
+                48
+              ],
+              "within": true,
+              "hit": true,
+              "href": null,
+              "text": "Modifier ma réponse"
+            }
+          ]
+        }
+      },
+      {
+        "name": "reputation-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottom": null,
+        "limit": 960,
+        "elements": {
+          ".owner-intro-copy a": [],
+          "#estimate button": [],
+          ".owner-counts > a": [],
+          ".owner-priority a": [],
+          ".owner-draft-card a": [],
+          ".owner-vehicle-row a": [],
+          ".owner-shortcuts a[href=\"#owner-calendar\"]": [],
+          "#owner-month": [],
+          ".owner-calendar-list article": [],
+          "#block-dates button": [],
+          ".owner-request a": [],
+          "[data-reply]": []
+        }
+      }
+    ]
+  }
+}

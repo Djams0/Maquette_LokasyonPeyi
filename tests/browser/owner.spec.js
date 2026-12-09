@@ -1,5 +1,6 @@
 import {test,expect} from '@playwright/test';import {spawn} from 'node:child_process';
 import {createApi} from '../../api/server.mjs';import {seed} from '../../api/seed.mjs';
+import {auditFixture} from '../../api/audit-fixture.mjs';
 import {request,transition} from '../../api/modules/rentals.mjs';import {criteria} from '../../api/modules/documents.mjs';
 let target,client,admin,children=[];
 const complete=step=>({name:'Citadine de recette fictive',plate:'DEMO-008',year:2022,city:'Le Gosier',category:'Citadine',gearbox:'Manuelle',fuel:'Essence',seats:5,equipment:['Bluetooth'],photos:5,documents:true,safety:true,pets:false,price:32,description:'Présentation fictive de recette sans données réelles.',start:'2027-07-01T09:00',end:'2027-12-01T09:00',step});
@@ -101,7 +102,7 @@ for(const width of [320,375,390,430,768,1024,1280,1440])test(`Propriétaire: par
   for(const path of ['/owner','/owner/vehicles','/owner/vehicles/v1','/owner/vehicles/new?step=5','/owner/revenue','/owner/reputation']){await page.goto(client+path);await expect(page.locator('#main h1')).toBeVisible();await page.evaluate(()=>document.fonts.ready);expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);}
 });
 test('Propriétaire: accès croisé refusé, parc vide, refus de publication et étape invalide',async({page})=>{
-  await open(page,'/owner/vehicles/v1','other');await expect(page.locator('#main')).toContainText('introuvable dans votre espace');const crossed=await page.request.post(client+'/api/v1/owner/vehicles/v1/edit',{data:{name:'Croisé',description:'Description fictive interdite.',price:32}});expect(crossed.status()).toBe(403);
+  await open(page,'/owner/vehicles/v1','other');await expect(page.locator('#main h1')).toHaveText('Accès non autorisé');await expect(page.locator('#main')).toContainText('introuvable dans votre espace');const crossed=await page.request.post(client+'/api/v1/owner/vehicles/v1/edit',{data:{name:'Croisé',description:'Description fictive interdite.',price:32}});expect(crossed.status()).toBe(403);
   target.store.db.vehicles=target.store.db.vehicles.filter(v=>v.ownerId!=='owner');await open(page,'/owner/vehicles');await expect(page.locator('#main')).toContainText('Aucun véhicule');await page.goto(client+'/owner/vehicles/new?step=99');await expect(page.locator('#main')).toContainText('Étape demandée invalide');
 });
 
@@ -179,10 +180,44 @@ test('Espace propriétaire: filtre du parc, identité de la photo et retour à l
   const selected = page.getByRole('link',{name:'En pause',exact:true});
   await expect(selected).toHaveAttribute('aria-current','page');
   await page.setViewportSize({width:320,height:844});
-  await expect(selected).toBeHidden();
-  await page.locator('#fleet-filters summary').press('Enter');
   await expect(selected).toBeVisible();
+  const secondary = page.getByRole('link',{name:'À corriger',exact:true});
+  await expect(secondary).toBeHidden();
+  await page.locator('#fleet-filters summary').press('Enter');
+  await expect(secondary).toBeVisible();
   await expect(selected).toHaveAttribute('aria-current','page');
+});
+
+test('OWN-02 : trois compteurs et les deux actions accessibles au premier écran à 390 × 844',async({page})=>{
+  target.store.transact(db=>Object.assign(db,auditFixture()));
+  await page.setViewportSize({width:390,height:844});
+  await persona(page,'audit-o02');
+  const saved = await page.request.post(client+'/api/v1/owner/draft',{data:complete(5)});
+  expect(saved.ok()).toBe(true);
+  await page.goto(client+'/owner');
+  const exam = page.getByRole('link',{name:'Examiner la demande',exact:true});
+  const resume = page.getByRole('link',{name:'Reprendre le brouillon',exact:true});
+  await expect(exam).toHaveAttribute('href','/rental/audit-LP-009?ownerTab=requested');
+  await expect(resume).toHaveAttribute('href','/owner/vehicles/new?step=5');
+  const view = await page.evaluate(async () => {
+    await document.fonts.ready;
+    await Promise.all([...document.querySelectorAll('.owner-dashboard-fleet img')].map(img=>img.decode()));
+    const counters = [...document.querySelectorAll('.owner-counts > a')].map(el=>el.getBoundingClientRect().y);
+    const barTop = document.querySelector('.bottom-nav').getBoundingClientRect().top;
+    const actions = [...document.querySelectorAll('.owner-priority a, .owner-draft-card a')].map(el=>{
+      const {x,y,width,height,bottom}=el.getBoundingClientRect();
+      const hits = [[.1,.15],[.5,.5],[.9,.85]].every(([px,py])=>
+        el.contains(document.elementFromPoint(x+px*width,y+py*height)));
+      return {y,bottom,hits};
+    });
+    return {counters,barTop,actions,scrollY};
+  });
+  expect(view.scrollY).toBe(0);
+  expect(view.counters).toHaveLength(3);
+  expect(new Set(view.counters).size).toBe(1);
+  expect(view.actions).toHaveLength(2);
+  expect(view.actions[0].y).toBeLessThan(view.actions[1].y);
+  expect(view.actions.every(action=>action.hits && action.bottom<=view.barTop)).toBe(true);
 });
 
 test('Espace propriétaire: pause, remise en ligne, retrait refusé puis autorisé',async({page})=>{
@@ -231,7 +266,14 @@ test('Espace propriétaire: un calendrier conserve les bornes locales entre deux
   await expect(cell('2027-10-01')).toHaveAttribute('aria-label',/Demande · créneau non réservé/);
   await expect(cell('2027-10-02')).toHaveAttribute('aria-label','2027-10-02');
   await expect(cell('2027-10-03')).toHaveAttribute('aria-label',/blocage manuel/);
+  await page.setViewportSize({width:390,height:844});
+  await expect(page.getByLabel('Mois à consulter',{exact:true})).toBeVisible();
+  await expect(page.locator('.owner-period:visible')).toHaveCount(2);
+  await page.getByRole('button',{name:'Mois précédent',exact:true}).press('Enter');
+  await expect(page.locator('.owner-period:visible')).toHaveCount(1);
+  await page.getByRole('button',{name:'Mois suivant',exact:true}).press('Enter');
   transition(db,db.users.find(u=>u.id==='owner'),r,'accept',{});
+  await page.setViewportSize({width:1440,height:960});
   await page.reload();
   await expect(page.getByLabel('Mois à consulter',{exact:true})).toHaveValue('2027-10');
   await expect(cell('2027-10-01')).toHaveAttribute('aria-label',/Créneau occupé/);
