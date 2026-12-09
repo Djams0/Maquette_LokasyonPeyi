@@ -47,7 +47,7 @@ test('Propriétaire: compte distinct et changement de session ne transmettent au
 test('Propriétaire: changement de contenu comparé, reprise guidée et réapplication des seuls champs locaux',async({page,browser})=>{
   target.store.db.drafts.owner=complete(7);await open(page);await page.getByLabel('Présentation et règles du véhicule',{exact:true}).fill('Nouvelle description fictive locale uniquement.');const calls=writes(page,'/owner/draft');
   const second=await browser.newContext();try{await second.request.post(client+'/api/v1/session',{data:{persona:'owner'}});const changed=await second.request.post(client+'/api/v1/owner/draft',{data:{...complete(5),price:99}});expect(changed.ok()).toBe(true);}finally{await second.close();}
-  await page.getByRole('button',{name:'Sauvegarder et quitter',exact:true}).click();await expect(page.locator('#draft-conflict')).toContainText('modifié depuis votre lecture');expect(calls).toHaveLength(0);expect(target.store.db.drafts.owner.price).toBe(99);
+  await page.getByRole('button',{name:'Sauvegarder et quitter',exact:true}).click();await expect(page.locator('#draft-conflict')).toContainText('La sauvegarde est suspendue jusqu’à votre choix.');expect(calls).toHaveLength(0);expect(target.store.db.drafts.owner.price).toBe(99);
   await expect(page.locator('#draft-conflict h2')).toBeFocused();
   await expect(page.locator('#draft-conflict').getByRole('heading',{name:'Prix journalier fictif',exact:true})).toBeVisible();
   await expect(page.locator('#draft-conflict')).toContainText(/99\s*€/);
