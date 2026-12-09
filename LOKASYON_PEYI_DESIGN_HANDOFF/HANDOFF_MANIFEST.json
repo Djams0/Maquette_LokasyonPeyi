@@ -1745,8 +1745,8 @@
     },
     {
       "path": "09_IMPLEMENTATION/PROGRESS_TRACKER.md",
-      "bytes": 15899,
-      "sha256": "14207ea6a7c6a978ad7b812ba34c3ff7cdde60aa2cb13854ef3a1837e0630e7e"
+      "bytes": 16306,
+      "sha256": "c2723e564d1156986dcd3550a4fed7ad9c9ee329beb3906e943384d041103c7f"
     },
     {
       "path": "09_IMPLEMENTATION/PR_STRATEGY.md",
@@ -1770,8 +1770,8 @@
     },
     {
       "path": "CODEX_START_HERE.md",
-      "bytes": 1836,
-      "sha256": "bd0138b07c7d05be14871b243141864a569e31090d85dfbe1a63e79c596aa3f8"
+      "bytes": 2035,
+      "sha256": "c2c4b5ff7fa2275b258835c4ef1d313f50c6c02d9e6d51f139b80a639ffd92e0"
     },
     {
       "path": "INSTALLATION.md",

@@ -181,7 +181,9 @@ OK · visual-qa.spec.js · Recette visuelle: Nunito pour les titres opérationne
 OK · visual-qa.spec.js · Recette V3.2 à 1280 px: recherche et fiche utilisables au clavier
 OK · visual-qa.spec.js · Recette finale : action avant les photos, retour daté et accès par participant
 
-Vérificateurs du handoff
+Synchronisation documentaire de main `dbb0ded` (PR #47). Aucun écart sur les fichiers d’exécution, les assets, les tests et la CI entre les deux bases.
+
+Vérificateurs du handoff après synchronisation
 python tools/verify_v32.py
 OK correction V3.2 · 9 prompts · 33 routes · 40 critères · 80 lignes de recette.
 OK · 364 fichiers, 978 liens, 16 photos, 32 fichiers photo, 10 prompts.
