@@ -133,6 +133,10 @@ test('Dossiers : vide, contexte inaccessible, 422, puis reprise sous le bon comp
   await expect(page.locator('#main')).toContainText('Le motif indiqué dans le lien est inconnu.');
   await expect(page.locator('#main')).toContainText('La location indiquée dans le lien est indisponible');
   await expect(page.getByLabel('Location concernée')).toHaveValue('');
+  const forbidden = await page.request.post(client+'/api/v1/cases',{
+    data:{kind:'Assistance',rentalId:rental.id,summary:'Une location inaccessible dans cette recette.'},
+  });
+  expect(forbidden.status()).toBe(403);
   await page.getByLabel('Décrivez les faits fictifs').fill('           ');
   await page.getByRole('button',{name:'Ouvrir un dossier fictif'}).click();
   await expect(page.locator('.form-error')).not.toBeEmpty();
@@ -203,13 +207,23 @@ test('Avis : bon rôle, deux notes, réponse perdue et avis unique en modératio
   await expect(page.getByRole('heading',{name:'Avis indisponible'})).toBeVisible();
   await expect(page.locator('#review-form')).toHaveCount(0);
   await open(page,'/review/support-demo');
-  await page.getByLabel('Le véhicule',{exact:true}).selectOption('4');
-  await page.getByLabel('Le propriétaire',{exact:true}).selectOption('3');
+  const vehicle = page.getByRole('group',{name:'Note du véhicule',exact:true});
+  const owner = page.getByRole('group',{name:'Note du propriétaire',exact:true});
+  await vehicle.getByRole('radio',{name:'5 sur 5',exact:true}).focus();
+  await page.keyboard.press('ArrowLeft');
+  await expect(vehicle.getByRole('radio',{name:'4 sur 5',exact:true})).toBeChecked();
+  await page.keyboard.press('Tab');
+  await expect(owner.getByRole('radio',{name:'5 sur 5',exact:true})).toBeFocused();
+  await page.keyboard.press('ArrowLeft');
+  await page.keyboard.press('ArrowLeft');
+  await expect(owner.getByRole('radio',{name:'3 sur 5',exact:true})).toBeChecked();
   await page.getByLabel('Votre avis public').fill('Échange fictif, commentaires de recette.');
   const {calls,registered} = interceptWrites(page,'/rentals/support-demo/review','after');
   await registered;
-  await page.getByRole('button',{name:'Envoyer mon avis'}).click();
+  await page.getByRole('button',{name:'Envoyer pour modération'}).click();
   await expect(page.locator('.form-error')).toBeFocused();
+  await expect(vehicle.getByRole('radio',{name:'4 sur 5',exact:true})).toBeChecked();
+  await expect(owner.getByRole('radio',{name:'3 sur 5',exact:true})).toBeChecked();
   await page.getByRole('button',{name:'Vérifier l’envoi'}).click();
   await expect(page).toHaveURL(/\/rental\/support-demo$/);
   expect(calls).toHaveLength(2);

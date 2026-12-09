@@ -1,0 +1,2262 @@
+{
+  "avant": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "faq",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              31,
+              320.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#faq-list summary": {
+            "box": [
+              17,
+              412.890625,
+              356,
+              72
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              31,
+              1410.828125,
+              199.125,
+              48
+            ],
+            "within": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "name": "faq-caution",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              31,
+              320.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              31,
+              704.828125,
+              199.125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              31,
+              320.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              31,
+              542.828125,
+              199.125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-connecte",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              31,
+              320.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#faq-list summary": {
+            "box": [
+              17,
+              412.890625,
+              356,
+              72
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              31,
+              1410.828125,
+              199.125,
+              48
+            ],
+            "within": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "name": "assistance",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              31,
+              326.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              31,
+              414.90625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              31,
+              502.921875,
+              328,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              31,
+              670.921875,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "assistance-visiteur",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "nouveau",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              31,
+              326.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              31,
+              414.90625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              31,
+              502.921875,
+              328,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              31,
+              670.921875,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "nouveau-location",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              31,
+              326.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              31,
+              414.90625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              31,
+              502.921875,
+              328,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              31,
+              670.921875,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossiers",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#main a[href=\"/cases/new\"]": {
+            "box": [
+              16,
+              536.828125,
+              358,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossiers-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#main a[href=\"/cases/new\"]": {
+            "box": [
+              16,
+              493.8125,
+              358,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              31,
+              836.75,
+              328,
+              96
+            ],
+            "within": false,
+            "hit": false
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              31,
+              944.75,
+              328,
+              48
+            ],
+            "within": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "name": "dossier-reponse",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              31,
+              945.75,
+              328,
+              96
+            ],
+            "within": false,
+            "hit": false
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              31,
+              1053.75,
+              328,
+              48
+            ],
+            "within": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "name": "dossier-participant",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              31,
+              836.75,
+              328,
+              96
+            ],
+            "within": false,
+            "hit": false
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              31,
+              944.75,
+              328,
+              48
+            ],
+            "within": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "name": "dossier-refuse",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "avis",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "avis-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "avis-deja",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "notation",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#review-form textarea": {
+            "box": [
+              31,
+              510.921875,
+              328,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#review-form button[type=\"submit\"]": {
+            "box": [
+              31,
+              678.921875,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "notation-confirmee",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "notation-moderation",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "recu",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#print": {
+            "box": [
+              16,
+              849.9375,
+              358,
+              48
+            ],
+            "within": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "name": "recu-proprietaire",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#print": {
+            "box": [
+              16,
+              849.9375,
+              358,
+              48
+            ],
+            "within": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "name": "recu-refuse",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "faq",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              169,
+              318.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#faq-list summary": {
+            "box": [
+              145,
+              420.890625,
+              755.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              942.328125,
+              330.8125,
+              199.125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-caution",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              169,
+              318.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              942.328125,
+              330.8125,
+              199.125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              169,
+              318.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              942.328125,
+              330.8125,
+              199.125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-connecte",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              169,
+              318.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#faq-list summary": {
+            "box": [
+              145,
+              420.890625,
+              755.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              942.328125,
+              330.8125,
+              199.125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "assistance",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              169,
+              334.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              169,
+              422.90625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              169,
+              510.921875,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              169,
+              654.921875,
+              204.21875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "assistance-visiteur",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "nouveau",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              169,
+              334.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              169,
+              422.90625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              169,
+              510.921875,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              169,
+              654.921875,
+              204.21875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "nouveau-location",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              169,
+              334.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              169,
+              422.90625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              169,
+              510.921875,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              169,
+              654.921875,
+              204.21875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossiers",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#main a[href=\"/cases/new\"]": {
+            "box": [
+              144,
+              515.828125,
+              164.671875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossiers-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#main a[href=\"/cases/new\"]": {
+            "box": [
+              144,
+              561.8125,
+              164.671875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              169,
+              767.734375,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              169,
+              875.734375,
+              172.921875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier-reponse",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              169,
+              852.734375,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              169,
+              960.734375,
+              172.921875,
+              48
+            ],
+            "within": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "name": "dossier-participant",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              169,
+              767.734375,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              169,
+              875.734375,
+              172.921875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier-refuse",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "avis",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "avis-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "avis-deja",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "notation",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#review-form textarea": {
+            "box": [
+              169,
+              454.90625,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#review-form button[type=\"submit\"]": {
+            "box": [
+              169,
+              598.90625,
+              166.078125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "notation-confirmee",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "notation-moderation",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "recu",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#print": {
+            "box": [
+              368,
+              860.921875,
+              260.5625,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "recu-proprietaire",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#print": {
+            "box": [
+              368,
+              860.921875,
+              260.5625,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "recu-refuse",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      }
+    ]
+  },
+  "apres": {
+    "browser": "141.0.7390.37",
+    "fixedTime": "2026-11-21T16:00:00Z",
+    "results": [
+      {
+        "name": "faq",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              16,
+              277.890625,
+              358,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#faq-list summary": {
+            "box": [
+              17,
+              338.890625,
+              356,
+              44
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              16,
+              740.890625,
+              155.46875,
+              44
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-caution",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              16,
+              277.890625,
+              358,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              16,
+              543.890625,
+              155.46875,
+              44
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              16,
+              277.890625,
+              358,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              16,
+              385.890625,
+              155.46875,
+              44
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-connecte",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              16,
+              277.890625,
+              358,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#faq-list summary": {
+            "box": [
+              17,
+              338.890625,
+              356,
+              44
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              16,
+              740.890625,
+              155.46875,
+              44
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "assistance",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              31,
+              272.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              31,
+              360.90625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              31,
+              448.921875,
+              328,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              31,
+              610.921875,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "assistance-visiteur",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "nouveau",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              31,
+              272.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              31,
+              360.90625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              31,
+              448.921875,
+              328,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              31,
+              610.921875,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "nouveau-location",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              31,
+              272.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              31,
+              360.90625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              31,
+              448.921875,
+              328,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              31,
+              610.921875,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossiers",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#main a[href=\"/cases/new\"]": {
+            "box": [
+              16,
+              452.828125,
+              358,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossiers-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#main a[href=\"/cases/new\"]": {
+            "box": [
+              112.65625,
+              408.8125,
+              164.671875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              31,
+              667.90625,
+              328,
+              72
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              31,
+              751.90625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier-reponse",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              31,
+              772.90625,
+              328,
+              72
+            ],
+            "within": false,
+            "hit": true
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              31,
+              856.90625,
+              328,
+              48
+            ],
+            "within": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "name": "dossier-participant",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              31,
+              667.90625,
+              328,
+              72
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              31,
+              751.90625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier-refuse",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "avis",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "avis-vide",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "avis-deja",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "notation",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#review-form textarea": {
+            "box": [
+              31,
+              448.890625,
+              328,
+              72
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#review-form button[type=\"submit\"]": {
+            "box": [
+              31,
+              565.890625,
+              328,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "notation-confirmee",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "notation-moderation",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "recu",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#print": {
+            "box": [
+              33,
+              638.921875,
+              324,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "recu-proprietaire",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {
+          "#print": {
+            "box": [
+              33,
+              638.921875,
+              324,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "recu-refuse",
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollWidth": 390,
+        "bottomBarY": 844,
+        "controls": {}
+      },
+      {
+        "name": "faq",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              256,
+              265.890625,
+              448,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#faq-list summary": {
+            "box": [
+              257,
+              326.890625,
+              926,
+              44
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              256,
+              665.890625,
+              155.46875,
+              44
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-caution",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              256,
+              265.890625,
+              448,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              256,
+              483.890625,
+              155.46875,
+              44
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              256,
+              265.890625,
+              448,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              256,
+              373.890625,
+              155.46875,
+              44
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "faq-connecte",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#faq-search": {
+            "box": [
+              256,
+              265.890625,
+              448,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#faq-list summary": {
+            "box": [
+              257,
+              326.890625,
+              926,
+              44
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#main a[href=\"/assistance\"]": {
+            "box": [
+              256,
+              665.890625,
+              155.46875,
+              44
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "assistance",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              169,
+              304.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              169,
+              392.90625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              169,
+              480.921875,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              169,
+              621.921875,
+              204.21875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "assistance-visiteur",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "nouveau",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              169,
+              304.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              169,
+              392.90625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              169,
+              480.921875,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              169,
+              621.921875,
+              204.21875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "nouveau-location",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-create select[name=\"kind\"]": {
+            "box": [
+              169,
+              304.890625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create select[name=\"rentalId\"]": {
+            "box": [
+              169,
+              392.90625,
+              707.328125,
+              48
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create textarea": {
+            "box": [
+              169,
+              480.921875,
+              707.328125,
+              96
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-create button[type=\"submit\"]": {
+            "box": [
+              169,
+              621.921875,
+              204.21875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossiers",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#main a[href=\"/cases/new\"]": {
+            "box": [
+              256,
+              484.828125,
+              164.671875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossiers-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#main a[href=\"/cases/new\"]": {
+            "box": [
+              637.65625,
+              448.8125,
+              164.671875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              169,
+              631.890625,
+              707.328125,
+              72
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              169,
+              715.890625,
+              172.921875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier-reponse",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              169,
+              712.890625,
+              707.328125,
+              72
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              169,
+              796.890625,
+              172.921875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier-participant",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#case-message textarea": {
+            "box": [
+              169,
+              631.890625,
+              707.328125,
+              72
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#case-message button[type=\"submit\"]": {
+            "box": [
+              169,
+              715.890625,
+              172.921875,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "dossier-refuse",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "avis",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "avis-vide",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "avis-deja",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "notation",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#review-form textarea": {
+            "box": [
+              409,
+              480.890625,
+              622,
+              72
+            ],
+            "within": true,
+            "hit": true
+          },
+          "#review-form button[type=\"submit\"]": {
+            "box": [
+              409,
+              597.890625,
+              226.140625,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "notation-confirmee",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "notation-moderation",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      },
+      {
+        "name": "recu",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#print": {
+            "box": [
+              401,
+              655.921875,
+              260.5625,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "recu-proprietaire",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {
+          "#print": {
+            "box": [
+              401,
+              655.921875,
+              260.5625,
+              48
+            ],
+            "within": true,
+            "hit": true
+          }
+        }
+      },
+      {
+        "name": "recu-refuse",
+        "width": 1440,
+        "height": 960,
+        "scrollY": 0,
+        "scrollWidth": 1440,
+        "bottomBarY": 960,
+        "controls": {}
+      }
+    ]
+  }
+}
