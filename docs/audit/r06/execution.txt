@@ -21,6 +21,8 @@ Clôture réelle dans le mock par audit-o02, avis unique par audit-r02 puis reje
 Reçu exporté en PDF Chromium A4, page unique, montant 31 € fictifs, mention sans valeur comptable et chrome masqué. Le bouton a déclenché window.print dans le test. Aucune impression physique exécutée.
 
 36 vues de protection par passage, avec rejeu témoin. Mesures DOM identiques dans les 72 paires.
+Capteur et comparateur du handoff sur les deux instances historiques → 23/24 paires identiques au pixel près, 24 relevés structurés concordants. Écart de 87 pixels sur le catalogue à 1024 px.
+CI initiale → 243 réussites navigateur, 1 échec Explorer et 4 profils audit réussis. L’assertion tentait d’ouvrir la question paiement avant de déplier les questions complémentaires. Rejeu ciblé après adaptation du test → 1 réussite. L’assertion d’égalité de la réponse avec l’accueil est conservée.
 
 Détail des assertions navigateur sur R06
 OK · account.spec.js · compte : connexion et inscription conservent le retour à la fiche et à la demande datée

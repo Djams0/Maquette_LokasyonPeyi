@@ -62,6 +62,8 @@ Les écarts main → R06 touchent uniquement le catalogue. Trois paires varient 
 
 PUB-01 réussit 8/8 sur chaque arbre. Le rejeu teste séparément le tiroir unique à 390 → 880 → 390 px, la valeur budget et le focus. [Résultats](execution.txt)
 
+Le capteur du handoff, rejoué sur les deux instances historiques successives et vérifié par `compare_v32.py`, donne 23/24 paires identiques au pixel près. Le catalogue à 1024 px varie de 87 pixels. Les 24 relevés structurés concordent.
+
 ## Verdict
 
 GO technique local pour la revue des 16 cases. L’impression physique reste à qualifier si elle fait partie de la décision de revue. La restauration passe par le revert du lot. R07 suit après validation et intégration de R06.
