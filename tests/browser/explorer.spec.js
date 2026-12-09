@@ -218,7 +218,10 @@ test('V3.2: les sections gardent leur ordre, les cartes du seed et les destinati
   await expect(payment.locator('p')).toBeVisible();
   const answer=await payment.locator('p').textContent();
   await faq.getByRole('link',{name:/Voir toutes les questions/}).click();
-  await page.locator('summary').filter({hasText:'Quand dois-je payer ?'}).click();
+  await expect(page).toHaveURL(client+'/faq');
+  await page.getByRole('button',{name:'Voir les autres questions',exact:true}).press('Enter');
+  await expect(page.getByRole('button',{name:'Afficher moins de questions',exact:true})).toHaveAttribute('aria-expanded','true');
+  await page.locator('summary').filter({hasText:'Quand dois-je payer ?'}).press('Enter');
   await expect(page.locator('.faq-item').filter({hasText:'Quand dois-je payer ?'}).locator('p')).toHaveText(answer);
 });
 
