@@ -1,0 +1,25 @@
+capture,pixels differents,pixels totaux,DOM identique
+protected-accueil-1024,0,921600,oui
+protected-accueil-1280,0,972800,oui
+protected-accueil-1440,0,1382400,oui
+protected-accueil-320,0,270080,oui
+protected-accueil-375,0,316500,oui
+protected-accueil-390,0,329160,oui
+protected-accueil-430,0,400760,oui
+protected-accueil-768,0,729600,oui
+protected-catalogue-1024,0,921600,oui
+protected-catalogue-1280,49,972800,oui
+protected-catalogue-1440,0,1382400,oui
+protected-catalogue-320,0,270080,oui
+protected-catalogue-375,0,316500,oui
+protected-catalogue-390,54,329160,oui
+protected-catalogue-430,0,400760,oui
+protected-catalogue-768,0,729600,oui
+protected-fiche-1024,0,921600,oui
+protected-fiche-1280,0,972800,oui
+protected-fiche-1440,0,1382400,oui
+protected-fiche-320,0,270080,oui
+protected-fiche-375,0,316500,oui
+protected-fiche-390,0,329160,oui
+protected-fiche-430,0,400760,oui
+protected-fiche-768,0,729600,oui

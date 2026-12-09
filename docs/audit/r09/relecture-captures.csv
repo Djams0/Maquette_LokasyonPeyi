@@ -1,0 +1,179 @@
+ligne,largeur,scenario,etat,pixels,amplitude,rectangle,pixels totaux
+HDR-01,390,connexion,comparé,2026,227,33 559 283 577,329160
+HDR-01,390,profil,comparé,77719,237,10 116 380 779,329160
+HDR-01,390,locations,comparé,100910,239,10 141 380 779,329160
+HDR-01,390,messages,comparé,110207,233,3 94 387 779,329160
+HDR-01,390,aujourdhui,comparé,192241,239,3 106 387 779,329160
+HDR-01,1440,connexion,comparé,31361,239,245 429 1204 597,1382400
+HDR-01,1440,profil,comparé,15887,237,114 617 942 703,1382400
+HDR-01,1440,locations,comparé,161897,239,114 170 1326 946,1382400
+HDR-01,1440,messages,comparé,139386,233,139 123 1301 533,1382400
+HDR-01,1440,aujourdhui,comparé,524221,240,107 116 1333 960,1382400
+HDR-02,390,demande,comparé,112525,255,10 154 380 844,329160
+HDR-02,390,suivi,comparé,77194,239,10 152 380 844,329160
+HDR-02,390,constat,comparé,91477,237,10 149 380 844,329160
+HDR-02,390,assistant,comparé,110563,239,3 185 387 844,329160
+HDR-02,390,outils,comparé,0,0,,329160
+HDR-02,390,atelier,comparé,0,0,,329160
+HDR-02,1440,demande,comparé,276759,237,114 234 1326 960,1382400
+HDR-02,1440,suivi,comparé,74442,233,114 595 962 960,1382400
+HDR-02,1440,constat,comparé,252199,237,114 258 1326 960,1382400
+HDR-02,1440,assistant,comparé,365614,239,120 207 1333 960,1382400
+HDR-02,1440,outils,comparé,0,0,,1382400
+HDR-02,1440,atelier,comparé,0,0,,1382400
+ACC-01,390,acc-01,comparé,0,0,,329160
+ACC-01,1440,acc-01,comparé,0,0,,1382400
+ACC-02,390,acc-02,comparé,0,0,,329160
+ACC-02,1440,acc-02,comparé,0,0,,1382400
+ACC-03,390,acc-03-renter,comparé,0,0,,329160
+ACC-03,390,acc-03-owner,comparé,0,0,,329160
+ACC-03,1440,acc-03-renter,comparé,0,0,,1382400
+ACC-03,1440,acc-03-owner,comparé,0,0,,1382400
+ACC-04,390,acc-04-pending,comparé,0,0,,329160
+ACC-04,390,acc-04-rejected,comparé,0,0,,329160
+ACC-04,390,acc-04-verified,comparé,0,0,,329160
+ACC-04,1440,acc-04-pending,comparé,0,0,,1382400
+ACC-04,1440,acc-04-rejected,comparé,0,0,,1382400
+ACC-04,1440,acc-04-verified,comparé,0,0,,1382400
+LOC-01,390,locations,comparé,0,0,,329160
+LOC-01,390,vide,comparé,0,0,,329160
+LOC-01,1440,locations,comparé,0,0,,1382400
+LOC-01,1440,vide,comparé,0,0,,1382400
+LOC-02,390,demande,comparé,0,0,,329160
+LOC-02,1440,demande,comparé,75,5,145 303 241 367,1382400
+LOC-03,390,confirme,comparé,0,0,,329160
+LOC-03,390,retour,comparé,0,0,,329160
+LOC-03,1440,confirme,comparé,0,0,,1382400
+LOC-03,1440,retour,comparé,0,0,,1382400
+LOC-04,390,accepte,comparé,0,0,,329160
+LOC-04,390,refuse,comparé,0,0,,329160
+LOC-04,1440,accepte,comparé,0,0,,1382400
+LOC-04,1440,refuse,comparé,0,0,,1382400
+CON-01,390,depart,comparé,0,0,,329160
+CON-01,390,finalise,comparé,0,0,,329160
+CON-01,390,retour,comparé,0,0,,329160
+CON-01,1440,depart,comparé,0,0,,1382400
+CON-01,1440,finalise,comparé,0,0,,1382400
+CON-01,1440,retour,comparé,0,0,,1382400
+CON-02,390,refus,comparé,0,0,,329160
+CON-02,390,reprise,comparé,0,0,,329160
+CON-02,1440,refus,comparé,0,0,,1382400
+CON-02,1440,reprise,comparé,0,0,,1382400
+MSG-01,390,boite,comparé,0,0,,329160
+MSG-01,390,vide,comparé,0,0,,329160
+MSG-01,390,filtre-vide,comparé,0,0,,329160
+MSG-01,1440,boite,comparé,0,0,,1382400
+MSG-01,1440,vide,comparé,32,1,112 16 144 55,1382400
+MSG-01,1440,filtre-vide,comparé,0,0,,1382400
+MSG-02,390,court,comparé,20,1,40 590 255 655,329160
+MSG-02,390,long,comparé,0,0,,329160
+MSG-02,390,refus,comparé,0,0,,329160
+MSG-02,390,incertain,comparé,0,0,,329160
+MSG-02,1440,court,comparé,0,0,,1382400
+MSG-02,1440,long,comparé,5,1,520 819 524 821,1382400
+MSG-02,1440,refus,comparé,0,0,,1382400
+MSG-02,1440,incertain,comparé,0,0,,1382400
+MSG-03,390,notifications,comparé,0,0,,329160
+MSG-03,390,notifications-vide,comparé,0,0,,329160
+MSG-03,390,notifications-echec,comparé,0,0,,329160
+MSG-03,390,notifications-lues,comparé,0,0,,329160
+MSG-03,1440,notifications,comparé,0,0,,1382400
+MSG-03,1440,notifications-vide,comparé,0,0,,1382400
+MSG-03,1440,notifications-echec,comparé,0,0,,1382400
+MSG-03,1440,notifications-lues,comparé,0,0,,1382400
+SUP-01,390,faq,comparé,0,0,,329160
+SUP-01,390,faq-vide,comparé,0,0,,329160
+SUP-01,390,faq-caution,comparé,0,0,,329160
+SUP-01,390,faq-connecte,comparé,0,0,,329160
+SUP-01,1440,faq,comparé,0,0,,1382400
+SUP-01,1440,faq-vide,comparé,0,0,,1382400
+SUP-01,1440,faq-caution,comparé,0,0,,1382400
+SUP-01,1440,faq-connecte,comparé,0,0,,1382400
+SUP-02,390,assistance,comparé,0,0,,329160
+SUP-02,390,assistance-visiteur,comparé,0,0,,329160
+SUP-02,1440,assistance,comparé,0,0,,1382400
+SUP-02,1440,assistance-visiteur,comparé,0,0,,1382400
+SUP-03,390,nouveau,comparé,0,0,,329160
+SUP-03,390,nouveau-location,comparé,0,0,,329160
+SUP-03,1440,nouveau,comparé,0,0,,1382400
+SUP-03,1440,nouveau-location,comparé,0,0,,1382400
+SUP-04,390,dossiers,comparé,0,0,,329160
+SUP-04,390,dossiers-vide,comparé,0,0,,329160
+SUP-04,1440,dossiers,comparé,0,0,,1382400
+SUP-04,1440,dossiers-vide,comparé,0,0,,1382400
+SUP-05,390,dossier,comparé,0,0,,329160
+SUP-05,390,dossier-refuse,comparé,0,0,,329160
+SUP-05,390,dossier-reponse,comparé,278,234,322 653 359 664,329160
+SUP-05,1440,dossier,comparé,0,0,,1382400
+SUP-05,1440,dossier-refuse,comparé,0,0,,1382400
+SUP-05,1440,dossier-reponse,comparé,276,234,839 617 876 628,1382400
+SUP-06,390,avis,comparé,0,0,,329160
+SUP-06,390,avis-vide,comparé,0,0,,329160
+SUP-06,1440,avis,comparé,0,0,,1382400
+SUP-06,1440,avis-vide,comparé,0,0,,1382400
+SUP-07,390,notation,comparé,0,0,,329160
+SUP-07,390,notation-confirmee,comparé,0,0,,329160
+SUP-07,390,notation-moderation,comparé,278,234,308 527 344 538,329160
+SUP-07,1440,notation,comparé,0,0,,1382400
+SUP-07,1440,notation-confirmee,comparé,0,0,,1382400
+SUP-07,1440,notation-moderation,comparé,278,234,558 547 594 558,1382400
+SUP-08,390,recu,comparé,0,0,,329160
+SUP-08,390,recu-refuse,comparé,0,0,,329160
+SUP-08,1440,recu,comparé,0,0,,1382400
+SUP-08,1440,recu-refuse,comparé,0,0,,1382400
+OWN-01,390,introduction,comparé,0,0,,329160
+OWN-01,390,activation,comparé,0,0,,329160
+OWN-01,390,active,comparé,0,0,,329160
+OWN-01,1440,introduction,comparé,0,0,,1382400
+OWN-01,1440,activation,comparé,0,0,,1382400
+OWN-01,1440,active,comparé,0,0,,1382400
+OWN-02,390,tableau,comparé,0,0,,329160
+OWN-02,1440,tableau,comparé,0,0,,1382400
+OWN-03,390,parc,comparé,0,0,,329160
+OWN-03,390,parc-filtre,comparé,0,0,,329160
+OWN-03,390,parc-vide,comparé,0,0,,329160
+OWN-03,1440,parc,comparé,0,0,,1382400
+OWN-03,1440,parc-filtre,comparé,0,0,,1382400
+OWN-03,1440,parc-vide,comparé,0,0,,1382400
+OWN-04,390,gestion,comparé,0,0,,329160
+OWN-04,390,gestion-audit,comparé,0,0,,329160
+OWN-04,390,gestion-refus,comparé,0,0,,329160
+OWN-04,1440,gestion,comparé,0,0,,1382400
+OWN-04,1440,gestion-audit,comparé,0,0,,1382400
+OWN-04,1440,gestion-refus,comparé,0,0,,1382400
+OWN-05,390,calendrier,comparé,0,0,,329160
+OWN-05,390,calendrier-formulaire,comparé,0,0,,329160
+OWN-05,390,calendrier-conflit,comparé,0,0,,329160
+OWN-05,390,calendrier-bloque,comparé,0,0,,329160
+OWN-05,1440,calendrier,comparé,0,0,,1382400
+OWN-05,1440,calendrier-formulaire,comparé,0,0,,1382400
+OWN-05,1440,calendrier-conflit,comparé,0,0,,1382400
+OWN-05,1440,calendrier-bloque,comparé,0,0,,1382400
+OWN-06,390,demandes,comparé,0,0,,329160
+OWN-06,390,demandes-vide,comparé,0,0,,329160
+OWN-06,1440,demandes,comparé,0,0,,1382400
+OWN-06,1440,demandes-vide,comparé,0,0,,1382400
+OWN-07,390,revenus,comparé,0,0,,329160
+OWN-07,390,revenus-vide,comparé,0,0,,329160
+OWN-07,1440,revenus,comparé,0,0,,1382400
+OWN-07,1440,revenus-vide,comparé,0,0,,1382400
+OWN-08,390,reputation,comparé,0,0,,329160
+OWN-08,390,reputation-reponse,comparé,0,0,,329160
+OWN-08,390,reputation-vide,comparé,0,0,,329160
+OWN-08,1440,reputation,comparé,0,0,,1382400
+OWN-08,1440,reputation-reponse,comparé,0,0,,1382400
+OWN-08,1440,reputation-vide,comparé,0,0,,1382400
+WIZ-01,390,photos,comparé,0,0,,329160
+WIZ-01,390,photos-groupe,comparé,0,0,,329160
+WIZ-01,390,parc-entree,comparé,0,0,,329160
+WIZ-01,1440,photos,comparé,0,0,,1382400
+WIZ-01,1440,photos-groupe,comparé,0,0,,1382400
+WIZ-01,1440,parc-entree,comparé,0,0,,1382400
+WIZ-02,390,revue,comparé,0,0,,329160
+WIZ-02,390,conflit,comparé,0,0,,329160
+WIZ-02,390,envoi-incertain,comparé,0,0,,329160
+WIZ-02,390,envoi-en-revue,comparé,0,0,,329160
+WIZ-02,1440,revue,comparé,0,0,,1382400
+WIZ-02,1440,conflit,comparé,24,1,365 660 368 947,1382400
+WIZ-02,1440,envoi-incertain,comparé,0,0,,1382400
+WIZ-02,1440,envoi-en-revue,comparé,0,0,,1382400

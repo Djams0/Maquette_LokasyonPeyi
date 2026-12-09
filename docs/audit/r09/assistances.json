@@ -1,0 +1,46 @@
+{
+  "bfcache": {
+    "persisted": false,
+    "removedPreviousIdentity": true,
+    "role": "owner"
+  },
+  "couleurs-forcees": {
+    "computed": {
+      "within": true,
+      "hit": true,
+      "focus": true,
+      "outline": "3px",
+      "forced": true,
+      "reduced": false,
+      "contrast": false
+    },
+    "tree": "- dialog \"Retirer la demande ?\":\n  - heading \"Retirer la demande ?\" [level=2]\n  - button \"Fermer\"\n  - paragraph: La demande de démonstration passe à l’état « Retirée ».\n  - button \"Annuler\"\n  - button \"Retirer la demande\"",
+    "restoredFocus": true
+  },
+  "mouvement-reduit": {
+    "computed": {
+      "within": true,
+      "hit": true,
+      "focus": true,
+      "outline": "3px",
+      "forced": false,
+      "reduced": true,
+      "contrast": false
+    },
+    "tree": "- dialog \"Retirer la demande ?\":\n  - heading \"Retirer la demande ?\" [level=2]\n  - button \"Fermer\"\n  - paragraph: La demande de démonstration passe à l’état « Retirée ».\n  - button \"Annuler\"\n  - button \"Retirer la demande\"",
+    "restoredFocus": true
+  },
+  "contraste-accru": {
+    "computed": {
+      "within": true,
+      "hit": true,
+      "focus": true,
+      "outline": "3px",
+      "forced": false,
+      "reduced": false,
+      "contrast": true
+    },
+    "tree": "- dialog \"Retirer la demande ?\":\n  - heading \"Retirer la demande ?\" [level=2]\n  - button \"Fermer\"\n  - paragraph: La demande de démonstration passe à l’état « Retirée ».\n  - button \"Annuler\"\n  - button \"Retirer la demande\"",
+    "restoredFocus": true
+  }
+}
