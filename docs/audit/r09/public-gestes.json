@@ -1,0 +1,358 @@
+{
+  "gestes-avant": [
+    {
+      "label": "fiche-v3-datee",
+      "path": "/vehicle/v3?from=2027-06-10&until=2027-06-14&sort=price&view=map",
+      "scrollY": 0,
+      "scrollWidth": 390,
+      "width": 390,
+      "height": 844,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Demander la location",
+          "box": [
+            35.71875,
+            1483.265625,
+            318.546875,
+            48
+          ],
+          "within": false,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "label": "galerie-v3",
+      "path": "/vehicle/v3?from=2027-06-10&until=2027-06-14&sort=price&view=map",
+      "scrollY": 0,
+      "scrollWidth": 390,
+      "width": 390,
+      "height": 844,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Demander la location",
+          "box": [
+            35.71875,
+            1483.265625,
+            318.546875,
+            48
+          ],
+          "within": false,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "label": "connexion-v3",
+      "path": "/login?next=%2Frequest%2Fv3",
+      "scrollY": 0,
+      "scrollWidth": 390,
+      "width": 390,
+      "height": 844,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Entrer dans la démo",
+          "box": [
+            33,
+            480.921875,
+            324,
+            48
+          ],
+          "within": true,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "demande-v3",
+      "path": "/request/v3",
+      "scrollY": 0,
+      "scrollWidth": 390,
+      "width": 390,
+      "height": 844,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Envoyer ma demande",
+          "box": [
+            33,
+            957.703125,
+            324,
+            48
+          ],
+          "within": false,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "label": "fiche-v3-datee",
+      "path": "/vehicle/v3?from=2027-06-10&until=2027-06-14&sort=price&view=map",
+      "scrollY": 0,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 960,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Demander la location",
+          "box": [
+            1016,
+            654.828125,
+            283,
+            48
+          ],
+          "within": true,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "galerie-v3",
+      "path": "/vehicle/v3?from=2027-06-10&until=2027-06-14&sort=price&view=map",
+      "scrollY": 0,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 960,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Demander la location",
+          "box": [
+            1016,
+            654.828125,
+            283,
+            48
+          ],
+          "within": true,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "label": "connexion-v3",
+      "path": "/login?next=%2Frequest%2Fv3",
+      "scrollY": 0,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 960,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Entrer dans la démo",
+          "box": [
+            245,
+            500.921875,
+            501.03125,
+            48
+          ],
+          "within": true,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "demande-v3",
+      "path": "/request/v3",
+      "scrollY": 0,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 960,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Envoyer ma demande",
+          "box": [
+            145,
+            901.75,
+            196.25,
+            48
+          ],
+          "within": true,
+          "hit": true
+        }
+      ]
+    }
+  ],
+  "gestes-apres": [
+    {
+      "label": "fiche-v3-datee",
+      "path": "/vehicle/v3?from=2027-06-10&until=2027-06-14&sort=price&view=map",
+      "scrollY": 0,
+      "scrollWidth": 390,
+      "width": 390,
+      "height": 844,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Demander la location",
+          "box": [
+            35.71875,
+            1483.265625,
+            318.546875,
+            48
+          ],
+          "within": false,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "label": "galerie-v3",
+      "path": "/vehicle/v3?from=2027-06-10&until=2027-06-14&sort=price&view=map",
+      "scrollY": 0,
+      "scrollWidth": 390,
+      "width": 390,
+      "height": 844,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Demander la location",
+          "box": [
+            35.71875,
+            1483.265625,
+            318.546875,
+            48
+          ],
+          "within": false,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "label": "connexion-v3",
+      "path": "/login?next=%2Frequest%2Fv3",
+      "scrollY": 0,
+      "scrollWidth": 390,
+      "width": 390,
+      "height": 844,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Entrer dans la démo",
+          "box": [
+            33,
+            480.921875,
+            324,
+            48
+          ],
+          "within": true,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "demande-v3",
+      "path": "/request/v3",
+      "scrollY": 0,
+      "scrollWidth": 390,
+      "width": 390,
+      "height": 844,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Envoyer ma demande",
+          "box": [
+            33,
+            957.703125,
+            324,
+            48
+          ],
+          "within": false,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "label": "fiche-v3-datee",
+      "path": "/vehicle/v3?from=2027-06-10&until=2027-06-14&sort=price&view=map",
+      "scrollY": 0,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 960,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Demander la location",
+          "box": [
+            1016,
+            654.828125,
+            283,
+            48
+          ],
+          "within": true,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "galerie-v3",
+      "path": "/vehicle/v3?from=2027-06-10&until=2027-06-14&sort=price&view=map",
+      "scrollY": 0,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 960,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Demander la location",
+          "box": [
+            1016,
+            654.828125,
+            283,
+            48
+          ],
+          "within": true,
+          "hit": false
+        }
+      ]
+    },
+    {
+      "label": "connexion-v3",
+      "path": "/login?next=%2Frequest%2Fv3",
+      "scrollY": 0,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 960,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Entrer dans la démo",
+          "box": [
+            245,
+            500.921875,
+            501.03125,
+            48
+          ],
+          "within": true,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "demande-v3",
+      "path": "/request/v3",
+      "scrollY": 0,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "height": 960,
+      "focus": "",
+      "controls": [
+        {
+          "text": "Envoyer ma demande",
+          "box": [
+            145,
+            901.75,
+            196.25,
+            48
+          ],
+          "within": true,
+          "hit": true
+        }
+      ]
+    }
+  ]
+}
